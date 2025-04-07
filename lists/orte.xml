@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="de">Ortsregister</title>
+            <respStmt>
+               <resp>TEI-Kodierung</resp>
+               <persName>Anna Kleinsasser</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Basierend auf den Ortserwähnungen in den Schriften des Teschler-Konvoluts.</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <listPlace>
+            <place xml:id="Haus">
+               <placeName>Haus im Ennstal</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4096019-5</idno>
+            </place>
+            <place xml:id="Sbg">
+               <placeName>Salzburg</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Salzburg</region>
+               </location>
+               <idno type="GND">4076982-3</idno>
+            </place>
+         </listPlace>
+      </body>
+   </text>
+</TEI>

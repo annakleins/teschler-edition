@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+     <fileDesc>
+        <titleStmt>
+           <title xml:lang="de">Personenregister</title>
+           <respStmt>
+              <resp>TEI-Kodierung</resp>
+              <persName>Anna Kleinsasser</persName>
+           </respStmt>
+        </titleStmt>
+        <publicationStmt>
+           <p>Publication Information</p>
+        </publicationStmt>
+        <sourceDesc>
+           <p>Basierend auf den Personenerwähnungen in den Schriften des Teschler-Konvoluts.</p>
+        </sourceDesc>
+     </fileDesc>
+  </teiHeader>
+  <text>
+      <body>
+         <listPerson>
+            <person xml:id="CS">
+               <persName>
+                  <forename>Christoph</forename>
+                  <surname>Schrepf</surname>
+               </persName>
+               <idno type="GND">129828882</idno>
+            </person>
+            <person xml:id="AW">
+               <persName>
+                  <forename>Albert</forename>
+                  <surname>Widman</surname>
+               </persName>
+            </person>
+            <person xml:id="LT">
+               <persName>
+                  <forename>Ludwig</forename>
+                  <surname>Teschler</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Ludwig</forename>
+                  <surname>Taschler</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Ludwig</forename>
+                  <surname>Täschler</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Ludwig</forename>
+                  <surname>Däschler</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Ludwig</forename>
+                  <surname>Deschler</surname>
+               </persName>
+               <idno type="GND">1238046207</idno>
+            </person>
+         </listPerson>
+      </body>
+  </text>
+</TEI>
