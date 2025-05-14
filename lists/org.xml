@@ -24,17 +24,26 @@
    <text>
       <body>
          <listOrg>
-            <org xml:id="KSbg">
+            <org xml:id="org_Hofg">
+               <orgName>Hofgericht</orgName>
+            </org>
+            <org xml:id="org_KOh">
+               <orgName>Kirche von Oberhaus</orgName>
+               <location>
+                  <settlement ref="orte.xml#o_Haus"/>
+               </location>
+            </org>
+            <org xml:id="org_KSbg">
                <orgName>Konsistorium Salzburg</orgName>
                <location>
-                  <settlement ref="orte.xml#Sbg"/>
+                  <settlement ref="orte.xml#o_Sbg"/>
                </location>
                <idno type="GND">1084354624-5</idno>
             </org>
-            <org xml:id="PfarreHaus" type="institution">
+            <org xml:id="org_PfH">
                <orgName>Pfarre Haus</orgName>
                <location>
-                  <settlement ref="orte.xml#Haus"/>
+                  <settlement ref="orte.xml#o_Haus"/>
                </location>
             </org>
          </listOrg>

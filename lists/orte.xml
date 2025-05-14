@@ -23,7 +23,15 @@
    <text>
       <body>
          <listPlace>
-            <place xml:id="Haus">
+            <place xml:id="o_CS">
+               <placeName>Chiemsee</placeName>
+               <location>
+                  <country key="DE"/>
+                  <region>Bayern</region>
+               </location>
+               <idno type="GND">5164720-5</idno>
+            </place>
+            <place xml:id="o_Haus">
                <placeName>Haus im Ennstal</placeName>
                <location>
                   <country key="AT"/>
@@ -31,13 +39,36 @@
                </location>
                <idno type="GND">4096019-5</idno>
             </place>
-            <place xml:id="Sbg">
+            <place xml:id="o_L">
+               <placeName>Linz</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Oberösterreich</region>
+               </location>
+               <idno type="GND">4272999-3</idno>
+            </place>
+            <place xml:id="o_Rdst">
+               <placeName>Radstadt</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region ref="#o_Sbg">Salzburg</region>
+               </location>
+               <idno type="GND">4116893-8</idno>
+            </place>
+            <place xml:id="o_Sbg">
                <placeName>Salzburg</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Salzburg</region>
                </location>
                <idno type="GND">4076982-3</idno>
+            </place>
+            <place xml:id="o_Werfen">
+               <placeName>Werfen</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region ref="#o_Sbg">Salzburg</region>
+               </location>
+               <idno type="GND">4272999-3</idno>
             </place>
          </listPlace>
       </body>

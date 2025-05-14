@@ -1,43 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-  <teiHeader>
-     <fileDesc>
-        <titleStmt>
-           <title xml:lang="de">Personenregister</title>
-           <respStmt>
-              <resp>TEI-Kodierung</resp>
-              <persName>Anna Kleinsasser</persName>
-           </respStmt>
-        </titleStmt>
-        <publicationStmt>
-           <p>Publication Information</p>
-        </publicationStmt>
-        <sourceDesc>
-           <p>Basierend auf den Personenerwähnungen in den Schriften des Teschler-Konvoluts.</p>
-        </sourceDesc>
-     </fileDesc>
-  </teiHeader>
-  <text>
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="de">Personenregister</title>
+            <respStmt>
+               <resp>TEI-Kodierung</resp>
+               <persName>Anna Kleinsasser</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <p>Basierend auf den Personenerwähnungen in den Schriften des Teschler-Konvoluts.</p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
       <body>
          <listPerson>
-            <person xml:id="CS">
-               <persName>
-                  <forename>Christoph</forename>
-                  <surname>Schrepf</surname>
-               </persName>
-               <idno type="GND">129828882</idno>
-            </person>
-            <person xml:id="AW">
+            <person xml:id="p_AW">
                <persName>
                   <forename>Albert</forename>
                   <surname>Widman</surname>
                </persName>
+               <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
             </person>
-            <person xml:id="LT">
+            <person xml:id="p_AS">
                <persName>
+                  <forename>Anna</forename>
+                  <surname>Schwaiger</surname>
+               </persName>
+            </person>
+            <person xml:id="p_BS">
+               <persName>
+                  <forename>Barbara</forename>
+                  <surname>Schlemmerin</surname>
+               </persName>
+               <occupation>Hebamme</occupation>
+            </person>
+            <person xml:id="p_BW">
+               <persName>
+                  <forename>Bartlmann</forename>
+                  <surname>Wälckhl</surname>
+               </persName>
+               <occupation>Sauschneider</occupation>
+            </person>
+            <person xml:id="p_AL">
+               <persName>
+                  <roleName>Arzt aus <placeName ref="orte.xml#o_L">Linz</placeName>
+                  </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_CW">
+               <persName>
+                  <forename>Christian</forename>
+                  <surname>Wolf</surname>
+               </persName>
+               <occupation>Ministrant der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_CS">
+               <persName type="main">
+                  <forename>Christoph</forename>
+                  <surname>Schrepf</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Christopherus</forename>
+                  <surname>Schrepf</surname>
+               </persName>
+               <occupation>Konsistorialrat des <orgName ref="org.xml#org_KSbg">Konsistorium
+                     Salzburg</orgName></occupation>
+               <idno type="GND">129828882</idno>
+            </person>
+            <person xml:id="p_FbKSbg">
+               <persName>
+                  <roleName>Fürstbischöflicher Kanzler zu <placeName ref="orte.xml#o_Sbg"
+                        >Salzburg</placeName>
+                  </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_HM">
+               <persName>
+                  <addName>Herr</addName>
+                  <forename>Martin</forename>
+               </persName>
+               <occupation>Priester der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_JL">
+               <persName>
+                  <forename>Jakob</forename>
+                  <surname>Leitinger</surname>
+               </persName>
+            </person>
+            <person xml:id="p_JCL">
+               <persName>
+                  <forename>Johann</forename>
+                  <forename>Christoph</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Liechtenstein</surname>
+               </persName>
+               <occupation>Bischof von Chiemsee</occupation>
+               <idno type="GND">118042475</idno>
+            </person>
+            <person xml:id="p_LT">
+               <persName type="main">
                   <forename>Ludwig</forename>
                   <surname>Teschler</surname>
                </persName>
@@ -57,9 +128,50 @@
                   <forename>Ludwig</forename>
                   <surname>Deschler</surname>
                </persName>
+               <occupation>Handwerker</occupation>
                <idno type="GND">1238046207</idno>
+            </person>
+            <person xml:id="p_MW">
+               <persName>
+                  <forename>Martin</forename>
+                  <surname>Wolf</surname>
+               </persName>
+               <occupation>Schmied</occupation>
+            </person>
+            <person xml:id="p_MPfH">
+               <persName>
+                  <roleName>Mesner der <orgName ref="org.xml#org_PfH">Pfarre Haus</orgName>
+                  </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_MPfOh">
+               <persName>
+                  <roleName>Mesner der <orgName ref="org.xml#org_KOh">Kirche Oberhaus</orgName>
+                  </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_PL">
+               <persName>
+                  <forename>Paris</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Lodron</surname>
+               </persName>
+               <occupation>Erzbischof von Salzburg</occupation>
+               <idno type="GND">11873931X</idno>
+            </person>
+            <person xml:id="p_RW">
+               <persName>
+                  <forename>Rosina</forename>
+                  <surname>Wälckhl</surname>
+               </persName>
+            </person>
+            <person xml:id="p_StadtrRdst">
+               <persName>
+                  <roleName>Stadtrichter von <placeName ref="orte.xml#o_Rdst">Radstatt</placeName>
+                  </roleName>
+               </persName>
             </person>
          </listPerson>
       </body>
-  </text>
+   </text>
 </TEI>
