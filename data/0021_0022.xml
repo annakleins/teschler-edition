@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
@@ -15,6 +13,18 @@
                <resp>TEI-Kodierung</resp>
                <persName xml:id="AK">Anna Kleinsasser</persName>
             </respStmt>
+            <respStmt xml:id="VI1">
+               <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+               <persName>unbekannt</persName>
+               <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments und
+                  diente vermutlich einer lokalen Archivierung</note>
+            </respStmt>
+            <respStmt xml:id="VI2">
+               <resp>nachträglicher Datumsvermerk</resp>
+               <persName>unbekannt</persName>
+               <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente vermutlich
+                  einer lokalen Archivierung</note>
+            </respStmt>
          </titleStmt>
          <publicationStmt>
             <p>Publication Information</p>
@@ -27,97 +37,144 @@
                <msContents>
                   <msItem>
                      <docDate when="1643"/>
-                     <note type="editor">Es wird davon ausgegangen, dass es sich bei diesem
-                        Schreiben um einen Entwurf handelt, der für eine spätere Reinschrift, die in
-                        diesem Konvolut nicht vorhanden ist, als Vorlage gilt, da das Schriftstück
-                        weder Adressen, Empfänger, Absender oder Unterschrift aufweist.</note>
+                     <filiation type="antigraph">Vermutlich Entwurf einer späteren Reinschrift, die
+                        versendet wurde und über ein Antwortschreiben <ref
+                           target="0036_0037_0038.xml"/> bezeugt ist.</filiation>
+                     <filiation type="apograph">Möglicherweise Abschrift von <ref
+                           target="0025_0026.xml"/>.</filiation>
                   </msItem>
                </msContents>
             </msDesc>
          </sourceDesc>
       </fileDesc>
       <encodingDesc>
-         <p>Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
+         <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+               Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt. Die
+            Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
                ODD</ref> dokumentiert und argumentiert.</p>
+         <classDecl>
+            <taxonomy xml:id="textTypes">
+               <category xml:id="weisung">
+                  <catDesc>Anordnungen einer höhergestellten Instanz an eine
+                     untergeordnete.</catDesc>
+               </category>
+               <category xml:id="bericht">
+                  <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+               </category>
+               <category xml:id="bittschrift">
+                  <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz an eine
+                     übergeordnete.</catDesc>
+               </category>
+               <category xml:id="vertrag">
+                  <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
       </encodingDesc>
       <profileDesc>
          <correspDesc>
             <correspAction type="sent">
-               <persName ref="../lists/personen.xml#AW">Albert Widman</persName>
+               <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
                <date when="1643"/>
             </correspAction>
             <correspAction type="received">
-               <orgName ref="../lists/org.xml#KSbg">Konsistorium Salzburg</orgName>
+               <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
             </correspAction>
             <correspContext>
                <ref type="next" target="0036_0037_0038.xml">Christoph Schrepf an Albert Widman:
                   Salzburg, 20. März 1643</ref>
             </correspContext>
-            <note type="editor">Obwohl davon ausgegangen wird, dass es sich bei diesem Schriftstück
-               um einen Entwurf eines Briefs handelt, wird es als Teil eines kommunikativen Akts
-               behandelt und wird daher in die correspDesc aufgenommen.</note>
          </correspDesc>
+         <textClass>
+            <catRef scheme="#textTypes" target="#bericht"/>
+         </textClass>
       </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <pb/>
-         <div type="bericht">
-            <p>Expens <gap unit="char" quantity="3" resp="#VD"/>we<gap unit="char" quantity="1"
-                  resp="#VD"/>e<gap unit="char" quantity="1" resp="#VD"/>g Ludbig
-                  <supplied>Täschler</supplied>s bis <supplied>d</supplied>ato auf
-                  gang<supplied>en</supplied> verwe<gap unit="char" quantity="2" resp="#VD"/>cht
-               durch <gap unit="char" quantity="3" resp="#VD"/> verberch<supplied>en</supplied></p>
-            <p>Erstlich habe ich ainen aignen po<supplied>tten</supplied> nach deme <gap unit="char"
-                  quantity="3" resp="#VD"/>h ihme <gap unit="char" quantity="7" resp="#VD"/> uber
-               die 8 tag <gap unit="char" quantity="4" resp="#VD"/>werkh und <gap unit="char"
-                  quantity="3" resp="#VD"/> vom verwalt<supplied>er</supplied> verb<gap unit="char"
-                  quantity="10" resp="#VD"/> halb<supplied>e</supplied>n zu mir nit zu
-                  khom<supplied>m</supplied>en auf Salzburg gesch<supplied>ikht</supplied> mit
-                  d<supplied>e</supplied>n zauberisch<supplied>e</supplied>n päschl
-                  geb<supplied>e</supplied>n 1f 4ß werth gelt.</p>
-            <p>Hernach ist mir d<supplied>er</supplied>
-               <gap unit="char" quantity="5" resp="#VD"/>lich von Radstatt herab khom
-                  d<supplied>en</supplied>
-               <gap unit="char" quantity="4" resp="#VD"/> 4ß</p>
-            <p>Her stadt richt<supplied>er</supplied> zu Radstadt <supplied>schikh</supplied>t mir
-               ein pott<supplied>e</supplied>n zu mit d<supplied>em</supplied>
-                  bevel<supplied>ch</supplied> von d<supplied>em</supplied> hoff gericht und begert
-               zu wiss<supplied>en</supplied> wan er khom<supplied>e</supplied>n soll.</p>
-            <p>Her stadt richt<supplied>er</supplied> khombt weg<supplied>en</supplied> diser
-                  com<supplied>m</supplied>ission zu mir umb 5 uhr zu abent mit 2
-                  ross<supplied>e</supplied>n verbleibt der des andern tags bis auf 4 uhr nach
-               mitteg für allerlei uncost<supplied>e</supplied>n, ist mir 6f wol mehr auf
-                  gang<supplied>en</supplied>.</p>
-            <p>Her stadtricht<supplied>er</supplied> schikht sein schreiber herab mit
-                  d<supplied>em</supplied> concept bleibt über nacht da, weil ich ihme nit hab
-                  abfertig<supplied>en</supplied> mög<supplied>en</supplied> von mir der billigkhait
-               nach mit <gap unit="char" quantity="3" resp="#VD"/>d and<supplied>e</supplied>n <gap
-                  unit="char" quantity="1" resp="#VD"/>ne <gap unit="char" quantity="3" resp="#VD"
-                  />ch<supplied>en</supplied> auch 4 taller <gap unit="char" quantity="3" resp="#VD"
-               /> gesezt 5 ß erst aber 10 ß 1f 2ß.</p>
-            <p>Hernach mit d<supplied>em</supplied> zu sta<gap unit="char" quantity="2" resp="#VD"/>
-                  gericht<supplied>e</supplied>n bericht an andr<supplied>e</supplied>n
-                  pott<supplied>e</supplied>n mit <gap unit="char" quantity="1" resp="#VD"/>f<gap
-                  unit="char" quantity="4" resp="#VD"/>lg<supplied>e</supplied>n f 4ß <gap
-                  unit="char" quantity="1" resp="#VD"/> hernach auf d<supplied>en</supplied> bevelch
-               ein pott<supplied>e</supplied>n nach Salzburg von <unclear>senet</unclear>
-                  weg<supplied>en</supplied>
-               <unclear>machtes</unclear> nacht gesezt aber jezt 10f 6ß dise uncosten begere ich
-                  werd<supplied>e</supplied>n sie 6 bezalt von weme es sei. 11f 2</p>
+         <div xml:id="d21">
             <pb/>
-            <note type="added"><date when="1643">1643</date></note>
-            <p>expens weg<supplied>en</supplied> d<supplied>er</supplied>
-               <gap unit="char" quantity="6" resp="#VD"/> Ludbig<supplied>en</supplied> Taschlers et
-                  q<supplied>od</supplied> retulit subsidie <gap unit="char" quantity="2" resp="#VD"/>
-               <date when="1643"><gap unit="char" quantity="4" resp="#VD"/>ii 1643</date> des
-                  verwalt<supplied>er</supplied> d<supplied>en</supplied> Teschler des
-                  <unclear>bugr</unclear>
-               <gap unit="char" quantity="3" resp="#VD"/>st aus sag<supplied>en</supplied>
-               wollen.</p>
-            <p>Erloffne unkost<supplied>e</supplied>n wegen Ludwig Täschls <date when="1643"
-                  >1643</date></p>
-            <note type="added">1643</note>
+            <p>Expens <unclear reason="faded"><gap unit="char" quantity="3" resp="#VD"
+                  /></unclear>we<unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"
+                  /></unclear>e<unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"
+                  /></unclear>g <persName ref="../lists/personen.xml#p_LT">Ludbig <supplied
+                     resp="#VD">Täschler</supplied>s</persName> bis <supplied resp="#VD"
+                  >d</supplied>ato auf gang<ex>en</ex> verwe<unclear reason="faded"><gap
+                     unit="char" quantity="2" resp="#VD"/></unclear>cht durch <unclear
+                  reason="faded"><gap unit="char" quantity="3" resp="#VD"/></unclear> verberch<ex
+                  resp="#VD">en</ex></p>
+            <p>Erstlich habe ich ainen aignen <rs>po<ex>tten</ex></rs> nach deme <unclear
+                  reason="damage"><gap unit="char" quantity="3" resp="#VD"/></unclear>h ihme
+                  <unclear reason="damage"><gap unit="char" quantity="7" resp="#VD"/></unclear> uber
+               die 8 tag <unclear reason="damage"><gap unit="char" quantity="4" resp="#VD"
+                  /></unclear>werkh und <unclear reason="damage"><gap unit="char" quantity="3"
+                     resp="#VD"/></unclear> vom verwalt<ex>er</ex> verb<unclear
+                  reason="damage"><gap unit="char" quantity="10" resp="#VD"/></unclear> halb<ex
+                  resp="#VD">e</ex>n zu mir nit zu khom<ex>m</ex>en auf <placeName
+                  ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> gesch<supplied resp="#VD"
+                  >ikht</supplied> mit d<ex>e</ex>n zauberisch<ex>e</ex>n
+               päschl geb<ex>e</ex>n 1f 4ß werth gelt.</p>
+            <p>Hernach ist mir d<ex>er</ex>
+               <unclear reason="faded"><gap unit="char" quantity="5" resp="#VD"/></unclear>lich von
+                  <placeName ref="../lists/orte.xml#o_Rdst">Radstatt</placeName> herab khom d<ex
+                  resp="#VD">en</ex>
+               <unclear reason="faded"><gap unit="char" quantity="4" resp="#VD"/></unclear> 4ß</p>
+            <p><persName ref="../lists/personen.xml#p_StadtrRdst">Her stadt richt<ex resp="#VD"
+                     >er</ex> zu <placeName ref="../lists/orte.xml#o_Rdst"
+                  >Radstadt</placeName></persName>
+               <supplied resp="#VD">schikh</supplied>t mir ein <rs>pott<ex>e</ex>n</rs> zu mit
+                  d<ex>em</ex> bevel<supplied resp="#VD">ch</supplied> von d<ex
+                  resp="#VD">em</ex>
+               <orgName ref="../lists/org.xml#org_Hofg">hoff gericht</orgName> und begert zu wiss<ex
+                  resp="#VD">en</ex> wan er khom<ex>e</ex>n soll.</p>
+            <p><persName ref="../lists/personen.xml#p_StadtrRdst">Her stadt richt<ex resp="#VD"
+                     >er</ex></persName> khombt weg<ex>en</ex> diser com<ex resp="#VD"
+                  >m</ex>ission zu mir umb 5 uhr zu abent mit 2 ross<ex>e</ex>n verbleibt
+               der des andern tags bis auf 4 uhr nach mitteg für allerlei uncost<ex resp="#VD"
+                  >e</ex>n, ist mir 6f wol mehr auf gang<ex>en</ex>.</p>
+            <p><persName ref="../lists/personen.xml#p_StadtrRdst">Her stadtricht<ex resp="#VD"
+                     >er</ex></persName> schikht sein schreiber herab mit d<ex>em</ex>
+               concept bleibt über nacht da, weil ich ihme nit hab abfertig<ex>en</ex>
+                  mög<ex>en</ex>
+               <addSpan spanTo="#a01" resp="../lists/personen.xml#AW"/>von mir der billigkhait nach
+               mit <unclear reason="illegible"><gap unit="char" quantity="3" resp="#VD"/></unclear>d
+                  and<ex>e</ex>n <unclear reason="illegible"><gap unit="char"
+                     quantity="1" resp="#VD"/></unclear>ne <unclear reason="illegible"><gap
+                     unit="char" quantity="3" resp="#VD"/></unclear>ch<ex>en</ex> auch 4
+               taller <unclear reason="illegible"><gap unit="char" quantity="3" resp="#VD"
+                  /></unclear> gesezt 5 ß erst aber 10 ß<anchor xml:id="a01"/> 1f 2ß.</p>
+            <p>Hernach mit d<ex>em</ex> zu sta<unclear reason="damage"><gap unit="char"
+                     quantity="2" resp="#VD"/></unclear> gericht<ex>e</ex>n bericht an
+                  andr<ex>e</ex>n <rs>pott<ex>e</ex>n</rs> mit <unclear reason="damage"
+                     ><gap unit="char" quantity="1" resp="#VD"/></unclear>f<unclear reason="faded"
+                     ><gap unit="char" quantity="4" resp="#VD"/></unclear>lg<ex>e</ex>n f
+               4ß <unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"/></unclear>
+               hernach auf d<ex>en</ex> bevelch ein <rs>pott<ex>e</ex>n</rs> nach
+                  <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> von <unclear
+                  reason="illegible">senet</unclear> weg<ex>en</ex>
+               <unclear reason="illegible">machtes</unclear> nacht gesezt aber jezt 10f 6ß dise
+               uncosten begere ich werd<ex>e</ex>n sie 6 bezalt von weme es sei. 11f
+               2</p>
+         </div>
+         <div xml:id="d22">
+            <pb/>
+            <ab resp="VI2"><date when="1643">1643</date></ab>
+            <p>expens weg<ex>en</ex> d<ex>er</ex>
+               <persName ref="../lists/personen.xml#p_LT"><unclear reason="faded"><gap unit="char"
+                        quantity="6" resp="#VD"/></unclear> Ludbig<ex>en</ex>
+                  Taschlers</persName> et q<ex>od</ex> retulit subsidie <unclear
+                  reason="faded"><gap unit="char" quantity="2" resp="#VD"/></unclear>
+               <date when="1643"><unclear reason="faded"><gap unit="char" quantity="4" resp="#VD"
+                     /></unclear>ii 1643</date> des verwalt<ex>er</ex> d<ex resp="#VD"
+                  >en</ex>
+               <persName ref="../lists/personen.xml#p_LT">Teschler</persName> des <unclear
+                  reason="illegible">bugr</unclear>
+               <unclear reason="illegible"><gap unit="char" quantity="3" resp="#VD"/></unclear>st
+               aus sag<ex>en</ex> wollen.</p>
+            <ab resp="#VI1">Erloffne unkost<ex>e</ex>n wegen <persName
+                  ref="../lists/personen.xml#p_LT">Ludwig Täschls</persName>
+               <date when="1643">1643</date></ab>
+            <ab resp="#VI2"><date when="1643">1643</date></ab>
          </div>
       </body>
    </text>

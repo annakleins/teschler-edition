@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weiteres Vorgehen in Sachen Ludwig Taschler, 30. August
+                    1642</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1642-08-30"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+            <classDecl>
+                <taxonomy xml:id="textTypes">
+                    <category xml:id="weisung">
+                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
+                            untergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="bericht">
+                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+                    </category>
+                    <category xml:id="bittschrift">
+                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
+                            an eine übergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="vertrag">
+                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+                    </category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christoph Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1642-08-30"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="#textTypes" target="#weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d130">
+                <pb/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>,
+                            <date when="1642-08-30">30. VIII. 1642</date></ab>
+                    <ab resp="#VI1"><persName ref="../lists/personen.xml#p_LT">Ludwig
+                            Täschl</persName> riemers superstition <date when="1642"
+                        >1642</date></ab>
+                </div>
+                <div>
+                    <opener>
+                        <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                                hochgelehrten unserm besonders lieben rathsfreundt Alberto Widman
+                                    s<ex resp="#VD">ancti</ex>s<ex>simae</ex> theo<ex resp="#VD"
+                                    >logiae</ex> d<ex>octo</ex>ri und pfarrherrn zue
+                            Hauß</persName>. </salute>
+                    </opener>
+                    <pb/>
+                    <p>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
+                                salzb<ex>urgischen</ex> consistorii zu denen geist<ex>lichen</ex>
+                            sachen verordnete praesident und räthe etc.</orgName></p>
+                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter,
+                            besonders lieber rathsfreundt.</rs></p>
+                    <p>Was uns ihr und<ex>er</ex>
+                        <date when="1643-08-17">dato 17. huius</date> bey bringern dits aignem poten
+                        wegen vermuetlichen zaubereyen, so in d<ex>er</ex> kirchen aufm hochaltar
+                        gefundten worden, berichtlichen üb<supplied resp="#VD" reason="damage"
+                            >er</supplied>schriben, haben wür ßambt dem mitgeschikhten säkhl
+                        empfangen und vernom<ex>m</ex>en, wollen auch nit underlassen die sachen <rs
+                            ref="../lists/personen.xml#p_PL">ihrer hochfürst<ex>lichen</ex>
+                                g<ex>naden</ex> unßerm g<ex resp="#VD">nädig</ex>isten fürsten und
+                            herrn</rs> mit umbständten, umb dero- ßelben g<ex>nädig</ex>istn
+                        resolution und<ex resp="#VD">er</ex>thenigist vorzutragen, welches ihr doch
+                        der zeit noch bey eüch in gehaimb zu behalten, und uns d<ex>er</ex> jenige
+                        gleiches säkhl so ihr noch bey handten habt, bey gueter gelegenhait mit
+                        nechstem einzuschikhen wisset, und wür ver- bleiben euch anbey mit
+                            fr<ex>eundlichem</ex> guetem willen beygethan.</p>
+                    <closer>
+                        <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salz- burg</placeName>
+                            den <date when="1642-08-30">30. augustii 1642</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_CS">Christopher<ex resp="#VD"
+                                    >us</ex>
+                                <unclear reason="illegible">Schrepf</unclear></persName></signed>
+                    </closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

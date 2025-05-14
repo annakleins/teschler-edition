@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title xml:lang="de"></title>
+            <respStmt>
+               <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+               <persName xml:id="VD">Veronika Drescher</persName>
+            </respStmt>
+            <respStmt>
+               <resp>TEI-Kodierung</resp>
+               <persName xml:id="AK">Anna Kleinsasser</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Publication Information</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository>Katholisch-Theologische Fakultät der Universität Graz</repository>
+               </msIdentifier>
+               <msContents>
+                  <msItem>
+                     <docDate/>
+                  </msItem>
+               </msContents>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+               Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt. Die
+               Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
+                  ODD</ref> dokumentiert und argumentiert.</p>
+         </editorialDecl>
+         <classDecl>
+            <taxonomy xml:id="textTypes">
+               <category xml:id="weisung">
+                  <catDesc>Anordnungen einer höhergestellten Instanz an eine
+                     untergeordnete.</catDesc>
+               </category>
+               <category xml:id="bericht">
+                  <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+               </category>
+               <category xml:id="bittschrift">
+                  <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz an eine
+                     übergeordnete.</catDesc>
+               </category>
+               <category xml:id="vertrag">
+                  <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+               </category>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <correspDesc>
+            <p></p>
+         </correspDesc>
+      </profileDesc>
+   </teiHeader>
+  <text>
+      <body>
+         <pb/>
+         <div></div>
+      </body>
+  </text>
+</TEI>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Bericht in Sachen Aberglaube (superstitio), 25. September
+                    1642</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1642-09-25"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                    Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt. Die
+                Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
+                    ODD</ref> dokumentiert und argumentiert.</p>
+            <classDecl>
+                <taxonomy xml:id="textTypes">
+                    <category xml:id="weisung">
+                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
+                            untergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="bericht">
+                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+                    </category>
+                    <category xml:id="bittschrift">
+                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
+                            an eine übergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="vertrag">
+                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+                    </category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="received">
+                    <persName>Fürstbischöflicher Kanzler zu Salzburg</persName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="#textTypes" target="#bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="d9">
+                <pb/>
+                <p>und het ime vor 4 jaren, <unclear reason="illegible"><gap unit="char"
+                            quantity="4" resp="#VD"/></unclear> sein und seiner muetter offters
+                        anhalt<ex>e</ex>n, <persName ref="../lists/personen.xml#p_BS">Barbara
+                            Schlem<ex>m</ex>erin</persName> hebam alda von seiner wandter- schafftem
+                    khündtes claidl geben, welches wan ers bey ime trag<ex>e</ex>n werde, zu viell
+                        sach<ex>e</ex>n guet sein solte, für solches hab er ir zway khändl wein
+                    bezalt, (dessen <unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"
+                        /></unclear>an bemelte <persName ref="../lists/personen.xml#p_BS"
+                        >schlemerin</persName> bestendig ist) und melt d<ex>aß</ex> selbiges claidl
+                    ihres piebels gewessen seye.</p>
+                <p>It<ex>e</ex>m so hab er von seinem vor 7 jaren ungever verstorbnen schwagern
+                        <persName ref="../lists/personen.xml#p_BW">Bartl- mann Wälckhl</persName>,
+                    der <unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"/>ad<gap
+                            unit="char" quantity="1" resp="#VD"/></unclear> zumelden ain sauchneider
+                    gewest, auch ein beischl aus seiner truch<ex>e</ex>n bekhom<ex>m</ex>en, welches
+                    derselbe in lebzeit und auf den rais<ex>e</ex>n in Östereich für d<ex>as</ex>
+                    <unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"
+                            />fro<ex>e</ex>n</unclear> sein und andere widerwertigkheit <add
+                        place="margin">bei sich</add> am halß ge- trag<ex>e</ex>n.</p>
+                <p>Welches dan sein <persName ref="../lists/personen.xml#p_RW"><add place="above"
+                                ><persName ref="../lists/personen.xml#p_LT"
+                            >Teschlers</persName></add> schwester, Walckhls gewestes eheweib, Rosina
+                        genannt,</persName> auch bekehenet mit disen fürgeb<ex>e</ex>n daß gedacht
+                        <rs ref="../lists/personen.xml#p_BW">ir verstorben Mann</rs> wan er bezecht
+                        gewes<ex>e</ex>n, sich grob und ungestiemb erzaigt, wie solches andern
+                        leith<ex>e</ex>n auch wohl bewust, daß er mit <ex>ei</ex>n mäser oder
+                    anndern waf<ex>e</ex>n sich selbst<ex>e</ex>n auf öffters versuech<ex>e</ex>n
+                    nit schädigen oder <unclear reason="illegible">bluet<gap unit="char"
+                            quantity="3" resp="#VD"/>stig</unclear> mach<ex>en</ex>
+                    khünn<ex>e</ex>n.</p>
+                <p>Nitweniger <addSpan spanTo="#a01" place="margin"/>nach dem man ihme mit <unclear
+                        reason="faded">n<gap unit="char" quantity="3" resp="#VD"/>st</unclear> zu
+                    gesprochne wider sein erstes aussag<ex>e</ex>n wegen des <persName
+                        ref="../lists/personen.xml#p_AL">arzt zu <placeName
+                            ref="../lists/orte.xml#o_L">Linz</placeName></persName> besteht er
+                        es<anchor xml:id="a01"/> sye <date when="1642-07">zu einganng negst <unclear
+                            reason="faded">verw</unclear>ichen monnats julii</date> ain arzt so sich
+                    für ein<ex>e</ex>n freyman außgethann, und an <persName
+                        ref="../lists/personen.xml#p_JL">Ja<supplied resp="#VD"
+                            >ko</supplied>b<supplied resp="#VD">e</supplied>n Leitinger</persName>
+                        gasstgeb<ex>e</ex>n alda, sein ainkherr geno<ex>me</ex>n auch etliche tag
+                        daselbst<ex>e</ex>n aufgehalt<ex>e</ex>n, und zu ime <unclear reason="faded"
+                            ><gap unit="char" quantity="2" resp="#VD"/></unclear> seiner new<unclear
+                        reason="faded"><gap unit="word" quantity="3" resp="#VD"/></unclear>
+                    <pb/> etwas von <unclear reason="illegible"><gap unit="char" quantity="4"
+                            resp="#VD"/>bwerch</unclear>
+                    <unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"/></unclear>
+                    30 kr<ex>euzer</ex> werth begerth und ime dargeg<ex>e</ex>n in ein<ex>e</ex>n
+                    beischl eingebundtne sach<ex>e</ex>n ge- raicht, die er anderst nit
+                        zunen<ex>e</ex>n waiß mit solchen vermeld<ex>e</ex>n, er solle daryber drey
+                        mees<ex>e</ex>n les<ex>e</ex>n lassen alß dan steets bey ihme tragen
+                        <unclear reason="faded">s</unclear>o <unclear reason="faded">s</unclear>ey
+                    hernach genuegsamb versichert, für <unclear reason="faded"
+                        >h</unclear>au<ex>e</ex>n, stäch<ex>e</ex>n, und schiessen, und khüne ime
+                    auch sonst<ex>e</ex>n niemandt schädlich sein. Deme er dan gevolgt, und habe aus
+                    seinen selbst aign<ex>e</ex>n er- denckhen, gemelte sach<ex>e</ex>n, wie auch
+                        d<ex>as</ex> khindts claidl und waß er von <rs
+                        ref="../lists/personen.xml#p_BW">sein<ex>e</ex>m schwager</rs>
+                        bekhom<ex>m</ex>en, alles zu sam<ex>me</ex>n einge- nät, und daryber, wie
+                    vorherr ver- standt<ex>e</ex>n, meeß les<ex>e</ex>n lassen. <del><gap
+                            unit="line" quantity="3" resp="#VD"/></del></p>
+                <p>Dieser <persName ref="../lists/personen.xml#p_LT">Tascheler</persName> hat auser
+                    seines handtwerchs derzeit nichts aigens, <persName
+                        ref="../lists/personen.xml#p_AS">seiner muetter</persName> so in dem
+                    wietibstandt just vermigen erstreckht sich auf 1500 fl.</p>
+                <addSpan spanTo="#a02" place="margin"/>
+                <p>Der ambts verwalter alhir hat die angezogne <add place="above">weibs</add>
+                    persohnen zu d<ex>e</ex>m nit gleich verschaffen lassen. Wie man dan uber 2
+                    stundt zuegewart, biß sy er- schin<ex>e</ex>n, ungeacht <unclear reason="faded"
+                        >d</unclear>ieselben woll zu Hauß <unclear reason="faded">ge</unclear>wessen
+                    sein.</p>
+                <anchor xml:id="a02"/>
+                <closer>Examen Hieruber eur fürst<ex>liche</ex> gn<ex>aden</ex> auch hochwürdige
+                        gn<ex>aden</ex> und h<ex>er</ex>r<ex>schaff</ex>t<ex>lich</ex> unß
+                    underthenig gehorsamist anbevelchendt. Actum <dateline><placeName
+                            ref="../lists/orte.xml#o_Haus">Hauß</placeName> den <date
+                            when="1642-09-25">25. <ex>septem</ex>bris a<ex>nno</ex>
+                            <ex>1</ex>642</date>.</dateline></closer>
+            </div>
+            <div xml:id="d10">
+                <pb/>
+                <opener>
+                    <add place="margin">An d<ex>as</ex>
+                        <orgName ref="../lists/org.xml#org_KSbg">hochwürdig consistorium in
+                            Salzburg</orgName> etc.</add>
+                    <salute><orgName ref="../lists/org.xml#org_KSbg">Genedig hochgebirttunde
+                                herr<ex>e</ex>n.</orgName></salute>
+                </opener>
+                <p>Zu gnedigister volziechung deroselben abganngnen genedig<ex>e</ex>n bevelch,
+                        hab<ex>e</ex>n wür endtsundterschribne, <persName
+                        ref="../lists/personen.xml#p_LT">Ludwigen Taschler <roleName>burgern und
+                            riemern</roleName> alhir zu <placeName ref="../lists/orte.xml#o_Haus"
+                            >Hauß</placeName></persName>, neb<ex>e</ex>n denn<ex>e</ex>n in
+                        sach<ex>e</ex>n <unclear reason="illegible"><gap unit="char" quantity="2"
+                            resp="#VD"/></unclear>t- <unclear reason="illegible"><gap unit="char"
+                            quantity="3" resp="#VD"/></unclear>wenthen, umbstendtig examiniert, waß
+                    nun hieryber deren aussag und bekhandtnus ist, daß <add place="above"
+                        >werden</add>
+                    <persName ref="../lists/org.xml#org_KSbg">eur fürst<ex>liche</ex>
+                            g<ex>naden</ex> auch hochwür<ex>dige</ex> g<ex>naden</ex> und
+                            h<ex>er</ex>r<ex>schaff</ex>t<ex>lich</ex></persName>
+                    <add place="above">nachvolgunder massen</add> mit genad<ex>e</ex>n
+                        vernem<ex>m</ex>en. <del><gap unit="line" quantity="4" resp="#VD"/></del>
+                    <add place="margin"><del><gap unit="line" quantity="5" resp="#VD"/></del></add>
+                    <pb/> undter d<ex>as</ex> alter tuech legen damit d<ex>as</ex> h<ex>eilige</ex>
+                    meeß opfer daryber gelesen werde, <ex>e</ex>r wele ime derentwegen
+                        lohn<ex>e</ex>n, d<ex>aß</ex> er w<ex>ol</ex> zufriden sein soll, habe
+                    solches unbedacht <unclear reason="faded"><gap unit="char" quantity="3"
+                            resp="#VD"/></unclear>b von ime zwar angenom<ex>me</ex>n, und mit sich
+                    getragen, undterwegs aber sich besser bedacht, ime geforcht<ex>e</ex>n, da er
+                        <unclear reason="faded"><gap unit="char" quantity="3" resp="#VD"
+                    /></unclear>s es werckh seyen wurde, es mechte <unclear reason="faded"><gap
+                            unit="char" quantity="2" resp="#VD"/></unclear>udtner werd<ex>e</ex>n,
+                    ime zur straff und schad<ex>e</ex>n auch verliehrung seines diensts ge- raichen,
+                    distwegen selbiges nit auf d<ex>en</ex> altar sonder in der sacristey in
+                        ain<ex>e</ex>n leren khasst<ex>e</ex>n hieneingelegt, alda es den
+                        bestimbt<ex>e</ex>n, wie auch den sontag hernach ligent verblib<ex>e</ex>n.
+                    Nachmitag als er d<ex>as</ex> meßgewandt widerumb<ex>e</ex>n haimb getragen, hab
+                    er d<ex>as</ex> beischl auch zu sich genom<ex>m</ex>en, und dem <persName
+                        ref="../lists/personen.xml#p_LT">Teschler</persName> bei der khögl- statt
+                        widerumb<ex>e</ex>n zuegestelt, der solches mit freud<ex>e</ex>n
+                        angenom<ex>m</ex>en, und ime weill<ex>e</ex>n er vermuetlich geglaubt, die
+                    sach werde sein<ex>e</ex>n begern nach verricht sein werden, ein wein zallen
+                        wöll<ex>e</ex>n, dessen er sich aber geg<ex>e</ex>n ime bedanckhte auch
+                    sonsten von ime nichts empfangen.</p>
+                <p>Alß hieryber von <persName ref="../lists/personen.xml#p_LT">Teschler</persName>
+                    besser zuege- sproch<ex>e</ex>n worden ist derselbe gemelt<ex>e</ex>n <persName
+                        ref="../lists/personen.xml#p_MPfOh">mesners zu Obernhauß</persName>,
+                        gethann<ex>e</ex>n aussag gleich als bestendtig gewest, mit ver- meldung er
+                    hab verhofft gehabt, es wurde seinem begern nach verricht sein word<ex>e</ex>n,
+                    bith destweg<ex>e</ex>n umb genedige straff und sagt die sach<ex>e</ex>n were
+                    nachvolg- entermass<ex>e</ex>n an ime selbst<ex>e</ex>n in der war- heit also
+                    beschaffen.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
