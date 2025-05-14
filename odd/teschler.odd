@@ -28,46 +28,96 @@
           <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
         </application>
       </appInfo>
-    </encodingDesc>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-04-28T17:45:17.755Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-04-29T13:43:01.319Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-04-29T13:54:48.460Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-05-06T12:39:50.842Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-05-06T13:34:15.868Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-05-06T14:09:09.318Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-05-06T14:38:47.858Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+    <appInfo><application ident="RomaJS" version="1.1.2" when="2025-05-07T14:28:59.123Z"><desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc></application></appInfo><appInfo><application ident="RomaJS" version="1.1.2" when="2025-05-08T12:45:07.618Z"><desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc></application></appInfo><appInfo><application ident="RomaJS" version="1.1.2" when="2025-05-13T12:51:06.302Z"><desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc></application></appInfo><appInfo><application ident="RomaJS" version="1.1.2" when="2025-05-13T15:58:58.331Z"><desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc></application></appInfo></encodingDesc>
   </teiHeader>
   <text>
     <body>
       <head>Teschler TEI Customization</head>
 
       <schemaSpec ident="teschler" start="TEI" prefix="tei_" targetLang="en" docLang="en">
-
-        <!-- required minimal header elements -->
-        <moduleRef key="msdescription"/>
-        <moduleRef key="header"
-          include="teiHeader fileDesc titleStmt publicationStmt sourceDesc encodingDesc profileDesc correspDesc correspContext correspAction"/>
-
-        <!-- required core elements (p and title for use in titleStmt) -->
-        <moduleRef key="core" include="p title respStmt resp publisher date note pb unclear gap ref"/>
-
-        <!-- required textstructure elements (TEI, text, and body) -->
-        <moduleRef key="textstructure"
-          include="TEI text body dateline docDate div opener closer signed"/>
-
-        <!-- required module tei instantiates lots of classes used for further expansion of this odd -->
         <moduleRef key="tei"/>
+        <moduleRef key="header" include="teiHeader fileDesc titleStmt publicationStmt sourceDesc encodingDesc profileDesc correspDesc correspContext correspAction editorialDecl classDecl taxonomy category catDesc textClass catRef idno"/>
+        <moduleRef key="core" include="p title respStmt resp date note pb unclear gap ref rs add del"/>
+        <moduleRef key="textstructure" include="TEI text body dateline docDate div opener closer signed salute"/>
+        <moduleRef key="msdescription" include="collection filiation msContents msDesc msIdentifier msItem repository"/>
+        <moduleRef key="transcr" include="supplied addSpan ex delSpan"/>
+        <moduleRef key="namesdates" include="persName person listPerson forename surname roleName orgName listPlace place placeName listOrg org location nameLink occupation addName"/>
+        <moduleRef key="linking" include="ab anchor"/>
 
-
-        <moduleRef key="namesdates"
-          include="persName person listPerson forename surname roleName orgName listPlace place placeName listOrg org"/>
-        <moduleRef key="linking"
-          include="ab alt altGrp anchor annotation join joinGrp link linkGrp listAnnotation seg timeline when"/>
-        <moduleRef key="transcr" include="supplied"/>
         <elementSpec ident="persName" mode="change">
           <classes mode="change">
             <memberOf key="att.cmc" mode="delete"/>
             <memberOf key="att.datable" mode="delete"/>
+            <memberOf key="att.cmc" mode="delete"/>
+            <memberOf key="att.datable" mode="delete"/>
+            <memberOf key="att.editLike" mode="delete"/>
+            <memberOf key="att.personal" mode="delete"/>
+            <memberOf key="att.global.change" mode="delete"/>
+            <memberOf key="att.global.facs" mode="delete"/>
+            <memberOf key=" att.global.linking" mode="delete"/>
+            <memberOf key=" att.global.rendition" mode="delete"/>
+            <memberOf key=" att.global.responsibility" mode="delete"/>
+            <memberOf key=" att.global.source" mode="delete"/>
+            <memberOf key="att.canonical"/>
+            <memberOf key="att.cmc" mode="delete"/>
+            <memberOf key="att.datable" mode="delete"/>
+            <memberOf key="att.editLike" mode="delete"/>
+            <memberOf key="att.personal" mode="delete"/>
           </classes>
           <attList>
-            <attDef ident="when" mode="delete"/>
-            <attDef ident="notBefore" mode="delete"/>
-            <attDef ident="notAfter" mode="delete"/>
-            <attDef ident="from" mode="delete"/>
-            <attDef ident="to" mode="delete"/>
+            <attDef ident="type" mode="change">
+              <valList type="closed" mode="change">
+                <valItem mode="add" ident="main">
+                  <desc versionDate="2025-05-06" xml:lang="en">preferred/normalized form of the
+                    name.</desc>
+                </valItem>
+                <valItem mode="add" ident="variant">
+                  <desc versionDate="2025-05-06" xml:lang="en">alternative form of name due to
+                    different spelling or uncertainty.</desc>
+                </valItem>
+              </valList>
+            </attDef>
+            <attDef ident="n" mode="delete"/>
+            <attDef ident="xml:base" mode="delete"/>
+            <attDef ident="xml:space" mode="delete"/>
+            <attDef ident="subtype" mode="delete"/>
+            <attDef ident="change" mode="delete"/>
+            <attDef ident="facs" mode="delete"/>
             <attDef ident="corresp" mode="delete"/>
             <attDef ident="synch" mode="delete"/>
             <attDef ident="sameAs" mode="delete"/>
@@ -76,26 +126,22 @@
             <attDef ident="prev" mode="delete"/>
             <attDef ident="exclude" mode="delete"/>
             <attDef ident="select" mode="delete"/>
-            <attDef ident="source" mode="delete"/>
             <attDef ident="rend" mode="delete"/>
             <attDef ident="style" mode="delete"/>
             <attDef ident="rendition" mode="delete"/>
-            <attDef ident="type" mode="change">
-              <valList type="closed" mode="change">
-                <valItem mode="add" ident="main">
-                  <desc versionDate="2025-04-06" xml:lang="en">preferred/normalized form of the
-                    name.</desc>
-                </valItem>
-                <valItem mode="add" ident="variant">
-                  <desc versionDate="2025-04-06" xml:lang="en">Alternative form of name due to
-                    different spelling or uncertainty.</desc>
-                </valItem>
-              </valList>
-            </attDef>
+            <attDef ident="source" mode="delete"/>
+            <attDef ident="cert" mode="delete"/>
+            <attDef ident="resp" mode="delete"/>
+            <attDef ident="key" mode="delete"/>
           </attList>
         </elementSpec>
         <elementSpec ident="person" mode="change">
+          <classes mode="change">
+            <memberOf key="att.editLike" mode="delete"/>
+            <memberOf key="att.sortable" mode="delete"/>
+          </classes>
           <attList>
+            <attDef ident="xml:id" mode="change" usage="req"/>
             <attDef ident="rend" mode="delete"/>
             <attDef ident="style" mode="delete"/>
             <attDef ident="rendition" mode="delete"/>
@@ -114,77 +160,20 @@
             <attDef ident="prev" mode="delete"/>
             <attDef ident="exclude" mode="delete"/>
             <attDef ident="select" mode="delete"/>
-            <attDef ident="xml:id" mode="change" usage="req"/>
-          </attList>
-        </elementSpec>
-        <elementSpec ident="div" mode="change">
-          <desc versionDate="2025-04-06" xml:lang="en">is used to structure individual
-            documents.</desc>
-          <attList>
-            <attDef ident="type" mode="change">
-              <desc versionDate="2025-04-06" xml:lang="en">indicates the specific type of the
-                document. All texts of the whole corpus have been categorized into a selected set of
-                document types according to their function and communicative purpose: 'Weisung',
-                'Bericht', 'Bittschrift' and 'Vertrag'.</desc>
-              <valList type="closed" mode="change">
-                <valItem mode="add" ident="weisung">
-                  <desc versionDate="2025-04-06" xml:lang="en">describes instructions from a higher
-                    authority to a subordinate one.</desc>
-                </valItem>
-                <valItem mode="add" ident="bericht">
-                  <desc versionDate="2025-04-06" xml:lang="en">describes 'Protokolle',
-                    'Fahndungslisten' and 'Ausgabenlisten'.</desc>
-                </valItem>
-                <valItem mode="add" ident="bittschrift">
-                  <desc versionDate="2025-04-06" xml:lang="en">describes 'Gesuche' or
-                    'Verteidigungsschreiben' from a subordinate authority to a superior one.</desc>
-                </valItem>
-                <valItem mode="add" ident="vertrag">
-                  <desc versionDate="2025-04-06" xml:lang="en">describes any kind of
-                    contract.</desc>
-                </valItem>
-              </valList>
-            </attDef>
+            <attDef ident="role" mode="delete"/>
+            <attDef ident="sex" mode="delete"/>
+            <attDef ident="age" mode="delete"/>
+            <attDef ident="facs" mode="delete"/>
+            <attDef ident="change" mode="delete"/>
           </attList>
         </elementSpec>
         <elementSpec ident="note" mode="change">
-          <desc versionDate="2025-03-27" xml:lang="en">contains editorial notes or additions by
-            (unknown) authors/hands.</desc>
-          <classes mode="change">
-            <memberOf key="att.cmc" mode="delete"/>
-          </classes>
-          <attList>
-            <attDef ident="type" mode="change">
-              <valList type="closed" mode="change">
-                <valItem mode="add" ident="added">
-                  <desc versionDate="2025-04-06" xml:lang="en">used for additions made by a
-                    different hand. These additions include date or subject annotations, likely
-                    added for purposes of archival organization or record-keeping.</desc>
-                </valItem>
-                <valItem mode="add" ident="editor">
-                  <desc versionDate="2025-04-06" xml:lang="en">is used for editorial
-                    annotations.</desc>
-                </valItem>
-              </valList>
-            </attDef>
-            <attDef ident="subtype" mode="delete"/>
-            <attDef ident="corresp" mode="delete"/>
-            <attDef ident="synch" mode="delete"/>
-            <attDef ident="sameAs" mode="delete"/>
-            <attDef ident="copyOf" mode="delete"/>
-            <attDef ident="next" mode="delete"/>
-            <attDef ident="prev" mode="delete"/>
-            <attDef ident="exclude" mode="delete"/>
-            <attDef ident="select" mode="delete"/>
-            <attDef ident="source" mode="delete"/>
-          </attList>
+          <desc versionDate="2025-05-06" xml:lang="en">contains a note or annotation by the
+            editor.</desc>
         </elementSpec>
         <elementSpec ident="place" mode="change">
           <attList>
-            <attDef ident="xml:id" mode="change" usage="req">
-              <desc versionDate="2025-04-06" xml:lang="en">indicates the type of place.</desc>
-              <valList type="closed" mode="change"> </valList>
-            </attDef>
+            <attDef ident="xml:id" mode="change" usage="req"/>
             <attDef ident="corresp" mode="delete"/>
             <attDef ident="synch" mode="delete"/>
             <attDef ident="sameAs" mode="delete"/>
@@ -205,40 +194,51 @@
           </attList>
         </elementSpec>
         <elementSpec ident="supplied" mode="change">
-          <desc versionDate="2025-04-06" xml:lang="en">signifies text supplied by the transcriber or
-            editor for any reason; for example because the original cannot be read due to physical
-            damage, or because of an obvious omission by the author or scribe. This includes
-            resolutions of reductions.</desc>
+          <desc rend="replace" versionDate="2025-04-28" xml:lang="en">signifies text supplied by the
+            transcriber or editor for any reason; for example because the original cannot be read
+            due to physical damage, or because of an obvious omission by the author or scribe. In
+            this project, this tag is used for additions by the transcriber where the missing
+            content can be reconstructed with high certainty based on context. This does not include
+            the resolution of abbreviations or reductions, for which <gi>ex</gi> is used.</desc>
+          <attList>
+            <attDef ident="resp" mode="change" usage="req"/>
+          </attList>
         </elementSpec>
         <elementSpec ident="gap" mode="change">
-          <desc versionDate="2025-04-06" xml:lang="en">indicates a point where material has been
-            omitted in a transcription, whether for editorial reasons described in the TEI header,
-            as part of sampling practice, or because the material is illegible, invisible, or
-            inaudible. In this project, the element marks characters/words/passages where the text
-            could not be transcribed due to physical damage or illegibility. These omissions stem
-            from the transcription where they are marked with [...]. The number of points
-            corresponds approximately to the number of letters omitted.</desc>
+          <desc rend="replace" versionDate="2025-04-28" xml:lang="en">In this project, the element marks characters, words or
+            passages where the text could not be transcribed due to physical damage or illegibility.
+            These omissions stem from the transcription where they are marked with [...]. The number
+            of points corresponds approximately to the number of letters omitted. It occurs within
+            an <gi>unclear</gi> or a <gi>del</gi> element.</desc>
           <attList>
-            <attDef ident="unit" mode="change">
-              <desc versionDate="2025-04-06" xml:lang="en">names the unit used for the measurement.
-                In this project, the only value used is "char", since in the transcription,
-                omissions are measured in characters.</desc>
+            <attDef ident="unit" mode="change" usage="req">
+              <desc versionDate="2025-04-29" xml:lang="en">names the unit used for the
+                measurement.</desc>
               <valList type="closed" mode="change">
                 <valItem mode="delete" ident="cm"/>
                 <valItem mode="delete" ident="mm"/>
                 <valItem mode="delete" ident="in"/>
-                <valItem mode="delete" ident="line"/>
+                <valItem mode="change" ident="line"><desc versionDate="2025-05-13" xml:lang="en">he value "line" is used for
+                    omissions that are measured in lines by the transcriber.</desc></valItem>
+                <valItem mode="change" ident="char">
+                  <desc versionDate="2025-04-29" xml:lang="en">the value "char" is used for
+                    omissions that are measured in characters by the transcriber.</desc>
+                </valItem>
+                <valItem mode="add" ident="word">
+                  <desc versionDate="2025-04-29" xml:lang="en">The value “word” is used if entire
+                    passages have been omitted from the transcription (e.g. due to deletion or
+                    damage) and are therefore not legible.</desc>
+                </valItem>
               </valList>
             </attDef>
-            <attDef ident="quantity" mode="change">
-              <desc versionDate="2025-04-06" xml:lang="en">specifies the length in the units
-                specified. The number of characters is approximate.</desc>
+            <attDef ident="quantity" mode="change" usage="req">
+              <desc versionDate="2025-04-29" xml:lang="en">specifies the length in the units
+                specified. The number of characters or words is approximate.</desc>
               <valList mode="change"/>
             </attDef>
             <attDef ident="resp" mode="change" usage="req"/>
           </attList>
         </elementSpec>
-        <classRef key="att.dimensions"/>
         <elementSpec ident="org" mode="change">
           <desc versionDate="2025-04-07" xml:lang="en">provides information about an identifiable
             organization such as a business, a tribe, or any other grouping of people. In this
@@ -265,7 +265,70 @@
             </attDef>
           </attList>
         </elementSpec>
-      </schemaSpec>
+        <elementSpec ident="unclear" mode="change">
+          <desc versionDate="2025-04-29" xml:lang="en">contains a word, phrase, or passage which
+            cannot be transcribed with certainty because it is illegible in the source. <gi>gap</gi>
+            inside of <gi>unclear</gi> describes an illegible position due to the reason specified
+            in the <att>reason</att> attribute of <gi>unclear</gi>.</desc>
+          <attList>
+            <attDef ident="reason" mode="change">
+              <valList mode="change">
+                <valItem mode="add" ident="damage">
+                  <desc versionDate="2025-04-28" xml:lang="en">describes illegibility due to any
+                    physical damage to the material, such as mildew, stains, tears etc.</desc>
+                </valItem>
+                <valItem mode="delete" ident="inaudible"/>
+                <valItem mode="delete" ident="background_noise"/>
+                <valItem mode="delete" ident="eccentric_ductus"/>
+              </valList>
+            </attDef>
+          </attList>
+        </elementSpec>
+        <elementSpec ident="taxonomy" mode="change">
+          <desc versionDate="2025-04-28" xml:lang="en">defines a typology for categorizing the texts
+            based on their function and communicative purpose. Each category indicates the specific
+            type of the document: 'Weisung', 'Bericht', 'Bittschrift' and 'Vertrag'.</desc>
+        </elementSpec>
+        <elementSpec ident="category" mode="change">
+          <desc versionDate="2025-04-28" xml:lang="en">contains an individual descriptive category,
+            possibly nested within a superordinate category, within a user-defined taxonomy. Defines
+            an individual text type within the project's taxonomy for categorizing text
+            types.</desc>
+        </elementSpec>
+        <elementSpec ident="catDesc" mode="change">
+          <desc versionDate="2025-04-28" xml:lang="en">describes some category within a taxonomy or
+            text typology.</desc>
+        </elementSpec>
+        <elementSpec ident="addSpan" mode="change">
+          <classes mode="change">
+            <memberOf key="att.global.rendition"/>
+            <memberOf key="att.global.responsibility"/>
+            <memberOf key="att.placement"/>
+            <memberOf key="att.dimensions" mode="delete"/>
+            <memberOf key="att.global" mode="delete"/>
+            <memberOf key="att.transcriptional" mode="delete"/>
+            <memberOf key="att.typed" mode="delete"/>
+          </classes>
+          <attList>
+            <attDef ident="cert" mode="delete"/>
+          </attList>
+        </elementSpec>
+        <elementSpec ident="add" mode="change">
+          <classes mode="change">
+            <memberOf key="att.global.rendition"/>
+            <memberOf key="att.global.responsibility"/>
+            <memberOf key="att.placement"/>
+            <memberOf key="att.cmc" mode="delete"/>
+            <memberOf key="att.dimensions" mode="delete"/>
+            <memberOf key="att.global" mode="delete"/>
+            <memberOf key="att.transcriptional" mode="delete"/>
+            <memberOf key="att.typed" mode="delete"/>
+          </classes>
+          <attList>
+            <attDef ident="cert" mode="delete"/>
+          </attList>
+        </elementSpec>
+      <elementSpec ident="ab" mode="change"><desc versionDate="2025-05-08" xml:lang="en">is used for later additions by other hands that serve archival or administrative purposes, such as subject or dating notes and are not part of the original document text.</desc><attList><attDef ident="resp" mode="change" usage="req"/></attList></elementSpec></schemaSpec>
     </body>
   </text>
 </TEI>
