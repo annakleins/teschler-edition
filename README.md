@@ -5,7 +5,7 @@ Repository für das **Projektseminar PT im Sommersemester 2025**
 Projekt: **Teschler-Edition**
 
 Dieses Repository dokumentiert den aktuellen Projektstand für die Edition der Texte des Teschler-Konvoluts. Es enthält eine Auswahl an TEI-Dokumenten, die weitgehend fertig sind.  
-Die ODD-Datei und die Listen-Dateien (Orte, Personen, Organisationen) werden regelmäßig aktualisiert.
+Die ODD-Datei und die Listen-Dateien (Orte, Personen, Organisationen) sowie die Taxonomie und Schematron-Regeln werden regelmäßig aktualisiert.
 
 ## Ordnerstruktur
 
@@ -17,8 +17,12 @@ Die ODD-Datei und die Listen-Dateien (Orte, Personen, Organisationen) werden reg
   - `org.xml`: Organisationen
   - `orte.xml`: Orte
   - `personen.xml`: Personen
+    sowie eine projektspezifische Taxonomie für Kategorien zur Texttypenzuordnung: `texttypes-tax.xml`
 - `odd/` enthält eine ODD zur Dokumentation von Editionsentscheidungen. In Arbeit, wird kontinuierlich aktualisiert.
 - `schema/` enthält projektspezifisches Schema, das auf ODD basiert.
+- `schematron/` enthält zwei Dateien mit Schematron-Regeln zur Validierung der TEI-kodierten Dokumente:
+  - `data.sch`: enthält Schematron-Regeln für die kodierten Schriftstücke in `data/`.
+  - `lists.sch`: enthält Schematron-Regeln für die ENtitätslisten in `lists/`.
   
 ---
 
