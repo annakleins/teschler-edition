@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Exequien betr. IKM Maria, 17. Mai 1646</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1646-05-17"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JHS">Johann Heinrich Schez</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1646-05-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d63"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1646-05-17">17. V. 1646</date></ab>
+                    <ab resp="#VI1">praes<ex>entatum</ex> exeqien <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="3"/></unclear> pro
+                            imp<unclear resp="#VD" reason="damage">er</unclear>atrice ep<unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="1"/>
+                            <gap unit="char" quantity="2"/>
+                            <gap unit="char" quantity="3"/></unclear> ib <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="10"/></unclear> per acta in
+                            H<unclear resp="#VD" reason="damage">aus die</unclear> 21. maii 46 in
+                        Schladming die 1. juni 16<unclear resp="#VD" reason="damage"
+                        >46</unclear></ab>
+                    <ab resp="#VI1">Exequien pro <persName ref="p_MAvS">imperatrice Maria</persName>
+                        <date when="1646"><unclear resp="#VD" reason="faded"
+                        >1</unclear>646</date></ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edl
+                                und hochgelehrten unserm besonders lieben rathsfreundt Alberto Wid-
+                                man s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    d<ex>octo</ex>ri und <roleName>pfarrherrn zu <placeName
+                                        ref="../lists/orte.xml#o_Haus">Hauß</placeName></roleName>
+                                etc.</persName></salute></opener>
+                    <pb/>
+                    <p>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürstl<ex>ichen</ex>
+                                salzburg<ex>ischen</ex> consis- torii, zu den geistlichen sachen
+                            ver- ordnete praesident und räthe etc.</orgName></p>
+                    <p>Unsern grues und fr<ex>eundlichsten</ex> dienst zuvor, <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdiger edl und hochgelehrter
+                            besonders lieber rathsfreundt.</rs></p>
+                    <p>Demnach gott der allmechtig seinem unerforsch- lichen willen nach, der
+                            <persName ref="../lists/personen.xml#p_MAvS">jezt regierenden
+                                khay<ex>serlichen</ex> may<ex>estät</ex> gemahlin die
+                            allerdurchleichtigiste gros- mechtigiste fürstin und frau, frau Mariam
+                            römische khayserin, auch zu Hungarn und Böhaimb khünigin etc.
+                            erzherzogin zu Össterreich etc. geboren infantin zu Hispanien etc. unser
+                                allerg<ex>nädigi</ex>ste frau</persName> auß disem zergenglichen
+                        verhoffentlich zu dem ewigen leben ganz gnedigelich abgefordert da- hiro
+                        sich in allweg gebühren will, das dero abgeleibten seele zu trost und hail
+                        die ge- wohnlich christlich und schuldige exequio gebühr- endermassen
+                        ferderlich begangen und gehalten werden. Als ist in namen des <rs
+                            ref="../lists/personen.xml#p_PL">hochwürdigisten unsers genedigisten
+                            fürsten und herrn zu Salzburg etc.</rs> unser hiemit ernstlicher bevelch
+                        an euch das bey an- verthrauten euren gottsheüsern für hechsternant ihrer
+                            <rs ref="../lists/personen.xml#p_MAvS">khay<ex>serlichen</ex>
+                                may<ex>estät</ex> etc. frau gemahlin</rs> numehr aller- seligist
+                        zugedenkhen, die billich und schuldige exequio auf fürderlichst und
+                        vlaissigist angestelt, und das volckh zuvor auf offner canzl hierzue
+                        vleissig <pb xml:id="d64"/> ermahnet, und also in disem das wenigist nicht
+                        ver- absaumbt werde. Hieran beschicht hochstgedacht ihrer
+                            hochfürst<ex>lichen</ex> g<ex>naden</ex> g<ex>nädiglich</ex>ster
+                        bevelch, und von derowegen unser zuverlessiger will und main- ung, und wür
+                        verbleiben euch benebens mit fr<ex>eundlichstem</ex> guetem willn wolbey
+                        gethan.</p>
+                    <closer><dateline><placeName ref="..lists/orte.xmlo_Sbg">Salzburg</placeName>
+                            den <date when="1646-05-17">17. maii anno 1646</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_JHS">Johann Heinrich Schez
+                                        <roleName>d<ex>es</ex> h<ex>ochfürstlichen</ex>
+                                    salzburgischen raht und consistorial
+                                canzler</roleName></persName></signed></closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

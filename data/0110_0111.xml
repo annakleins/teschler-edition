@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Beschreibung magischer Praktiken durch die Khrahamerin /
+                    Erläuterungen zum Fall Taschler, Khrahamerin, 4. Jänner 1643</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1643-01-04"/>
+                            <filiation type="antigraph">Vermutlich Entwurf einer späteren
+                                Reinschrift, die versendet wurde</filiation>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                    <date when="1643-01-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName>unbekannt</persName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d110"/>
+                <p>ps</p>
+                <p><persName ref="../lists/personen.xml#p_LT">Ludwig Taschler <roleName>riemer
+                            alhie</roleName></persName> ist weg<ex>en</ex> seines verbrechens von
+                    der weltlich<ex>en</ex> obrigkhait meist abgestrafft word<ex>en</ex> ( ausser
+                    was für über gang<ex>en</ex> ist immediate post fact<ex>um</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                        /></unclear>ss<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="3"/></unclear>t wie ich for dis<ex>en</ex> berricht das hat er
+                        sel<unclear resp="#VD" reason="damage">bst</unclear> bestand<ex>en</ex> in
+                    pfarrhof d<ex>en</ex>
+                    <date>30. febr<ex>uarii</ex></date> im baysein <persName>Lore<unclear resp="#VD"
+                            reason="damage">nz</unclear> Perenh<unclear resp="#VD" reason="faded"
+                                ><gap unit="char" quantity="4"/></unclear></persName>
+                    <unclear resp="#VD" reason="faded">un</unclear>d he<unclear resp="#VD"
+                        reason="faded">rr</unclear>n <persName>Dietrich <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="2"/></unclear>lde
+                                <roleName>bu<supplied resp="#VD" reason="damage">rgern</supplied>
+                            alhie</roleName></persName> dahero habe ich st<unclear resp="#VD"
+                        reason="damage"><gap unit="char" quantity="3"/></unclear>helt<unclear
+                        resp="#VD" reason="damage"><gap unit="char" quantity="4"/></unclear>t der
+                    gene <unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"
+                        /></unclear>g<ex>en</ex> resolutir <rs>e<ex>uer</ex> hochw<supplied
+                            resp="#VD" reason="damage">ohlgeboren</supplied>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="7"
+                            /></unclear></rs> bis auf weitere ordinarii. <placeName
+                        ref="../lists/orte.xml#o_Haus">Haus</placeName> d<ex>en</ex>
+                    <date when="1643-01-04">4. jan<ex>nuar</ex> 164<unclear resp="#VD"
+                            reason="damage">2</unclear></date></p>
+                <p><persName ref="../lists/personen.xml#p_BS">Barbara Khrhamerin</persName> ( wie
+                    ich von <unclear resp="#VD" reason="damage">w</unclear>eitt<ex>e</ex>n
+                        vernomb<ex>en</ex>) ist vom verwalter per<unclear resp="#VD" reason="damage"
+                            ><gap unit="char" quantity="6"/></unclear> gleich wol bestrafft
+                        word<ex>e</ex>n an<unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="1"/></unclear> semp<ex>er</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"/></unclear>
+                        baptis<unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"
+                        /></unclear>, darauf er sich vil verstehet.</p>
+                <p>Dise <persName ref="../lists/personen.xml#p_BS">Khrahamerin</persName> wider
+                        <unclear resp="#VD">gschhoss</unclear>
+                    <unclear resp="#VD"><gap unit="char" quantity="1"/></unclear> braucht dise sach
+                    zum erst<ex>e</ex>n ain schoff schaer darumb<ex>e</ex>n sie wickhln thut ain
+                    faden. Über d<ex>en</ex> fad<ex>e</ex>n noch was saubers legt die schoor an des
+                        orth<ex>en</ex> da d<ex>er</ex> mensch das schoff ha<unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="1"/></unclear> und saagt an
+                    darüber zu bett. Wan sie fertig ist mit ihr<ex>e</ex>m <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="1"/></unclear>auben geb<unclear
+                        resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear>
+                    <unclear resp="#VD" reason="faded"><gap unit="char" quantity="5"
+                        /></unclear>bt<unclear resp="#VD" reason="faded"><gap unit="char"
+                            quantity="3"/></unclear> das werkh was <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="2"/></unclear>b <unclear
+                        resp="#VD" reason="faded"><gap unit="char" quantity="2"/></unclear>
+                        fad<ex>e</ex>n herumb <unclear resp="#VD" reason="faded"
+                        >ge</unclear>bund<ex>e</ex>n ein<ex>e</ex>n seind die <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="2"/></unclear>d es fadens bei
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"
+                    /></unclear>t be<unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"
+                        /></unclear> gabs anzaig sei <unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="3"/></unclear> aber reich wais au<unclear
+                        resp="#VD" reason="faded"><gap unit="char" quantity="1"/></unclear>
+                        and<unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"
+                        /></unclear>t<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="1"/></unclear>h<unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="2"/></unclear> es <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="3"/></unclear>.</p>
+                <p>Für <supplied resp="#VD">d</supplied>as <unclear resp="#VD" reason="faded"><gap
+                            unit="char" quantity="1"/></unclear>ues <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="1"/></unclear>e<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="3"/></unclear>r handlet sie
+                    also <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                        /></unclear> mus <unclear resp="#VD" reason="faded"><gap unit="char"
+                            quantity="3"/></unclear> ich <unclear resp="#VD" reason="faded"><gap
+                            unit="char" quantity="1"/></unclear> der <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="3"/></unclear>, mit ain
+                        fad<ex>e</ex>n thuet <unclear resp="#VD" reason="faded"><gap unit="char"
+                            quantity="3"/></unclear> in abmess<ex>e</ex>n, als dan wikhlet
+                        d<ex>en</ex> fad<ex>e</ex>n umb <unclear resp="#VD" reason="faded"><gap
+                            unit="char" quantity="6"/></unclear> und beth darauf.</p>
+                <p>Für <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear>
+                    verzauberten <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                        /></unclear>deren, hat sie ain ab<unclear resp="#VD" reason="faded"
+                        >son</unclear>der liches gebeth also den man <unclear resp="#VD"
+                        reason="faded">wol</unclear> sag<ex>e</ex>n <unclear resp="#VD"
+                        reason="faded"><gap unit="char" quantity="3"/></unclear> ain <unclear
+                        resp="#VD" reason="faded"><gap unit="char" quantity="2"/>
+                        <gap unit="char" quantity="5"/></unclear>b <unclear resp="#VD"
+                        reason="faded">ander</unclear>.</p>
+                <pb xml:id="d111"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>,
+                            <date when="1642-01-04">4. I. 1642</date></ab>
+                </div>
+                <div>
+                    <p>Nun dise ist in d<ex>e</ex>m ambt hoff die beste noch welliches gnugsamb zu
+                            seh<ex>en</ex>. Dan zum ersten hat verwalter sie nit well<ex>e</ex>n
+                            verschaff<ex>e</ex>n.</p>
+                    <p>Zum andern wie das hoff gericht ihme anbevolch<ex>en</ex> sie <unclear
+                            resp="#VD" reason="faded">v</unclear>erhafft zu nem<unclear resp="#VD"
+                            reason="faded">ben</unclear> so hat er sie zwar die eiss<ex>e</ex>n
+                            leg<ex>e</ex>n lassen aber nur in sie g<ex>e</ex>sindl stub<ex>e</ex>n
+                        zu ihr habt <unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="1"/></unclear>edar m<unclear resp="#VD" reason="damage"
+                                ><gap unit="char" quantity="4"/></unclear> ge<unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="3"/></unclear>gt.</p>
+                    <p><unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear>
+                            dem<unclear resp="#VD" reason="damage">e</unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"
+                            /></unclear> er erlaubnus vom hoff gericht <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="7"/></unclear> etlich tag hat
+                        er sie led<unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"
+                            /></unclear> lass<ex>en</ex>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="12"
+                            /></unclear>zet für ain <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="4"/></unclear> für über gang und was er
+                            <unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/>
+                            <gap unit="char" quantity="1"/></unclear>errie<unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="1"/>
+                            <gap unit="char" quantity="2"/></unclear>b<ex>e</ex>n des weil zu
+                            seh<ex>en</ex> sein und ist <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="5"/></unclear>erth das sie selbich sach für
+                            <unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"
+                            /></unclear> handt<unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="10"/></unclear> hat und <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="2"/></unclear>tleg<ex>en</ex>
+                            wid<ex>er</ex> sehen, das wans <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="1"/></unclear>e <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="7"/></unclear> bin,
+                            eb<ex>en</ex> diselbige khrankhait d<unclear resp="#VD" reason="damage"
+                                ><gap unit="char" quantity="2"/></unclear>t<unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="1"/></unclear>, <unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="11"/></unclear>n
+                            khom<ex>e</ex>n # <del>hat also desto mehr</del></p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
+                                d<ex>en</ex>
+                            <date when="1643-01-04"><unclear resp="#VD" reason="damage">4.</unclear>
+                                    jan<supplied resp="#VD">uar</supplied> 1643</date></dateline>
+                        Wan das landt <unclear resp="#VD" reason="damage">g</unclear>eri<unclear
+                            resp="#VD" reason="damage">cht</unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="1"
+                            /></unclear>au<unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="1"/></unclear> khom<unclear resp="#VD" reason="damage"
+                                ><gap unit="char" quantity="2"/></unclear> wirt man wol
+                            seh<ex>e</ex>n, <unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="4"/></unclear> dra<unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="7"/></unclear>stehet.</closer>
+                </div>
+                <div>
+                    <ab resp="#VI1">praes <unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="2"/>
+                            <gap unit="char" quantity="3"/></unclear>
+                        <persName ref="../lists/personen.xml#p_LT">Ludow<supplied resp="#VD">ig
+                                Teschler</supplied></persName>
+                        <persName ref="../lists/personen.xml#p_BS">Khrahamerin</persName></ab>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

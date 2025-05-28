@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Vernehmungsprotokoll in Sachen Aberglaube (superstitio), 1642</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1642"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d11"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
+                        <date when="1642">1642</date></ab>
+                    <ab resp="#VI1">Examen des <persName ref="../lists/personen.xml#p_LT">Ludwig
+                            Taschlers <roleName>burger <unclear resp="#VD" reason="faded"
+                                    >und</unclear> riemer <unclear resp="#VD" reason="faded"
+                                    >zu</unclear>
+                                <placeName ref="../lists/orte.xml#o_Haus"
+                                >Hauß</placeName></roleName></persName></ab>
+                    <ab resp="#VI1">In puncto superstitionis <date when="1642">1642</date></ab>
+                </div>
+                <pb/>
+                <div>
+                    <p>
+                        <del><gap unit="line" quantity="7"/></del>
+                    </p>
+                    <p>2. <persName ref="../lists/personen.xml#p_CW">Christian, <roleName><persName
+                                    ref="../lists/personen.xml#p_MW">Martin Wolfens <roleName>burger
+                                        und schmidts</roleName></persName> daselbst eheleiblicher
+                                sohn</roleName>, alters bey 15 jaren,</persName> bekhennt daß
+                        gemelter <persName ref="../lists/personen.xml#p_LT">Teschler</persName> ime
+                        zu dreymallen angesprochen, und ge- beten, er woll ime, wan er zu alter
+                        diennen werde, ain beischl, so in roten leder zusam<ex>m</ex>en genät warr,
+                        undter d<ex>as</ex> altar tuech hinein legen, damit daß h<ex>eilige</ex>
+                        meeß opfer daryber gelesen werde. Wülches er ime anfangs zwaymall<ex>e</ex>n
+                        abgeschlagen, und sich dessen verwidert, d<ex>as</ex> dritemall aber in
+                        erwegung er ime zuegesagt, daß in der <orgName
+                            ref="../lists/org.xml#org_KOh">khürchen zu Obernhauß</orgName> auch
+                        schon were daryber meeß gelesen worden, hab er darzue verwilliget, und sich
+                        dessen den <date when="1642-08-10">10. augustii</date> negstverschinen, als
+                        an einem sontag und vässt S<ex>ank</ex>t Lorenzz <add place="margin"
+                            >understandten</add> nach verrichtung <add place="above">des</add>
+                        godtsdienst, habe <rs ref="../lists/personen.xml#p_MPfH">der mesner</rs>
+                        alda als er die liechter außge- lescht und den altar zuegedeckht,
+                            solch<ex>e</ex>n beischls wargenom<ex>me</ex>n, selbiges <add
+                            place="above">erhebt</add> und <persName
+                            ref="../lists/personen.xml#p_HM">herrn Martin</persName>, so
+                        d<ex>e</ex>n godts- dienst v<ex>er</ex>richt gehabt, geben. Wie merbesagter
+                            <persName ref="../lists/personen.xml#p_LT">Teschler</persName> selbiges
+                        von ime widerumb<ex>e</ex>n begerth, hab er ime, wie verstandt<ex>e</ex>n
+                        angedeit, daß selbiges durch den <unclear resp="#VD" reason="faded"
+                            >mesner</unclear> seye gemelt<ex>e</ex>n <persName
+                            ref="../lists/personen.xml#p_HM">herrn Martin</persName> zue <unclear
+                            resp="#VD" reason="damage">ge</unclear>stelt worden, solte sich
+                        daselbsten da<unclear resp="#VD" reason="damage">ru</unclear>mb<ex>e</ex>n
+                        melden, <unclear resp="#VD" reason="faded">welc</unclear>hes dan
+                        beschechen.</p>
+                    <pb xml:id="d12"/>
+                    <p>Habe sonnsten destwegen von ime nichts <unclear resp="#VD" reason="faded"
+                            >em-</unclear>
+                        <supplied resp="#VD" reason="faded">pf</supplied>ang<ex>e</ex>n allein daß
+                        er ime etwas von obst zugeb<ex>e</ex>n versproch<ex>e</ex>n gehabt.</p>
+                    <p>Vorgemelter <persName ref="../lists/personen.xml#p_LT">Teschler</persName>,
+                        alters bey 24 jar<ex>e</ex>n noch unverheyrath, ist anfangs deß be- sagten
+                            <rs ref="../lists/personen.xml#p_CW">schmidts bueben</rs> gethannen
+                        aussag sovil bestendtig, daß er aber, daß angezognes beischl, in der
+                            <orgName ref="../lists/org.xml#org_KOh">khürchen zu Obern-
+                            hauß</orgName> auch solte hab<ex>e</ex>n underlegen und dar- yber meeß
+                        lesen lassen, thuet er wid<ex>er</ex>sprech<ex>e</ex>n. Gibt auch für, daß
+                        er solches <date when="1640">vor zway jar<ex>e</ex>n</date>, von einem <rs
+                            ref="../lists/personen.xml#p_AL">arzt zu Linz</rs>, dessen
+                            nam<ex>me</ex>n ime nitbewust, bekom<ex>m</ex>en hete, welcher ime
+                        angedeit, d<ex>aß</ex> solche sachen wann ers bey ime trage, guet und
+                        gerecht weren, für hauen, stechen, und schiessen, wurde auch sonsten in
+                        einem handtwerch handlungen, auch auf dem landt und reisen, guet glickh
+                            hab<ex>e</ex>n, vor besen khranckh- heiten und allem gespenstsichen sein
+                        thuet auch nit widersprechen, daß er sich umb angezognes beischl sowollen
+                        bey <persName ref="../lists/personen.xml#p_HM">her<supplied resp="#VD"
+                                >rn</supplied> Martin</persName>, als auch dem <roleName
+                            ref="p_MPfH">mesner</roleName> angemelt.</p>
+                    <p>13 Nach solchem seinem unbestendtigen fürgeb<ex>e</ex>n ist <persName
+                            ref="../lists/personen.xml#p_MPfOh">Martin Holzer <roleName>mesner zu
+                                    gemelt<ex>e</ex>m <orgName ref="../lists/org.xml#org_KOh"
+                                    >Obernhauß</orgName></roleName></persName> auch bespracht
+                        worden, der dan hieryber bekhendtlich außgesagt, daß am abent vor
+                        negstverschinen St. Margarethentag, merbemelter <persName
+                            ref="../lists/personen.xml#p_LT">Teschler</persName> als er von <add
+                            place="above"><placeName ref="../lists/orte.xml#o_Haus"
+                            >Hauß</placeName></add> nach <placeName ref="../lists/orte.xml#o_Oh"
+                            >Obernhauß</placeName> d<ex>as</ex> meßgewandt und andere zum
+                        godtsdienst notwendige sach<ex>e</ex>n, getragen, biß in d<ex>as</ex>
+                        Herzmayrfelt, nachgangen, ime der- mass<ex>e</ex>n so starckh gebeten, er
+                        soll ime dises beischl den negst<ex>e</ex>n tag hernach, wie auch den
+                        daraufvolgenten sontag, wan der godtsdienst <unclear resp="#VD"
+                            reason="damage"><gap unit="word" quantity="3"/></unclear></p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

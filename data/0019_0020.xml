@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Vorwurf v. Veruntreuung und Zölibatsbruch gg. Gusterer u.d.
+                    Vikar vom Hl. Blut, 1644</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1644"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                    <date when="1644"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_GvTuH">Guidobald <roleName>Graf von
+                            Thun</roleName></persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                </correspAction>
+                <correspContext>
+                    <ref type="prev" target="0017_0018.xml">Widman verprügelt zwei Priester
+                        (Nachfrage), 6. Juli 1644</ref>
+                </correspContext>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bittschrift"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d19"/>
+                <p>Den <persName ref="../lists/personen.xml#p_JG"
+                            ><roleName>landpfahr<ex>e</ex>n</roleName> Joanne<ex>m</ex>
+                        Guster</persName> betreffent quoad formator, ich wais weiters nicht, als wos
+                    des pro thocoll mit sich bringt, man wirt ia mir und d<ex>em</ex>
+                        verstorbe<ex>ne</ex>n <persName ref="../lists/personen.xml#p_HT">heren
+                            <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                            /></unclear>o<unclear resp="#VD" reason="illegible"><gap unit="char"
+                                quantity="4"/></unclear> Tez<ex>e</ex>n</persName> mehr
+                        glaub<ex>en</ex> als ein sollich<ex>e</ex>n.</p>
+                <p>Das ich aber soll 2 priester mit straich<ex>en</ex> überzog<ex>en</ex>
+                        hab<ex>en</ex> in visitae, da redet der p<ex>ri</ex>ester die warhait nit,
+                    den ich hab mei leb<ex>e</ex>n lang vil geschwig<ex>en</ex> in d<ex>en</ex>
+                    visitaten, khain gaistl<ex>ic</ex>h<ex>e</ex>n khein straich nit geb<ex>en</ex>
+                    es khundts auch gott nit red<ex>en</ex>, vil schwaig<ex>en</ex>
+                        mensch<ex>en</ex>.</p>
+                <p>Das ist wol wahr das 2 gar üble d<ex>er</ex> z<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="3"/></unclear>t<ex>en</ex> vil
+                    priester verhand<ex>en</ex> gewes seindt als der <roleName
+                        ref="../lists/personen.xml#p_VhB">vicari<ex>us</ex> bei d<ex>em</ex>
+                            h<ex>eiligen</ex> bluth</roleName> und <rs>vicari<ex>us</ex> p<unclear
+                            resp="#VD" reason="illegible"><gap unit="char" quantity="2"
+                        /></unclear>so ad s<ex>anctum</ex> Leonard<ex>um</ex></rs> leb windisch
+                    matrei d<ex>as</ex> bei d<ex>em</ex> h<ex>eiligen</ex> bluth über des das er die
+                        <rs>concubi</rs> in die 36 jahr bei sich gehabt d<ex>en</ex> priester
+                        an<ex>n</ex>o <unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="4"/></unclear> ch copuliert dest halb<ex>en</ex> er in
+                    carcerit word<ex>en</ex> und d<ex>en</ex> prister schloß gewes<ex>e</ex>n, so
+                    hat er von dem h<ex>eiligen</ex> bluth die schonsten substatien et velae von
+                        d<ex>er</ex> chirch<ex>en</ex> herab genonb<ex>e</ex>n gehabt, in sein und
+                    seiner <rs>concubi</rs> truch<ex>en</ex> gespert dessen mir durch die
+                        z<ex>e</ex>ch brobst erinert word<ex>en</ex>, darauf hinab mit harter mihe
+                    die truchen eroffnet wie aber <persName ref="../lists/personen.xml#p_HT">her
+                            <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                            /></unclear>o<unclear resp="#VD" reason="illegible"><gap unit="char"
+                                quantity="3"/></unclear> Töz</persName> aus der truchen die
+                        vorg<ex>enannt</ex> hraus genonb<ex>e</ex>n erwischt der holte
+                        sein<ex>en</ex> stab deren <unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="2"/></unclear> ein senes hamer und spiz
+                        gewes<ex>e</ex>n, vil über d<ex>en</ex> heren, ich schrei <persName
+                        ref="../lists/personen.xml#p_HT">her Tez</persName> d<ex>er</ex> schaw auf
+                    zu allem glüch erd<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="3"/></unclear> ihn bei dem armb, sonst hete d<ex>er</ex> alte
+                    ihne und mich derschlagen khein streich ist ihme von was nit
+                        wid<ex>er</ex>steh<ex>e</ex>n von mir gar nicht berait als das ich im han
+                    gesagt ob er ain merder sei</p>
+                <pb xml:id="d20"/>
+                <p>d<ex>er</ex>
+                    <rs>ein vcari<ex>us</ex></rs> ist meines bedun<supplied resp="#VD"
+                        >khen</supplied> ein religios gewes<ex>e</ex>n aber darueben ein lebendig
+                    teuffl d<ex>er</ex> hab die conubin und 4 od<ex>er</ex> 5 khinden gehabt hed
+                    werden t<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                        /></unclear> ich gewes<ex>e</ex>n auch mit heiss<ex>e</ex>n also das die
+                        weltl<ex>ic</ex>he obigkheit von windisch materei <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="3"/></unclear>d<unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="3"/></unclear>st
+                    sicher gewes<ex>e</ex>n, und mir ersucht word<ex>e</ex>n ihre ab zu
+                        schoff<ex>e</ex>n aber dernäb<ex>e</ex>n wol gewarnet wol ocht zu
+                        geb<ex>e</ex>n auf das er <unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="3"/></unclear>s nit ein schad<ex>e</ex>n zu fieget
+                    welches mir gethan ihme gute wort gäb<ex>e</ex>n aber hert für was <unclear
+                        resp="#VD" reason="illegible">beg<ex>e</ex>n</unclear> khind<ex>e</ex>n
+                    darof von si<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="5"
+                        /></unclear> entsezt, aber wol nit mit ainich straich beschwert.</p>
+                <p>Wie mir hernach zu d<ex>e</ex>n landfaren zu Winkhlern khom<ex>en</ex>, er het
+                    darvon gewelt daraus desselbiges schrib<ex>e</ex>n wekh genonb<ex>e</ex>n
+                        word<ex>en</ex> solliche gsed<ex>e</ex>n seit<ex>e</ex>n oben <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="1"/></unclear>
+                    <unclear resp="#VD" reason="illegible">arnth<ex>e</ex>n</unclear> ge<unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="3"/></unclear>
+                    er.</p>
+                <p>Weil nun er so khoch mich dise fel<unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="2"/></unclear>h <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="1"/></unclear>gibt ain
+                        <orgName ref="../lists/org.xml#org_KSbg">hochw<ex>ürdiges</ex>
+                            consis<ex>torium</ex></orgName> wirt ihre wissen die gebierende straff
+                    aus zu trag<ex>en</ex> ain andr<ex>e</ex>n zu ain <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="5"/></unclear>
+                    <addSpan spanTo="#a01" place="margin"/>ist er <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear> bei mir ge-
+                        wes<ex>e</ex>n alhie von mir begeret bloß ein sch<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear> das er
+                        priest<ex>er</ex> sei auf ain sch<unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="2"/></unclear> ihro g<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear> gn<ex>aden</ex>
+                    von <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                        /></unclear>en w<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="2"/></unclear> werde ihre am<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="3"/></unclear>b<ex>e</ex>n
+                    hete <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                        /></unclear> er<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="2"/></unclear>ssung ich aber ihme nach Salzburg zu p<unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="2"
+                        /></unclear>th<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="1"/></unclear>eal gewis<ex>e</ex>n<anchor xml:id="a01"/></p>
+                <p>Weil we zu Lavant soll co<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="5"/></unclear>et word<ex>e</ex>n sein aldort mag er seine
+                        formal<ex>e</ex>n suech<ex>e</ex>n aber er ist d<ex>e</ex>n ihr
+                        f<ex>ü</ex>r<ex>stliche</ex> g<ex>naden</ex> her<ex>e</ex>n <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="5"/></unclear> gar
+                    zu wol bekhant. <unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="2"/></unclear>aut nit<unclear resp="#VD" reason="illegible"
+                            ><gap unit="char" quantity="1"/></unclear> hiermit<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="1"/></unclear>.</p>
+                <closer>Dem <persName ref="../lists/personen.xml#p_GvTuH">hochw<ex>ürdigen</ex> hoch
+                        und wol gebor<ex>e</ex>n herrn Guidobaldn grav<ex>e</ex>n von
+                        Thun</persName> thumb denent<ex>e</ex>n auch den <rs
+                        ref="../lists/org.xml#org_KSbg">hochw<ex>ürdigen</ex> edl<ex>e</ex>n und
+                        hoch gelert<ex>en</ex> herrn hochfür<ex>stliches</ex> consistorii zu
+                        Salzburg wolverordnet<ex>e</ex>n herr<ex>e</ex>n praesident director und
+                            rath<ex>e</ex>n meinen genedig<ex>en</ex> und hochge bittend<ex>e</ex>n
+                        herrn.</rs>
+                    <dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                        >Salzburg</placeName></dateline></closer>
+            </div>
+        </body>
+    </text>
+</TEI>

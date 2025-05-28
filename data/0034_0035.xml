@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="de">Reinschrift/Bericht zu <ref target="0010.xml">Datei
-                        10</ref>/<ref target="0011.xml">Datei 11</ref></title>
+                <title xml:lang="de">Reinschrift/Bericht zu <ref target="0009_0010.xml">Datei 10</ref>/<ref target="0011_0012.xml">Datei 11</ref>, 25. September 1642</title>
                 <respStmt>
                     <resp>Transkription und Identifizierung der beteiligten Hände</resp>
                     <persName xml:id="VD">Veronika Drescher</persName>
@@ -35,6 +35,7 @@
                     <msIdentifier>
                         <repository>Katholisch-Theologische Fakultät der Universität
                             Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
                     </msIdentifier>
                     <msContents>
                         <msItem>
@@ -51,24 +52,6 @@
                     Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
                         >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
             </editorialDecl>
-            <classDecl>
-                <taxonomy xml:id="textTypes">
-                    <category xml:id="weisung">
-                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
-                            untergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="bericht">
-                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
-                    </category>
-                    <category xml:id="bittschrift">
-                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
-                            an eine übergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="vertrag">
-                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
-                    </category>
-                </taxonomy>
-            </classDecl>
         </encodingDesc>
         <profileDesc>
             <correspDesc>
@@ -84,14 +67,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="#textTypes" target="#bericht"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
-            <pb/>
-            <div xml:id="d34">
+            <div>
+                <pb xml:id="d34"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
                         <date when="1642-09-25">25. IX. 1642</date></ab>
@@ -100,10 +83,10 @@
                         >1642</date></ab>
                 </div>
                 <div>
-                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_FbKSbg">hochwürdig
+                    <opener><salute>Dem <roleName ref="../lists/personen.xml#p_FbKSbg">hochwürdig
                                 wollgebornn edl gestreng, hochgelerth und bessten
                                     hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex>
-                                    hochleb<ex>lichen</ex> herrn statthalter hofcannzler</persName>
+                                    hochleb<ex>lichen</ex> herrn statthalter hofcannzler</roleName>
                             unnd anndern hofräthen daselbsten unnzern genedig unnd hochgebiettundten
                             herrn</salute></opener>
                     <pb/>
@@ -134,11 +117,7 @@
                         widert, daß dritemall aber, in erwägung er ime vorge- sagt, daß in der
                             <orgName ref="../lists/org.xml#org_KOh">khürchen zu Obernhauß</orgName>
                         auch schon were daryber määß geläsen worden, hab er darzue verwilliget </p>
-                </div>
-            </div>
-            <div xml:id="d35">
-                <div>
-                    <pb/>
+                    <pb xml:id="d35"/>
                     <p>vnnd sich dässen den <date when="1642-08-10">10. augusti</date>
                         negstverschinen, als an ainem sontag, vnd vässt S<ex>ank</ex>t Lorenzz,
                         vndterstanndten, nach verrichtung däs godtsdiennst, habe <persName

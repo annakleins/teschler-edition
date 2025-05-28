@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Rückfrage, ob Ludwig Taschler in (weltlicher) Haft sei, 15. Dezember 1642</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1642-12-15"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christoph Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1642-12-15"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d27"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1642-12-15">15. XII. 1642</date></ab>
+                    <ab resp="#VI1">accepi <date when="1642-02-21">21. februarii 1642</date> post
+                            nativitate<ex>m</ex>
+                        <ex>.....</ex> a nativitate<ex>m</ex>
+                        <date when="1643">1643</date></ab>
+                    <ab resp="#VI1"><persName ref="../lists/personen.xml#p_LT">Ludwig
+                            Täschl</persName> riemers keichen straff <date when="1643"
+                        >1643</date></ab>
+                </div>
+                <div>
+                    <opener>
+                        <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                                hochgelehrten un- serm besonders lieben rahtsfreundt Alberto Wid-
+                                man s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                d<ex>octo</ex>ri und <roleName>pfarherrn zu <orgName
+                                        ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName>
+                                etc.</persName></salute>
+                    </opener>
+                    <pb/>
+                    <p><orgName ref="../lists/org.xml#org_KSbg">Des <orgName
+                                ref="../lists/org.xml#org_KSbg">hochfurst<ex>lichen</ex>
+                                    salzb<ex>urgischen</ex> consistorii zu denen
+                                    geist<ex>lichen</ex> sachen verordnete praesident und rähte
+                                etc.</orgName></orgName></p>
+                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter
+                            besonders lieber rahtsfreundt etc.</rs>
+                    </p>
+                    <p>Demnach wür nit aigentlich wissen, ob <persName
+                            ref="../lists/personen.xml#p_LT"><roleName>der riemer</roleName> Ludwig
+                            Teschler</persName> seines verbrechens halber, von der weltlichen
+                        obrigkheit in verhaft gezogen, oder wie lange er in der kheichen gehalten
+                        worden, als habt ihr unns dessen uneinstellig zuberichten, vollziecht hieran
+                        unsern willen und mainung. Und wür verbleiben euch be- nebens mit
+                            fr<ex>eundlichstem</ex> guetem willen beygethan.</p>
+                    <closer>
+                        <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den
+                                <date when="1642-12-15">15. decemb<ex>ris</ex>
+                            1642</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_CS">Christopher<ex>us</ex>
+                                <unclear resp="#VD" reason="illegible">Schrepf</unclear></persName></signed>
+                    </closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

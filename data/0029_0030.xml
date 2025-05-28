@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Entwurf über die magischen Handlungen der Barbara Schlemmerin, 17. November 1642</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1642-11-17"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <date when="1642-11-17"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht #bittschrift"
+                />
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d30"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Hauss</placeName>
+                        <date when="1642-10-17">17. X. 1642</date></ab>
+                </div>
+                <div>
+                    <opener><rs ref="../lists/personen.xml#p_JCL">Hochwürdiger fürst,
+                                genedig<ex>er</ex> her</rs> auch <rs ref="../lists/org.xml#org_KSbg"
+                                >hochw<ex>ürdige</ex> edle hochgel<ex>e</ex>rte genedige
+                            hochgebittende herrn.</rs></opener>
+                    <p>Ich khan nit umbeh<ex>e</ex>n aus schultigkeit und tragend<ex>e</ex>m ambt
+                            e<ex>uer</ex> für<ex>stlichen</ex> gn<ex>aden</ex> hochw<ex>ürden</ex>
+                        und gn<ex>aden</ex> in d<ex>er</ex> diemuth zu berricht<ex>e</ex>n, das
+                            <persName ref="../lists/personen.xml#p_BS">Barbara
+                            Kherahamerin</persName> hewan (welliche d<ex>en</ex>
+                        <persName ref="../lists/personen.xml#p_LT">Ludbig Taschler</persName> das
+                        khindt gwantl gäb<ex>e</ex>n und aus bevelch des <orgName
+                            ref="../lists/org.xml#org_Hofg">hochf<ex>ürstlichen</ex> hoff ge-
+                            richts</orgName> alhie destheb<ex>e</ex>n in verhefft ist) in den exa-
+                        mine austrukhlich bestand<ex>e</ex>n es sey von weit<ex>em</ex> ain
+                            <rs>fürnaber soldat</rs> zu ihr khom<unclear resp="#VD"
+                            reason="illegible"><gap unit="char" quantity="1"/><gap unit="char"
+                                quantity="5"/></unclear> und alle nig ain selbichts hemetl von ihr
+                        zu bekhom<ex>e</ex>n, habe ihr etliche taller gäb<ex>e</ex>n well<ex>e</ex>n
+                        gleich wol <unclear resp="#VD" reason="faded">sie</unclear> ihme nicht
+                            gäb<ex>e</ex>n, das ist aus ober uchung aus gelassen und <persName
+                            ref="../lists/personen.xml#p_StadtrRdst"><roleName>h<ex>err</ex> statt
+                                    <supplied reason="faded" resp="#VD">ri</supplied>cht<ex>er</ex>
+                                zu <placeName ref="../lists/orte.xml#o_Rdst"
+                                >Radstatt</placeName></roleName></persName> wiert dess<ex>e</ex>n
+                        gar wol i<unclear resp="#VD" reason="illegible"><gap unit="char"
+                                quantity="5"/></unclear> danck sein.</p>
+                    <p>Zum andern weil ich da bin seie mir zu khom<ex>en</ex> von diser <persName
+                            ref="../lists/personen.xml#p_BS">Berbl</persName>
+                        <unclear resp="#VD" reason="faded">2</unclear> od<ex>er</ex> 3 todte khinder
+                        welliche nach ihr aussag<ex>en</ex> gott getaufft word<ex>en</ex>. Ich hab
+                        sie genug <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                            /></unclear>b examiniert <unclear resp="#VD" reason="illegible"><gap
+                                unit="char" quantity="3"/></unclear> collati baptis<unclear
+                            resp="#VD" reason="faded"><gap unit="char" quantity="2"/></unclear>
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear>
+                        et <unclear resp="#VD" reason="faded">maa</unclear> sie sich schier truzig
+                            erzaig<ex>en</ex> woll<ex>e</ex> sagent her Zellen und andern
+                            war<ex>en</ex> mit ihr zu <ex>fin</ex>d<ex>e</ex>n gewes<ex>e</ex>n.</p>
+                    <p>Zum dritt<ex>e</ex>n, so seind mir von ihr auch 3 od<ex>er</ex> 4 khinder
+                            <add place="margin">zu tauffen</add> zu khom<ex>en</ex>, welliche
+                            ihr<ex>en</ex> aussag<ex>en</ex> nach gott getaufft gewes<ex>en</ex>.
+                        Ich auch ihr glaubt aber alle mal <unclear resp="#VD" reason="illegible"
+                                ><gap unit="char" quantity="3"/><gap unit="char" quantity="3"
+                            /></unclear> et <unclear resp="#VD" reason="illegible">maa</unclear>
+                        <add place="above"><unclear resp="#VD" reason="illegible"><gap unit="char"
+                                    quantity="4"/></unclear></add> examiniert hinfüro aber werde ich
+                        selbiche khind<ex>er</ex> semp<ex>er</ex> sub condit<unclear resp="#VD"
+                            reason="illegible"><gap unit="char" quantity="1"/></unclear>
+                            tauff<ex>e</ex>n lass<ex>e</ex>n soll.</p>
+                    <p>Zum viert<ex>en</ex> so hat <rs ref="../lists/personen.xml#p_BS">dises
+                            weib</rs> schon lange zeit welliches ichnit lengst verno<ex>mme</ex>n,
+                        über khrankhe leuth und viech <unclear resp="#VD" reason="faded"><gap
+                                unit="char" quantity="5"/>sch<gap unit="char" quantity="2"
+                            />khe</unclear> gebett und anders viech gebraucht <unclear resp="#VD"
+                            reason="faded"><gap unit="char" quantity="4"/></unclear> etc. und
+                            <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                            /></unclear> also guth gethan wie man alhie zu <unclear resp="#VD"
+                            reason="faded"><gap unit="char" quantity="2"/></unclear>d<ex>e</ex>wn
+                        pflegt.</p>
+                </div>
+            </div>
+            <div>
+                <pb xml:id="d29"/>
+                <p>bitt bey diser beschaffenhait e<ex>uer</ex> hochw<ex>ohlgeborenes</ex>
+                        consist<ex>orium</ex> (doch ohne geringste mas gebung) undternig genedige
+                    verordnung zu <unclear resp="#VD" reason="faded"><gap unit="char" quantity="2"
+                        /></unclear>h<unclear resp="#VD" reason="faded"><gap unit="char"
+                            quantity="1"/>e</unclear>n auf das dis<ex>e</ex>m <rs
+                        ref="../lists/personen.xml#p_BS">weib</rs> mit ernst verbott<ex>e</ex>n
+                    werde, das sie sich hinfüro für ain hewan gebrauch<ex>e</ex>n zu lass<ex>e</ex>n
+                    das sie ist ain <rs ref="../lists/personen.xml#p_BS">gemaine hewan und weib</rs>
+                    fest durch gehaut gebraucht, und <add place="above">wan</add> was bös
+                        darund<ex>er</ex> verberg<ex>en</ex>
+                    <add place="margin">weliches mir unbewust</add> müeste durch sie grosses ubel
+                    verursacht. <del><gap unit="line" quantity="1"/></del>
+                    <del>und</del> protestieren <add place="above">darnüb<ex>e</ex>n</add> hiemit
+                        <unclear resp="#VD">expresser</unclear> das mein meinung in dis<ex>e</ex>n
+                    berricht nicht anderst ist, <add place="above">als d<ex>em</ex>
+                            wol</add><del><gap unit="word" quantity="6"/></del>
+                    <add place="margin">wan was selbiches verborg<ex>en</ex> ligt for zu
+                            khom<ex>me</ex>n</add>
+                    <del><gap unit="line" quantity="0.25"/></del> thue mich auch e<ex>uer</ex>
+                        hochw<ex>ohlgeboren</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                    /></unclear>ocht dimitigist bevelch<ex>en</ex>.</p>
+                <closer>
+                    <dateline><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
+                            d<ex>en</ex>
+                        <date when="1642-11-17">17. <unclear resp="#VD" reason="faded"
+                                >novembris</unclear> 1642</date></dateline>
+                    <signed>E<ex>uer</ex> fü<ex>rstliche</ex> gn<ex>aden</ex> hochw<ex>ürden</ex>
+                        und gn<ex>aden</ex> dimitigist<ex>er</ex>
+                        <persName><unclear resp="#VD"><gap unit="char" quantity="6"
+                            /></unclear></persName> etc.</signed>
+                </closer>
+                <postscript>
+                    <label>Überscherifft etc.</label>
+                    <p>Dem <persName ref="..lists/personen.xml#p_JCL">hochw<ex>ürdigen</ex>
+                                fürst<ex>e</ex>n und herrn herrn Joanni Christophero
+                                bischov<ex>e</ex>n zu Chiembse etc.</persName> auch <rs
+                            ref="../lists/org.xml#org_KSbg">deme hochw<ex>ürdigen</ex> edlen, und
+                            hochgelerte, eines hochfü<ex>rstlichen</ex> consistorii zu
+                                Salzbu<ex>r</ex>g wol ver- ordnet<ex>e</ex> herrn praesident ,
+                            director und rathe, mein<ex>e</ex>n genadig<ex>en</ex>
+                                hochgebittend<ex>en</ex> herrn.</rs>
+                        <unclear resp="#VD"><gap unit="char" quantity="1"/></unclear>
+                        <persName ref="../lists/personen.xml#p_BS">Barbara
+                            Schlem<ex>m</ex>er</persName> bedrefent etc. <placeName
+                            ref="../lists/orte.xml#o_Sbg">Salzburg</placeName></p>
+                </postscript>
+            </div>
+        </body>
+    </text>
+</TEI>

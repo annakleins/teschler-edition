@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="de">Anweisung an Widman zu Vorgehen in Sachen Taschler, 2.
-                    September 1642</title>
+                <title xml:lang="de">Anweisung an Widman zu Vorgehen in Sachen Taschler, 2. September 1642</title>
                 <respStmt>
                     <resp>Transkription und Identifizierung der beteiligten Hände</resp>
                     <persName xml:id="VD">Veronika Drescher</persName>
@@ -35,6 +35,7 @@
                     <msIdentifier>
                         <repository>Katholisch-Theologische Fakultät der Universität
                             Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
                     </msIdentifier>
                     <msContents>
                         <msItem>
@@ -51,31 +52,13 @@
                     Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
                         >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
             </editorialDecl>
-            <classDecl>
-                <taxonomy xml:id="textTypes">
-                    <category xml:id="weisung">
-                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
-                            untergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="bericht">
-                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
-                    </category>
-                    <category xml:id="bittschrift">
-                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
-                            an eine übergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="vertrag">
-                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
-                    </category>
-                </taxonomy>
-            </classDecl>
         </encodingDesc>
         <profileDesc>
             <correspDesc>
                 <correspAction type="sent">
                     <persName ref="../lists/personen.xml#p_JCL">Christoff, Bischof von
                         Chiemsee</persName>
-                    <date when="1642-08-30"/>
+                    <date when="1642-09-02"/>
                 </correspAction>
                 <correspAction type="received">
                     <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
@@ -84,14 +67,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
-            <div xml:id="d31">
-                <pb/>
+            <div>
+                <pb xml:id="d31"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                         <date when="1642-09-02">2. IX. 1642</date></ab>
@@ -103,7 +86,8 @@
                     <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edel
                                 und hochge- lerten unserm besonders lieben raths- freundt Alberto
                                 Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> doctori
-                                und pfarrherrn zu Hauß etc.</persName></salute></opener>
+                                und <roleName>pfarrherrn zu <orgName ref="../lists/org.xml#PfH"
+                                        >Hauß</orgName> etc.</roleName></persName></salute></opener>
                     <pb/>
                     <p>Des <orgName ref="../lists/org.xml#org_KSbg"
                                 >hochf<ex>ü</ex>r<ex>stlichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>

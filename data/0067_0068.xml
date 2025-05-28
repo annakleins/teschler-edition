@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Bescheid auf Gesuch nach Hilfspriester, 15. Oktober 1645</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1645-10-15"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christoph Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1643-03-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d67"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1645-10-15">15. X. 1645</date></ab>
+                    <ab resp="#VI1">Cooperator procurand<ex>us</ex> ab <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="3"/></unclear>s<unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="2"/></unclear>ct
+                        parochio <date when="1645">1645</date></ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName>ehrwürdig, edel und hochge- lerten unserm
+                                besonders lieben raths- freundt Alberto Widman
+                                    s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    d<ex>octori</ex> und <roleName>pfarrherrn zu <orgName
+                                        ref="../lists/org.xml#org_PfH"
+                                >Hauß</orgName></roleName></persName></salute></opener>
+                    <pb/>
+                    <p>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                >hochf<ex>ü</ex>r<ex>stlichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
+                            consistorii zu den geist<ex>lichen</ex> sachen verordnete praesident,
+                            und räthe etc.</orgName></p>
+                    <p>Unsern grueß und fr<ex>undlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehr- würdig edl und hochgelerter
+                            besonders lieber rathsfreundt</rs>. Waß an unß ihr umb einen
+                        exemplarischen pr<ex>iester</ex> pro cooperatore sup- pli<supplied
+                            resp="#VD" reason="damage">c</supplied>ando gelangen lassen, <supplied
+                            resp="#VD" reason="damage">ha</supplied>ben wür verstan- <supplied
+                            resp="#VD" reason="damage">de</supplied>n weiter wür aber der
+                            ze<supplied resp="#VD" reason="damage">it</supplied> khainen
+                            wiss<ex>e</ex>n alß werdet ihr euch vonselbst umb einen zubewerben
+                        wissen. Wollten wür euch nit verhalten, und sein euch beneben mit gue- tem
+                        willen wolbeygethan.</p>
+                    <closer><signed><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1645-10-17">17. <ex>octo</ex>bris 1645</date>
+                            <persName ref="../lists/personen.xml#p_CS">Christophorus <unclear
+                                    resp="#VD">Schrepf</unclear></persName></signed></closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

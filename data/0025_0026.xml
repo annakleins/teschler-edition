@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title xml:lang="de">Ausgabenliste in Sachen Teschler, Datum unklar</title>
+            <title xml:lang="de">Ausgabenliste in Sachen Teschler, Datum unbekannt</title>
             <respStmt>
                <resp>Transkription und Identifizierung der beteiligten Hände</resp>
                <persName xml:id="VD">Veronika Drescher</persName>
@@ -21,6 +22,7 @@
             <msDesc>
                <msIdentifier>
                   <repository>Katholisch-Theologische Fakultät der Universität Graz</repository>
+                  <collection>Teschler-Konvolut</collection>
                </msIdentifier>
                <msContents>
                   <msItem>
@@ -41,142 +43,114 @@
                Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
                   ODD</ref> dokumentiert und argumentiert.</p>
          </editorialDecl>
-         <classDecl>
-            <taxonomy xml:id="textTypes">
-               <category xml:id="weisung">
-                  <catDesc>Anordnungen einer höhergestellten Instanz an eine
-                     untergeordnete.</catDesc>
-               </category>
-               <category xml:id="bericht">
-                  <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
-               </category>
-               <category xml:id="bittschrift">
-                  <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz an eine
-                     übergeordnete.</catDesc>
-               </category>
-               <category xml:id="vertrag">
-                  <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
-               </category>
-            </taxonomy>
-         </classDecl>
       </encodingDesc>
       <profileDesc>
-         <correspDesc>
-            <p/>
-         </correspDesc>
+         <textClass>
+            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+         </textClass>
       </profileDesc>
    </teiHeader>
    <text>
       <body>
-         <div xml:id="d25">
-            <pb/>
+         <div>
+            <pb xml:id="d25"/>
             <p>Notwendge expens, so <add place="above">im namen</add> des <persName
                   ref="../lists/personen.xml#p_LT">Ludbig <supplied resp="#VD"
-                  >Tesch</supplied>lers</persName> auf gang<ex>en</ex> weg<ex resp="#VD"
-                  >en</ex> seines verprechens</p>
+                  >Tesch</supplied>lers</persName> auf gang<ex>en</ex> weg<ex>en</ex> seines
+               verprechens</p>
             <p>Erstlich habe ich ain aignen <rs>potten</rs> (nach deme ich den <persName
                   ref="../lists/personen.xml#p_LT">Teschler</persName> 10 tag zu gewarth und er aus
-                  <unclear reason="damage"><gap unit="char" quantity="3" resp="#VD"/></unclear>bten
-               des verwalters nit zu mir ged<unclear reason="damage"><gap unit="char" quantity="4"
-                     resp="#VD"/></unclear> mit dem berricht und zauberisch<ex>e</ex>n
-               paschl nach <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> geschi<ex
-                  resp="#VD">kht</ex>
-               <rs>pott<ex>e</ex>n</rs> lohn <del><gap unit="word" quantity="5"
-                     resp="#VD"/></del>
-               <unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"/></unclear>f
-                  <unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"/></unclear>ß</p>
+                  <unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear>bten
+               des verwalters nit zu mir ged<unclear resp="#VD" reason="damage"><gap unit="char"
+                     quantity="4"/></unclear> mit dem berricht und zauberisch<ex>e</ex>n paschl nach
+                  <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> geschi<ex>kht</ex>
+               <rs>pott<ex>e</ex>n</rs> lohn <del><gap unit="word" quantity="5"/></del>
+               <unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"/></unclear>f
+                  <unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"/></unclear>ß</p>
             <p>Hernach ist mir von <placeName ref="../lists/orte.xml#o_Rdst">R<supplied resp="#VD"
-                     >a</supplied>dstodt</placeName> herab ge- schikht word<ex>e</ex>n
-                  d<ex>er</ex> com<ex>m</ex>issions bevelch auch durch aig<ex
-                  resp="#VD">nen</ex>
-               <rs>pott<ex>e</ex>n</rs> deme ich ain handl wein und zu <supplied
-                  resp="#VD">essen</supplied> geb<ex>e</ex>n <del>auch</del> und
-                  absonderlich<ex>e</ex>n <unclear reason="faded"><gap unit="char"
-                     quantity="3" resp="#VD"/></unclear> pai<unclear reason="faded"><gap unit="char"
-                     quantity="1" resp="#VD"/></unclear> gelt 3ß alles f 4ß. 2 tag darauf <supplied
-                  resp="#VD">sch</supplied>ikht <persName ref="../lists/personen.xml#p_StadtrRdst"
-                  >her stodt ri<supplied resp="#VD">ch</supplied>t<supplied resp="#VD">e</supplied>r
-                  zu <placeName ref="../lists/orte.xml#o_Rdst">Rodstodt</placeName></persName> ain
-                  aign<ex>e</ex>n <rs>pot<ex>e</ex>n</rs> mit sein<ex
-                  resp="#VD">e</ex>m bevelch von d<ex>em</ex>
+                     >a</supplied>dstodt</placeName> herab ge- schikht word<ex>e</ex>n d<ex>er</ex>
+                  com<ex>m</ex>issions bevelch auch durch aig<ex>nen</ex>
+               <rs>pott<ex>e</ex>n</rs> deme ich ain handl wein und zu <supplied resp="#VD"
+                  >essen</supplied> geb<ex>e</ex>n <del>auch</del> und absonderlich<ex>e</ex>n
+                  <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear>
+                  pai<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"/></unclear>
+               gelt 3ß alles f 4ß. 2 tag darauf <supplied resp="#VD">sch</supplied>ikht <persName
+                  ref="../lists/personen.xml#p_StadtrRdst">her stodt ri<supplied resp="#VD"
+                     >ch</supplied>t<supplied resp="#VD">e</supplied>r zu <placeName
+                     ref="../lists/orte.xml#o_Rdst">Rodstodt</placeName></persName> ain
+                  aign<ex>e</ex>n <rs>pot<ex>e</ex>n</rs> mit sein<ex>e</ex>m bevelch von
+                  d<ex>em</ex>
                <orgName ref="../lists/org.xml#org_Hofg">hoffgericht</orgName> und erkhundiget sich
                   weg<ex>en</ex> des tags. f 4ß</p>
             <p><persName ref="../lists/personen.xml#p_StadtrRdst"><supplied resp="#VD"
-                  >H</supplied>er stodtricht<ex>er</ex></persName> mit 2 pfert<ex
-                  resp="#VD">e</ex>n khombt zu mir zu abent des andren tags für alles ist das
-                  exame<ex>n</ex> für genomb<ex>e</ex>n word<ex resp="#VD"
-                  >e</ex>n <unclear reason="faded"><gap unit="char" quantity="2" resp="#VD"
-                  /></unclear>r des<ex>e</ex>n habe ich gesezt 5 f jezt aber seze ich,
-               ist mir noch mehr auf gang<ex>en</ex> 6 f</p>
-            <p><persName ref="../lists/personen.xml#p_StadtrRdst">Her stodtricht<ex resp="#VD"
-                     >er</ex></persName>
-               <add place="above">schikht</add> zu mir sein<ex>e</ex>n schreiber mit d<ex
-                  resp="#VD">em</ex> concept <add place="margin">und examine</add> zu übeseh<ex
-                  resp="#VD">en</ex>, bleibt aus ursach<ex>en</ex>, alda über nacht, hab
-               ihme <unclear reason="illegible"><gap unit="char" quantity="8" resp="#VD"/></unclear>
-               wie billig und 1 viertl taller verehret weg<ex>en</ex> seiner bemihung
-               (ist ja wol zu wenig gewes<ex>e</ex>n, weil er zu fues herab) for dis<ex
-                  resp="#VD">en</ex> hab ich in all<ex>e</ex>m 5ß gesezt gehabt jezt aber
-               1f 2ß 10f 2ß</p>
+                  >H</supplied>er stodtricht<ex>er</ex></persName> mit 2 pfert<ex>e</ex>n khombt zu
+               mir zu abent des andren tags für alles ist das exame<ex>n</ex> für genomb<ex>e</ex>n
+                  word<ex>e</ex>n <unclear resp="#VD" reason="faded"><gap unit="char" quantity="2"
+                  /></unclear>r des<ex>e</ex>n habe ich gesezt 5 f jezt aber seze ich, ist mir noch
+               mehr auf gang<ex>en</ex> 6 f</p>
+            <p><persName ref="../lists/personen.xml#p_StadtrRdst">Her
+                  stodtricht<ex>er</ex></persName>
+               <add place="above">schikht</add> zu mir sein<ex>e</ex>n schreiber mit d<ex>em</ex>
+               concept <add place="margin">und examine</add> zu übeseh<ex>en</ex>, bleibt aus
+                  ursach<ex>en</ex>, alda über nacht, hab ihme <unclear resp="#VD"
+                  reason="illegible"><gap unit="char" quantity="8"/></unclear> wie billig und 1
+               viertl taller verehret weg<ex>en</ex> seiner bemihung (ist ja wol zu wenig
+                  gewes<ex>e</ex>n, weil er zu fues herab) for dis<ex>en</ex> hab ich in
+                  all<ex>e</ex>m 5ß gesezt gehabt jezt aber 1f 2ß 10f 2ß</p>
          </div>
-         <div xml:id="d26">
-            <pb/>
+         <div>
+            <pb xml:id="d26"/>
             <p>Wie nun das examen und berricht ganz und gar <supplied resp="#VD">zu</supplied>
                   stand<ex>en</ex> gebracht, hat aber- mall <persName
-                  ref="../lists/personen.xml#p_StadtrRdst">her stodtricht<ex resp="#VD"
-                  >er</ex></persName> zu mir ain aignen <rs>pott<ex>e</ex>n</rs>
-               geschikht, mit zu vertig<ex>en</ex> Es <add place="margin">ist</add> zu
-                  <unclear reason="damage"><gap unit="char" quantity="2" resp="#VD"/></unclear>ch<ex
-                  resp="#VD">e</ex>n, das d<ex>er</ex> weeg von <placeName
+                  ref="../lists/personen.xml#p_StadtrRdst">her stodtricht<ex>er</ex></persName> zu
+               mir ain aignen <rs>pott<ex>e</ex>n</rs> geschikht, mit zu vertig<ex>en</ex> Es <add
+                  place="margin">ist</add> zu <unclear resp="#VD" reason="damage"><gap unit="char"
+                     quantity="2"/></unclear>ch<ex>e</ex>n, das d<ex>er</ex> weeg von <placeName
                   ref="../lists/orte.xml#Rdst">Rod- stodt</placeName> auf <placeName
-                  ref="../lists/orte.xml#o_Werfen">Werf<ex>e</ex>n</placeName> und auf
-                  <placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
-               <unclear reason="damage"><gap unit="char" quantity="2" resp="#VD"/></unclear>leich
-               ist. <ex>E</ex>rstlich habe ich widerumb<ex>e</ex>n ain<ex
-                  resp="#VD">e</ex>n <rs>pott<ex>e</ex>n</rs> noch <placeName
-                  ref="../lists/orte.xml#o_Sbg"><supplied resp="#VD">Salz</supplied>burg</placeName>
-                  ge<supplied resp="#VD">sc</supplied>hikht wie e<ex>uer</ex>
-                  hochw<supplied resp="#VD">ürdiges</supplied>
-               <orgName ref="../lists/org.xml#org_KSbg">consist<supplied resp="#VD"
-                  >orium</supplied></orgName> von <add place="above">mir</add> als balt zu wiss<ex
-                  resp="#VD">en</ex> begert, ob <persName ref="../lists/personen.xml#p_LT"
-                  >Teschler</persName> von der weltlich<ex>en</ex> obrigkhait mit d<ex
-                  resp="#VD">er</ex> khaich<ex>en</ex> abgestr<supplied resp="#VD"
-                  >afft</supplied> word<ex>e</ex>n were welliches noch nit <supplied
-                  resp="#VD">fü</supplied>r die handt genomb<ex>e</ex>n gewes<ex
-                  resp="#VD">en</ex> maistens wie des <persName ref="../lists/personen.xml#p_LT"
-                  >Teschlers</persName> hat <add place="above"><unclear reason="faded"><gap
-                        unit="char" quantity="3" resp="#VD"/></unclear></add> sonst khons hinaus
-                  vonott<ex>e</ex>n gehabt sez derfür ( hab vor dis<ex>e</ex>n
-               ge sch<unclear reason="damage"><gap unit="char" quantity="4" resp="#VD"/></unclear>
-               1f 6ß</p>
+                  ref="../lists/orte.xml#o_Werfen">Werf<ex>e</ex>n</placeName> und auf <placeName
+                  ref="../lists/orte.xml#o_Haus">Haus</placeName>
+               <unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"/></unclear>leich
+               ist. <ex>E</ex>rstlich habe ich widerumb<ex>e</ex>n ain<ex>e</ex>n
+                  <rs>pott<ex>e</ex>n</rs> noch <placeName ref="../lists/orte.xml#o_Sbg"><supplied
+                     resp="#VD">Salz</supplied>burg</placeName> ge<supplied resp="#VD"
+               >sc</supplied>hikht wie e<ex>uer</ex>
+               <orgName ref="../lists/org.xml#org_KSbg">hochw<supplied resp="#VD">ürdiges</supplied>
+                     consist<supplied resp="#VD">orium</supplied></orgName> von <add place="above"
+                  >mir</add> als balt zu wiss<ex resp="#VD">en</ex> begert, ob <persName
+                  ref="../lists/personen.xml#p_LT">Teschler</persName> von der weltlich<ex>en</ex>
+               obrigkhait mit d<ex>er</ex> khaich<ex>en</ex> abgestr<supplied resp="#VD"
+                  >afft</supplied> word<ex>e</ex>n were welliches noch nit <supplied resp="#VD"
+                  >fü</supplied>r die handt genomb<ex>e</ex>n gewes<ex>en</ex> maistens wie des
+                  <persName ref="../lists/personen.xml#p_LT">Teschlers</persName> hat <add
+                  place="above"><unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                     /></unclear></add> sonst khons hinaus vonott<ex>e</ex>n gehabt sez derfür ( hab
+               vor dis<ex>e</ex>n ge sch<unclear resp="#VD" reason="damage"><gap unit="char"
+                     quantity="4"/></unclear> 1f 6ß</p>
             <p>Die völlige sum<ex>m</ex>a 11f 4ß</p>
-            <p><unclear reason="illegible"><gap unit="char" quantity="2" resp="#VD"/></unclear>uder
-               retulit die<unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"
+            <p><unclear resp="#VD" reason="illegible"><gap unit="char" quantity="2"/></unclear>uder
+               retulit die<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
                   />us</unclear>
-               <unclear reason="illegible"><gap unit="char" quantity="5" resp="#VD"/></unclear> 1
-                  pal<unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"
+               <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="5"/></unclear> 1
+                  pal<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
                   /></unclear> was für übergang<ex>en</ex> mit dis<ex>en</ex>
-               <persName ref="../lists/personen.xml#p_LT">Ludbig</persName> und d<ex resp="#VD"
-                  >er</ex>
-               <rs>mutt<ex>er</ex></rs> weg<ex>en</ex> der fast <unclear
-                  reason="illegible"><gap unit="char" quantity="5" resp="#VD"/></unclear>
+               <persName ref="../lists/personen.xml#p_LT">Ludbig</persName> und d<ex>er</ex>
+               <rs>mutt<ex>er</ex></rs> weg<ex>en</ex> der fast <unclear resp="#VD"
+                  reason="illegible"><gap unit="char" quantity="5"/></unclear>
                <rs>dochter</rs> das er habe woll<ex>en</ex>
-               <unclear reason="faded"><gap unit="char" quantity="5" resp="#VD"/></unclear> als den
-               mit <unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"/></unclear>
-               <unclear reason="illegible"><gap unit="char" quantity="6" resp="#VD"/></unclear>
-               geraufft er sie vegl<unclear reason="faded"><gap unit="char" quantity="1" resp="#VD"
-                  /></unclear>ch<ex>e</ex>n die <unclear reason="illegible"><gap
-                     unit="char" quantity="1" resp="#VD"/></unclear>utt<ex>er</ex> und
-                  ga<unclear reason="illegible"><gap unit="char" quantity="1" resp="#VD"
-                  /></unclear>g<ex>er</ex> ain freitag zu vor in t<unclear reason="faded"
-                     ><gap unit="char" quantity="1" resp="#VD"/></unclear>g<unclear reason="faded"
-                     ><gap unit="char" quantity="1" resp="#VD"/></unclear>bin verwalt<ex resp="#VD"
-                  >er</ex> gehabt. Verwalt<ex>er</ex> sich verlautt<ex>en</ex>
-                  lass<ex>en</ex> er welle ih<unclear reason="illegible"><gap unit="char"
-                     quantity="2" resp="#VD"/></unclear> die beg<unclear reason="illegible"><gap
-                     unit="char" quantity="2" resp="#VD"/></unclear>schafft aussag<ex resp="#VD"
-                  >en</ex>.</p>
+               <unclear resp="#VD" reason="faded"><gap unit="char" quantity="5"/></unclear> als den
+               mit <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"/></unclear>
+               <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"/></unclear>
+               geraufft er sie vegl<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"
+                  /></unclear>ch<ex>e</ex>n die <unclear resp="#VD" reason="illegible"><gap
+                     unit="char" quantity="1"/></unclear>utt<ex>er</ex> und ga<unclear resp="#VD"
+                  reason="illegible"><gap unit="char" quantity="1"/></unclear>g<ex>er</ex> ain
+               freitag zu vor in t<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"
+                  /></unclear>g<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"
+                  /></unclear>bin verwalt<ex>er</ex> gehabt. Verwalt<ex>er</ex> sich
+                  verlautt<ex>en</ex> lass<ex>en</ex> er welle ih<unclear resp="#VD"
+                  reason="illegible"><gap unit="char" quantity="2"/></unclear> die beg<unclear
+                  resp="#VD" reason="illegible"><gap unit="char" quantity="2"/></unclear>schafft
+                  aussag<ex>en</ex>.</p>
          </div>
       </body>
    </text>

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Eingabe (Gnadengesuch) von Ludwig Taschler, 4. März 1643</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1643-03-04"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_LT">Ludwig Teschler</persName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1643-03-04"/>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bittschrift"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d23"/>
+                <opener><salute><rs><unclear resp="#VD" reason="faded"
+                                >Hochwür</unclear>digist<ex>er</ex> fürst genedigist<ex>er</ex> her
+                                <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                                /></unclear></rs></salute></opener>
+                <p>e<ex>uer</ex> fürst<ex>liche</ex> genad<ex>e</ex>n <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="4"/></unclear> diesen
+                        me<unclear resp="#VD" reason="faded"><gap unit="char" quantity="6"
+                        /></unclear> abermal<ex>e</ex>n ich armer burger alhir zu Haus d<ex>er</ex>
+                    zeit noch lediges standts aus höchst beschwert<ex>e</ex>n ur<unclear resp="#VD"
+                        reason="faded">s</unclear>ach<ex>e</ex>n behellig, hab ich nit <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="2"
+                        /></unclear>bg<unclear resp="#VD" reason="faded"><gap unit="char"
+                            quantity="1"/></unclear>h<ex>e</ex>n khündt<ex>e</ex>n. Demnach ich
+                    khurz verwichner zeit vor ihr hochw<ex>ohlgeboren</ex> und g<ex>naden</ex>
+                    <unclear resp="#VD" reason="faded"><gap unit="char" quantity="4"/></unclear>
+                    <persName ref="../lists/personen.xml#p_AW">h<unclear resp="#VD" reason="faded"
+                            >err p</unclear><roleName>farer alh<unclear resp="#VD" reason="faded">ir
+                                zu</unclear>
+                            <orgName ref="../lists/org.xml#org_PfH">Haus</orgName></roleName>
+                            Albe<unclear resp="#VD" reason="damage">rten</unclear> Widman
+                        etc.</persName> unrecht<ex>er</ex> weis (wegen meiner mi<ex>ss</ex> handlung
+                    zu welcher ich ainfeltig<ex>er</ex> mensch durch andere ver<unclear resp="#VD"
+                        reason="damage">führt</unclear> worden<unclear resp="#VD" reason="damage"
+                            ><gap unit="char" quantity="3"/></unclear> ein <unclear resp="#VD"
+                        reason="damage"><gap unit="char" quantity="3"/></unclear> berer
+                        engeb<ex>e</ex>n <unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="5"/>
+                        <gap unit="char" quantity="1"/>a</unclear>s ich doch die z<unclear
+                        resp="#VD" reason="damage">eit <gap unit="char" quantity="2"/></unclear>es
+                    lebens mit th<unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"
+                        /></unclear> zauber werkh zu <unclear resp="#VD" reason="damage"><gap
+                            unit="char" quantity="4"/></unclear> gehabt <unclear resp="#VD"
+                        reason="damage"><gap unit="char" quantity="2"/></unclear> cont<unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="3"/></unclear> das
+                        factu<ex>m</ex> die <unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="7"/></unclear>
+                    <orgName ref="../lists/org.xml#org_KSbg">consistorii</orgName> und des <orgName
+                        ref="../lists/org.xml#org_Hofg">hoff gerichts</orgName>
+                    <unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear>
+                    auch die darauf aus getragne straff) und<ex>er</ex> dero weg<ex>en</ex>
+                    <persName ref="../lists/personen.xml#p_AW">h<unclear resp="#VD" reason="damage"
+                            >err Alberto</unclear> Widman</persName> unnotwendig<ex>er</ex> weis von
+                        <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> comission
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="6"
+                        /></unclear> (<unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="5"/></unclear>me<unclear resp="#VD" reason="damage"><gap
+                            unit="char" quantity="7"/></unclear>et<unclear resp="#VD"
+                        reason="damage"><gap unit="char" quantity="2"/></unclear>do <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="12"/></unclear>ne
+                        d<unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"
+                        /></unclear> petri uncost<ex>e</ex>n angewent mich <unclear resp="#VD"
+                        reason="damage">unschaldt</unclear> umb das meinig zu bring<ex>en</ex>
+                    gemanet ist sollche main gethane mis handlung auch durch noch hier geweste heren
+                    comission so zwar nit weg<ex>en</ex> meiner, sondern unserer obigkhait und
+                        h<ex>errn</ex> pfarern alhir bewest, ob er von diser sach auch meldung
+                    gethan word<ex>en</ex>
+                    <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear>
+                        verbu<ex>m</ex> quoad me ver- hoffentlich nit für mallefiz erkhant.</p>
+                <p>Jezt aber gedachter <rs ref="../lists/personen.xml#p_AW">her pforer</rs>,
+                        widerumb<ex>e</ex>n d<ex>e</ex>n uncost<ex>e</ex>n, so auf <unclear
+                        resp="#VD" reason="faded"><gap unit="char" quantity="3"/></unclear> an mich
+                    starkh begert werd<ex>e</ex>n ich ohn das, ein armer gesell und weg<ex>en</ex>
+                    diser sach<ex>en</ex> 17 tag und nacht in eis<ex>e</ex>n und pandt<ex>e</ex>n
+                    mit gering<ex>er</ex>
+                    <unclear resp="#VD" reason="illegible">sazung</unclear> gestrafft
+                        word<ex>en</ex>. Verhoffenlich e<ex>uer</ex> hoch<unclear resp="#VD"
+                        reason="faded">wohlgeboren und gnaden</unclear> werd<ex>e</ex>n mich hinfüro
+                    als ain<ex>e</ex>n armen undterthan genadigist schuz erthail<ex>en</ex>, das ich
+                    von offt bennent<ex>e</ex>n <rs ref="../lists/personen.xml#p_AW">heren
+                            pfore<ex>rn</ex></rs> ainst mall ain<ex>e</ex>n frid hab<ex>en</ex>
+                    khundte unangesech<ex>e</ex>n, das er von etlich<ex>en</ex> hohr<ex>e</ex>n <rs
+                        ref="../lists/personen.xml#p_AS">mein leibliche mutter</rs> auch sogar
+                    unschuldig weis als ein altes erlobtes weib so ohn das nit wenig (<unclear
+                        resp="#VD"><gap unit="char" quantity="1"/></unclear>eb<ex>e</ex>n
+                        weg<ex>en</ex> dises ungeratenen sohns) beknebnus er <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear> hat und ganz
+                    wider die zehent ordnung weg<ex>en</ex> eines zehent gestrafft (<unclear
+                        resp="#VD" reason="illegible"><gap unit="word" quantity="6"/></unclear>)</p>
+                <p>Auch ist von negst hiergewest<ex>e</ex>n h<ex>eiligen</ex> com<ex>m</ex>ission
+                        her<ex>e</ex>n pfarer alhir so wol auch her<ex>e</ex>n verwalter (<unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="1"/></unclear> ad
+                        mea<ex>m</ex> petitione<ex>m</ex>) auf getrag<ex>e</ex>n word<ex>e</ex>n,
+                        weg<ex>en</ex> ihres handls khomen meist anzufang<ex>e</ex>n od<ex>er</ex>
+                    zu öffter<ex>e</ex>n (<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="1"/></unclear> ego petri <unclear resp="#VD"
+                        >servitate</unclear>) diser stundt aber als die heren comis<ex>ssion</ex>
+                    von hier gewaist, hat mich <rs ref="../lists/personen.xml#p_AW">h<ex>err</ex>
+                        pforrer</rs> an alle ursach ( sub mordato <unclear resp="#VD" reason="faded"
+                            ><gap unit="char" quantity="6"/></unclear>ert<unclear resp="#VD"
+                        reason="illegible">us <gap unit="char" quantity="13"/></unclear> et
+                        totu<ex>m</ex> faltu<ex>m</ex>) in das hoffmarch richter behausung für ain
+                    leichtfertig (<unclear resp="#VD" reason="illegible"><gap unit="char"
+                            quantity="3"/></unclear> asbu <unclear resp="#VD" reason="illegible"
+                            ><gap unit="char" quantity="6"/></unclear>) über unsre pueb<ex>e</ex>n
+                        gescholt<ex>e</ex>n und mich bezichtiget, als hete ich vor ainer zeit
+                        ander<ex>e</ex>n well<ex>e</ex>n <pb xml:id="d24"/> helf<ex>e</ex>n in ainer
+                    alben ain schloß von d<ex>er</ex> thur schlag<ex>e</ex>n.</p>
+                <p>Wan d<ex>er</ex>
+                    <rs ref="../lists/personen.xml#p_AW">h<ex>err</ex> pforer</rs> solliches an mich
+                    wahr mach<ex>e</ex>n khan wil ich mit aller meiner ehre (ist wenig
+                        vorhand<ex>e</ex>n) sondern meines gering<ex>en</ex> vermogens, so ich alhir
+                    undter ihr hochf<ex>ürstliche</ex> g<ex>naden</ex> hab (ist ring genug den er
+                    undter ihr hochf<ex>ürstliche</ex> g<ex>naden</ex> nit ain pfenig hat)
+                        verfall<ex>e</ex>n s<unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="1"/> von</unclear> dem solches für e<ex>uer</ex> ehrsambes
+                    handtwerch khain stel<unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="9"/>sch</unclear>uldig<ex>er</ex> weis (<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="6"/>
+                        <gap unit="char" quantity="5"/></unclear>) ein<ex>e</ex>n <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="3"/>e</unclear>n
+                        <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                        /></unclear> ein gestraft werde. <unclear resp="#VD" reason="damage"><gap
+                            unit="char" quantity="4"/></unclear>ff<unclear resp="#VD"
+                        reason="damage"><gap unit="char" quantity="3"/></unclear> armer unterthan
+                    bei e<ex>uer</ex> hochf<ex>ürstlichen</ex> g<ex>naden</ex> durch g<unclear
+                        resp="#VD" reason="damage"><gap unit="char" quantity="7"
+                        /></unclear>ll<ex>e</ex>n ain her g<supplied resp="#VD">nädig</supplied> ist
+                    <rs ref="../lists/personen.xml#p_AW">hern pfarer</rs> dahin zu halt<ex>e</ex>n das es sollche in zech uf mich zu genug
+                    erweise und wahr mache <unclear resp="#VD">wideriges</unclear> fahls mir
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"
+                        /></unclear>ues zu geb<ex>e</ex>n das ich solch<ex>e</ex>n in fahl der nott
+                        (<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                        /></unclear> a me resug<unclear resp="#VD" reason="damage"><gap unit="char"
+                            quantity="2"/></unclear>) be<unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="3"/></unclear>) e<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear>)s handtwerkh
+                    hab für zu weis<ex>e</ex>n das besagt<ex>er</ex> <rs ref="../lists/personen.xml#p_AW">h<ex>err</ex> pfarer</rs> sein werkh
+                    was er mich bez<unclear resp="#VD" reason="faded">ichtigt</unclear> zu <unclear
+                        resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                        /></unclear>ag<ex>e</ex>n nambe und mich wie von gemelt hinfüro zu ruhe
+                    lassen. Hierüber mich e<ex>uer</ex> hochf<ex>ürstliche</ex> g<ex>naden</ex>
+                        d<unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                        /></unclear>schich undterthenig <unclear resp="#VD" reason="illegible"><gap
+                            unit="char" quantity="4"/></unclear> gehor- sambist bevelchendt.</p>
+                <closer><signed>Euer hochf<ex>ürstliche</ex> g<ex>naden</ex> undterthenig unwirdig
+                        <persName ref="../lists/personen.xml#p_LT">Ludwig Tesler <unclear resp="#VD">burger</unclear> zu
+                    <placeName ref="..lists/orte.xml#o_Haus">Hau<ex>s</ex></placeName></persName></signed></closer>
+            </div>
+            <div>
+                <ab resp=""><unclear resp="#VD" reason="faded"><gap unit="line" quantity="1"
+                        /></unclear>
+                    <unclear resp="#VD" reason="faded"><gap unit="line" quantity="1"/></unclear>
+                    Mein <persName ref="../lists/personen.xml#p_LT">Ludwig Teschl</persName>
+                    undterthenig durch ( gott deitigstes helff<ex>e</ex>n <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/></unclear> und
+                        bit<ex>e</ex>n beten weg<ex>en</ex>
+                    <persName ref="../lists/personen.xml#p_AW"><roleName>h<ex>errn</ex>
+                            pfarer</roleName> Albert<ex>us</ex> Wid<ex>man</ex></persName>
+                        betre<ex>ffend</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="2"/>
+                        <gap unit="char" quantity="6"/>
+                        <gap unit="char" quantity="1"/></unclear> martii a<ex>nno</ex> 1643 accepi
+                        <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
+                        /></unclear> im <orgName ref="../lists/org.xml#org_KSbg"
+                        >consistorii</orgName>
+                    <date when="1643-03-04">4. martii 1643</date></ab>
+                <ab resp="">Verlogne supplication des über- wisen werb<ex>e</ex>n <persName
+                        ref="../lists/personen.xml#p_LT">Ludbig<ex>en</ex> Teschlers</persName> zu
+                    Haus.</ab>
+            </div>
+        </body>
+    </text>
+</TEI>

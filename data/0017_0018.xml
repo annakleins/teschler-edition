@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Widman verprügelt zwei Priester (Nachfrage), 6. Juli 1644</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1644-07-06"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvTuH">Guidobald <roleName>Graf von
+                            Thun</roleName></persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1643-03-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d17"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1644-07-06">6. VII. 1644</date></ab>
+                    <ab resp="#VI1"><unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="5"/></unclear> die <date when="1644-07-23">23. juli
+                            1644</date>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="9"/>
+                            <gap unit="char" quantity="2"/>
+                            <gap unit="char" quantity="8"/>
+                            <gap unit="char" quantity="2"/>
+                            <gap unit="char" quantity="8"/>
+                            <gap unit="char" quantity="1"/></unclear>
+                    </ab>
+                    <ab resp="#VI1">H<supplied resp="#VD">err</supplied> visitator schlagt 2 priest
+                            quoru<ex>m</ex> un<ex>us</ex> copulavit praesbyteru<ex>m</ex>
+                        <date when="1644">1644</date></ab>
+                </div>
+                <div>
+                    <opener>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                            hochgelehrten unserm besonders lieben rahtsfreundt Alberto Widman
+                                s<ex>ancti</ex>s<ex>simae</ex> th<ex>eologiae</ex> d<ex>octo</ex>ri
+                            und <roleName>pfarhern zue <orgName ref="../lists/org.xml#org_PfH"
+                                    >Hauß</orgName> etc.</roleName></persName>
+                    </opener>
+                    <pb/>
+                    <p>Deß <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
+                                salzb<ex>urgischen</ex> consistorii zu denen geist<ex>lichen</ex>
+                                sach<ex>en</ex> verordnete praesident und rähte etc.</orgName></p>
+                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter
+                            besonders lieber rahtsfreundt etc.</rs></p>
+                    <p>Demnach vor unß sich <persName ref="../lists/personen.xml#p_JG"
+                                    ><roleName>pr<ex>riester</ex></roleName> Johann
+                            Gusterer</persName> gewesen<ex>er</ex> vicarius im Winkhl erclagt
+                            d<ex>em</ex> ihr als <date when="1629">a<ex>nno</ex> 1629</date>
+                        deputirter visitator eine bey sich gehabte und undter den rokh aufn ruggen
+                        verborgen formatas ihme abgenom<ex>m</ex>en, deme auch sowol <roleName
+                            ref="../lists/personen.xml#p_VhB">den vicarium beym h<ex>eiligen</ex>
+                            plueth</roleName> welcher einen priester muetwillig copulirt mit
+                        straichen übel tractirt haben sollet. Hingegen euer über die damals er-
+                        halten visitation erstatete relation und protocoll, bloß von ab-
+                            nem<ex>m</ex>ung eines testimonii, dessen er sich loco formatarum bedie-
+                        nen hete mög<ex>en</ex>, anregung chunt. Also bevelchen wür euch hiemit unß
+                        der sachen gestaltsame aigentlich, deßgleichen ob und warumben ihr beeden
+                        ermelte priester mit straich tractiert, euern umbstendtlich <rs>bericht</rs>
+                        mit nechsten zuüberschreiben, und wür verbleiben euch mit
+                            fr<ex>eundlichstem</ex> guetem willen beygethan.</p>
+                    <closer><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date
+                            ref="1644-07-06">6. julii 1644</date>
+                        <signed><persName ref="../lists/personen.xml#p_GGvTuH">Guidobladt
+                                    <roleName>Graff von Thun</roleName></persName></signed></closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>
