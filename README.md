@@ -17,7 +17,7 @@ Die ODD-Datei und die Listen-Dateien (Orte, Personen, Organisationen) sowie die 
   - `org.xml`: Organisationen
   - `orte.xml`: Orte
   - `personen.xml`: Personen
-    sowie eine projektspezifische Taxonomie für Kategorien zur Texttypenzuordnung: `texttypes-tax.xml`
+  - sowie eine projektspezifische Taxonomie für Kategorien zur Texttypenzuordnung: `texttypes-tax.xml`
 - `odd/` enthält eine ODD zur Dokumentation von Editionsentscheidungen. In Arbeit, wird kontinuierlich aktualisiert.
 - `schema/` enthält projektspezifisches Schema, das auf ODD basiert.
 - `schematron/` enthält zwei Dateien mit Schematron-Regeln zur Validierung der TEI-kodierten Dokumente:
