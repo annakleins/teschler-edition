@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../schematron/lists.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
@@ -36,9 +39,13 @@
                </persName>
             </person>
             <person xml:id="p_BS">
-               <persName>
+               <persName type="main">
                   <forename>Barbara</forename>
                   <surname>Schlemmerin</surname>
+               </persName>
+               <persName type="variant">
+                  <forename>Barbara</forename>
+                  <surname>Khrahaimerin</surname>
                </persName>
                <occupation>Hebamme</occupation>
             </person>
@@ -83,6 +90,15 @@
                   </roleName>
                </persName>
             </person>
+            <person xml:id="p_GvTuH">
+               <persName>
+                  <forename>Guidobald</forename>
+                  <roleName>Graf</roleName>
+                  <nameLink>von</nameLink>
+                  <surname>Thun und Hohenstein</surname>
+                  </persName>
+               <idno type="GND">117360708</idno>
+            </person>
             <person xml:id="p_HM">
                <persName>
                   <addName>Herr</addName>
@@ -90,6 +106,20 @@
                </persName>
                <occupation>Priester der <orgName ref="org.xml#org_PfH">Pfarre
                   Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_HT">
+               <persName type="main">
+                  <addName>Herr</addName>
+                  <forename>Tezen</forename>
+               </persName>
+               <persName type="main">
+                  <addName>Herr</addName>
+                  <forename>Tez</forename>
+               </persName>
+               <persName type="variant">
+                  <addName>Herr</addName>
+                  <forename>Töz</forename>
+               </persName>
             </person>
             <person xml:id="p_JL">
                <persName>
@@ -106,6 +136,21 @@
                </persName>
                <occupation>Bischof von Chiemsee</occupation>
                <idno type="GND">118042475</idno>
+            </person>
+            <person xml:id="p_JG">
+               <persName>
+                  <forename>Johann</forename>
+                  <surname>Gusterer</surname>
+               </persName>
+               <occupation>Priester</occupation>
+            </person>
+            <person xml:id="p_JHS">
+               <persName>
+                  <forename>Johann</forename>
+                  <forename>Heinrich</forename>
+                  <surname>Schez</surname>
+               </persName>
+               <occupation>Kanzler des Fürsterzbischofs</occupation>
             </person>
             <person xml:id="p_LT">
                <persName type="main">
@@ -131,6 +176,16 @@
                <occupation>Handwerker</occupation>
                <idno type="GND">1238046207</idno>
             </person>
+            <person xml:id="p_MAvS">
+               <persName>
+                  <forename>Maria</forename>
+                  <forename>Anna</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Spanien</surname>
+                  <roleName>Kaiserin</roleName>
+               </persName>
+               <idno type="GND">120186845</idno>
+            </person>
             <person xml:id="p_MW">
                <persName>
                   <forename>Martin</forename>
@@ -144,8 +199,10 @@
                   </roleName>
                </persName>
             </person>
-            <person xml:id="p_MPfOh">
+            <person xml:id="p_MH">
                <persName>
+                  <forename>Martin</forename>
+                  <surname>Holzer</surname>
                   <roleName>Mesner der <orgName ref="org.xml#org_KOh">Kirche Oberhaus</orgName>
                   </roleName>
                </persName>
@@ -169,6 +226,11 @@
                <persName>
                   <roleName>Stadtrichter von <placeName ref="orte.xml#o_Rdst">Radstatt</placeName>
                   </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_VhB">
+               <persName>
+                  <roleName>Vikar vom Hl. Blut</roleName>
                </persName>
             </person>
          </listPerson>

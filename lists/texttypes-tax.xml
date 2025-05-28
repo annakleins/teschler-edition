@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="..\schema\teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Taxonomie für Texttypen</title>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Taxonomie für Texttypen innerhalb der Teschler-Edition</p>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <p>Die Entscheidungen für die Kategorien der Texttypen sowie die dafür verwendeten
+                Quellen werden in der projektspezifischen <ref target="../odd/teschler.odd">
+                    ODD</ref> dokumentiert und begründet.</p>
+            <classDecl>
+                <taxonomy xml:id="textTypes">
+                    <category xml:id="weisung">
+                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
+                            untergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="bericht">
+                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+                    </category>
+                    <category xml:id="bittschrift">
+                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
+                            an eine übergeordnete.</catDesc>
+                    </category>
+                    <category xml:id="vertrag">
+                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+                    </category>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
