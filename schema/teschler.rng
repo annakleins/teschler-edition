@@ -5,7 +5,7 @@
          xmlns:xlink="http://www.w3.org/1999/xlink"
          datatypeLibrary="http://www.w3.org/2001/XMLSchema-datatypes"
          ns="http://www.tei-c.org/ns/1.0"><!--
-Schema generated from ODD source 2025-05-27T19:09:06Z. .
+Schema generated from ODD source 2025-08-14T21:47:06Z. .
 TEI Edition: Version 4.6.0. Last updated on
         4th April 2023, revision f18deffba
 TEI Edition Location: https://www.tei-c.org/Vault/P5/Version 4.6.0/
@@ -2149,6 +2149,7 @@ Sample values include: 1] duplicate; 2] duplicate-partial; 3] excessStart; 4] ex
    </define>
    <define name="tei_model.divWrapper">
       <choice>
+         <ref name="tei_byline"/>
          <ref name="tei_dateline"/>
          <ref name="tei_salute"/>
          <ref name="tei_docDate"/>
@@ -2167,6 +2168,16 @@ Sample values include: 1] duplicate; 2] duplicate-partial; 3] excessStart; 4] ex
          <ref name="tei_model.divTopPart"/>
       </choice>
    </define>
+   <define name="tei_model.frontPart.drama">
+      <notAllowed/>
+   </define>
+   <define name="tei_model.pLike.front">
+      <choice>
+         <ref name="tei_byline"/>
+         <ref name="tei_dateline"/>
+         <ref name="tei_docDate"/>
+      </choice>
+   </define>
    <define name="tei_model.divBottomPart">
       <choice>
          <ref name="tei_closer"/>
@@ -2182,6 +2193,7 @@ Sample values include: 1] duplicate; 2] duplicate-partial; 3] excessStart; 4] ex
    </define>
    <define name="tei_model.titlepagePart">
       <choice>
+         <ref name="tei_byline"/>
          <ref name="tei_docDate"/>
       </choice>
    </define>
@@ -2316,6 +2328,11 @@ Sample values include: 1] duplicate; 2] duplicate-partial; 3] excessStart; 4] ex
          <ref name="tei_model.milestoneLike"/>
          <ref name="tei_model.noteLike"/>
          <ref name="tei_model.global.edit"/>
+      </choice>
+   </define>
+   <define name="tei_model.frontPart">
+      <choice>
+         <ref name="tei_model.frontPart.drama"/>
       </choice>
    </define>
    <define name="tei_model.pPart.data">
@@ -2466,6 +2483,7 @@ Sample values include: 1] duplicate; 2] duplicate-partial; 3] excessStart; 4] ex
       <choice>
          <ref name="tei_textClass"/>
          <ref name="tei_correspDesc"/>
+         <ref name="tei_particDesc"/>
       </choice>
    </define>
    <define name="tei_model.correspActionPart">
@@ -2773,6 +2791,10 @@ Sample values include: 1] rubbing (rubbing); 2] mildew (mildew); 3] smoke (smoke
                   <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">refers to the document to which the given document is a reply.</a:documentation>
                   <value>next</value>
                   <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">refers to the document which replies to the given document.</a:documentation>
+                  <value>encloses</value>
+                  <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">refers to a document enclosed with the current one, which is a "Begleitschreiben". </a:documentation>
+                  <value>enclosedBy</value>
+                  <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">refers to a document ("Begleitschreiben") that encloses the current document. </a:documentation>
                </choice>
             </attribute>
          </optional>
@@ -3298,6 +3320,14 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
             <zeroOrMore>
                <ref name="tei_model.global"/>
             </zeroOrMore>
+            <optional>
+               <group>
+                  <ref name="tei_front"/>
+                  <zeroOrMore>
+                     <ref name="tei_model.global"/>
+                  </zeroOrMore>
+               </group>
+            </optional>
             <choice>
                <ref name="tei_body"/>
             </choice>
@@ -3506,6 +3536,21 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
          <empty/>
       </element>
    </define>
+   <define name="tei_byline">
+      <element name="byline">
+         <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(byline) contains the primary statement of responsibility given for a work on its title page or at the head or end of the work. [4.2.2. Openers and Closers 4.5. Front Matter]</a:documentation>
+         <zeroOrMore>
+            <choice>
+               <text/>
+               <ref name="tei_model.gLike"/>
+               <ref name="tei_model.phrase"/>
+               <ref name="tei_model.global"/>
+            </choice>
+         </zeroOrMore>
+         <ref name="tei_att.global.attribute.xmlid"/>
+         <empty/>
+      </element>
+   </define>
    <define name="tei_dateline">
       <element name="dateline">
          <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(dateline) contains a brief description of the place, date, time, etc. of production of a letter, newspaper story, or other work, prefixed or suffixed to it as a kind of heading or trailer. [4.2.2. Openers and Closers]</a:documentation>
@@ -3530,6 +3575,7 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
                <text/>
                <ref name="tei_model.gLike"/>
                <ref name="tei_model.phrase"/>
+               <ref name="tei_byline"/>
                <ref name="tei_dateline"/>
                <ref name="tei_salute"/>
                <ref name="tei_signed"/>
@@ -3628,6 +3674,60 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
                </choice>
             </attribute>
          </optional>
+         <empty/>
+      </element>
+   </define>
+   <define name="tei_front">
+      <element name="front">
+         <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(front matter) contains any prefatory matter (headers, abstracts, title page, prefaces, dedications, etc.) found at the start of a document, before the main body. [4.6. Title Pages 4. Default Text Structure]</a:documentation>
+         <group>
+            <zeroOrMore>
+               <choice>
+                  <ref name="tei_model.frontPart"/>
+                  <ref name="tei_model.pLike"/>
+                  <ref name="tei_model.pLike.front"/>
+                  <ref name="tei_model.global"/>
+               </choice>
+            </zeroOrMore>
+            <optional>
+               <group>
+                  <choice>
+                     <group>
+                        <ref name="tei_model.div1Like"/>
+                        <zeroOrMore>
+                           <choice>
+                              <ref name="tei_model.div1Like"/>
+                              <ref name="tei_model.frontPart"/>
+                              <ref name="tei_model.global"/>
+                           </choice>
+                        </zeroOrMore>
+                     </group>
+                     <group>
+                        <ref name="tei_model.divLike"/>
+                        <zeroOrMore>
+                           <choice>
+                              <ref name="tei_model.divLike"/>
+                              <ref name="tei_model.frontPart"/>
+                              <ref name="tei_model.global"/>
+                           </choice>
+                        </zeroOrMore>
+                     </group>
+                  </choice>
+                  <optional>
+                     <group>
+                        <ref name="tei_model.divBottom"/>
+                        <zeroOrMore>
+                           <choice>
+                              <ref name="tei_model.divBottom"/>
+                              <ref name="tei_model.global"/>
+                           </choice>
+                        </zeroOrMore>
+                     </group>
+                  </optional>
+               </group>
+            </optional>
+         </group>
+         <ref name="tei_att.global.attribute.xmlid"/>
          <empty/>
       </element>
    </define>
@@ -3749,10 +3849,21 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
    </define>
    <define name="tei_filiation">
       <element name="filiation">
-         <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(filiation) contains information concerning the manuscript or other object's filiation, i.e. its relationship to other surviving manuscripts or other objects of the same text or contents, its protographs, antigraphs and apographs. [10.6.1. The msItem and msItemStruct Elements]</a:documentation>
+         <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(filiation) records the textual relationship of the current document to another version of the same text. In this project, two values of <code xmlns="http://www.w3.org/1999/xhtml">@type</code> are used: antigraph and apograph. [10.6.1. The msItem and msItemStruct Elements]</a:documentation>
          <ref name="tei_macro.specialPara"/>
          <ref name="tei_att.global.attributes"/>
-         <ref name="tei_att.typed.attributes"/>
+         <ref name="tei_att.typed.attribute.subtype"/>
+         <optional>
+            <attribute name="type">
+               <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">Specifies the type of genetic relationship to another document. Allowed values: antigraph and apograph.</a:documentation>
+               <choice>
+                  <value>antigraph</value>
+                  <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">this document is the exemplar for a copy (apograph). </a:documentation>
+                  <value>apograph</value>
+                  <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">version of a text produced following an exemplar (the antigraph). </a:documentation>
+               </choice>
+            </attribute>
+         </optional>
          <empty/>
       </element>
    </define>
@@ -4241,6 +4352,8 @@ Suggested values include: 1] sent; 2] received; 3] transmitted; 4] redirected; 5
          <ref name="tei_att.canonical.attribute.ref"/>
          <ref name="tei_att.global.attribute.xmlid"/>
          <ref name="tei_att.global.attribute.xmllang"/>
+         <ref name="tei_att.global.responsibility.attribute.cert"/>
+         <ref name="tei_att.global.responsibility.attribute.resp"/>
          <optional>
             <attribute name="type">
                <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">characterizes the element in some sense, using any convenient classification scheme or typology.</a:documentation>
@@ -4770,6 +4883,26 @@ Sample values include: 1] primary; 2] other; 3] paid; 4] unpaid</a:documentation
          <empty/>
          <ref name="tei_att.global.attributes"/>
          <ref name="tei_att.typed.attributes"/>
+         <empty/>
+      </element>
+   </define>
+   <define name="tei_particDesc">
+      <element name="particDesc">
+         <a:documentation xmlns:a="http://relaxng.org/ns/compatibility/annotations/1.0">(participation description) describes the identifiable speakers, voices, or other participants in any kind of text or other persons named or otherwise referred to in a text, edition, or metadata. [15.2. Contextual Information]</a:documentation>
+         <choice>
+            <oneOrMore>
+               <ref name="tei_model.pLike"/>
+            </oneOrMore>
+            <oneOrMore>
+               <choice>
+                  <ref name="tei_model.personLike"/>
+                  <ref name="tei_listPerson"/>
+                  <ref name="tei_listOrg"/>
+               </choice>
+            </oneOrMore>
+         </choice>
+         <ref name="tei_att.global.attributes"/>
+         <ref name="tei_att.declarable.attributes"/>
          <empty/>
       </element>
    </define>
