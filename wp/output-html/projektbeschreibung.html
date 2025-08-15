@@ -1,0 +1,348 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>Projektbeschreibung</title>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="../teschler.css">
+   </head>
+   <body>
+      <header class="site-header">
+         <div class="container">
+            <nav class="nav"><a class="nav-titel" href="index.html">teschler‑edition</a><ul class="nav-links">
+                  <li><a class="is-active" href="projektbeschreibung.html">Projektbeschreibung</a></li>
+                  <li><a href="dokumente.html">Dokumente</a></li>
+                  <li class="has-dropdown"><a href="#">Register ▾</a><ul class="dropdown">
+                        <li><a href="register-personen.html">Personen</a></li>
+                        <li><a href="register-org.html">Organisationen</a></li>
+                        <li><a href="register-orte.html">Orte</a></li>
+                     </ul>
+                  </li>
+                  <li><a href="volltextsuche.html">Volltextsuche</a></li>
+               </ul>
+            </nav>
+         </div>
+      </header>
+      <main class="container">
+         <h1>Projektbeschreibung</h1>
+         <section>
+            
+            <h2>Projektkontext und Ziel</h2>
+            
+            <p>Dieses Editionsprojekt nimmt sich die digitale Edition eines Handschriftenkonvoluts
+               vor, das Dokumente aus den Jahren 1618 bis 1715 umfasst und neben kirchlichen
+               Verwaltungsakten, Dokumente zu einem Magiedelikts in Haus im Ennstal (Steiermark)
+               um den
+               Angeklagten Ludwig Teschler enthält.</p>
+            
+            <p>Basis für dieses Projekt ist die Edition <a href="https://unipub.uni-graz.at/obvugroa/content/titleinfo/846321">Der Fall Ludwig
+                  Teschler von Christian Wessely und Evelyn Knappitsch</a>, aus der die Digitalisate,
+               Transkriptionen sowie Kontextinformationen stammen.</p>
+            
+            <p>Ziel des Projekts ist die TEI-P5-Kodierung der Dokumente. Zusätzlich soll ein Fokus
+               auf
+               der Erfassung von Relationen, einerseits zwischen den in den Texten erwähnten Entitäten
+               (Personen, Organisationen, Orte), und andererseits zwischen den Dokumenten selbst
+               liegen. Vor allem in Bezug auf den "Fall Teschler", auf den sich ein Teilbereich der
+               Texte bezieht, ist eine Vielzahl an Zusammenhängen zu beobachten: zwischen Personen
+               (wer
+               ist in den Fall involviert, wer interagiert mit wem?) sowie zwischen Dokumenten (z.
+               B.
+               Antwortschreiben, Entwürfe, Abschriften etc.)</p>
+            </section>
+         <section>
+            
+            <h2>Korpusbeschreibung und Editionsrichtlinien</h2>
+            
+            <p>Das Korpus umfasst verschiedene Arten von Dokumenten – darunter zu einem großen Teil
+               Weisungen, aber auch Bittschriften, Berichte, Protokolle, Listen und Verträge. Die
+               Kategorisierung dieser Texttypen orientiert sich an einer aktenkundlichen Analyse
+               und
+               wurde in eine eigene <a href="../../lists/texttypes-tax.xml">Taxonomie</a>
+               überführt.</p>
+            
+            <p>Die Dateinamen folgen der im Konvolut vorgefundenen Benennung und Reihenfolge.
+               Beispiel: Die Datei "0021_0022.xml" bezeichnet ein Schriftstück, das sich aus den
+               beiden
+               Seiten der Dateien 0021 und 0022 zusammensetzt (Vorder- und Rückseite). Innerhalb
+               der
+               TEI-Datei wird der Seitenwechsel mit <code>pb</code> und einem ein <code>n</code>-Attribut mit
+               aufsteigender Nummerierung, abhängig von der Gesamtseitenzahl, markiert. Zusätzlich
+               wird
+               die erste Seite des Dokuments mit einer entsprechenden <code>xml:id</code> nach der
+               Originalnummerierung in der Form <code>dXX</code> ausgewiesen.</p>
+            
+            
+            <section>
+               
+               <h3>Formale Dokumentmerkmale und ihre TEI-Umsetzung</h3>
+               
+               <ul>
+                  
+                  <li>
+                     
+                     <h5>Außenadresse</h5>
+                     
+                     <p>Ein großer Teil der Dokumente weist eine Reskriptenfaltung auf, durch die ein
+                        Schreiben ohne Kuvert gefaltet und geschlossen wird. Durch diese Faltung wird auf
+                        der letzten Seite, die durch die Faltung Außen sichtbar blieb, eine Außenadresse
+                        angebracht. In diesem Projekt wird diese als <code>opener</code> mit <code>salute</code>
+                        und den entsprechenden Entitäten in TEI umgesetzt.</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Siegel</h5>
+                     
+                     <p>In vielen Dokumenten vorhanden, im vorliegenden Projekt jedoch (noch) nicht
+                        kodiert.</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Archivvermerke</h5>
+                     
+                     <p>Auf fast allen Dokumenten sind nachträgliche Datierungs- und bzw. oder
+                        Betreffvermerke, die wohl archivarischen oder administrativen Zwecken dienen und
+                        nicht Teil des ursprünglichen Dokumententextes sind, angebracht. Diese Vermerke
+                        stammen teilweise aus unterschiedlichen Händen. Sie sind im Projekt mit
+                        projektspezifisch abgeänderten <code>ab</code>-Element ausgezeichnet, da in den
+                        TEI-Guidelines kein unmittelbar passendes Element gefunden wurde. Das Attribut
+                        <code>resp</code> verweist auf die Verantwortlichkeit (<code>#VI1</code> und
+                        <code>#VI2</code> bezeichnen "verantwortliche Instanzen", erstere ist
+                        verantwortlich für einen zur Entstehung des Dokuments zeitnahen Vermerk, die
+                        andere für Vermerke, die wesentlich später entstanden und vermutlich lokaler
+                        Archivierung dienten).</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Intitulatio</h5>
+                     
+                     <p>Die Stelle, die den Aussteller eindeutig benennt, wird als
+                        <code>opener</code>/<code>byline</code> kodiert. In den Dokumenten des vorliegenden
+                        Korpus befindet sich dieser Abschnitt meist zu Beginn des Dokuments und hebt sich
+                        optisch vom folgenden Textkörper ab. In diesem Projekt wird die intitulatio mit
+                        <code>byline</code> innerhalb eines <code>opener</code>-Elements beschrieben, weil es
+                        nach seiner <a href="https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-byline.html">TEI-Definition</a> hier am treffensten erscheint.</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Textkörper</h5>
+                     
+                     <p>Der folgende Textkörper wird in Absätzen (<code>p</code>) strukturiert.</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Closer</h5>
+                     
+                     <p>Der abschließende Teil (Ort, Datum, Unterschrift) wird in <code>closer</code>
+                        modelliert, darin <code>dateline</code> und <code>signed</code>.</p>
+                     </li>
+                  
+                  <li>
+                     
+                     <h5>Postskriptum</h5>
+                     
+                     <p>Falls vorhanden, wird es mit <code>postscript</code> ausgezeichnet.</p>
+                     </li>
+                  </ul>
+               
+               <p>Alle Tags sind im Abschnitt zur Customization genauer erklärt.</p>
+               </section>
+            </section>
+         <section>
+            
+            <h3>Transkriptionsrichtlinien</h3>
+            
+            <p>Die Transkriptionen des Originalmaterials und die Identifizierung der beteiligten
+               Hände
+               wurden von Veronika Drescher durchgeführt und für dieses Projekt übernommen. Dabei
+               wurden auch die Transkriptionsrichtlinien übernommen und entsprechend der TEI umgesetzt.
+               Die Richtlinien, auf denen die Transkription Veronika Dreschers basiert, orientieren
+               sich an den „Empfehlungen zur Edition frühneuzeitlicher Texte“ des Arbeitskreises
+               „Editionsprobleme der Frühen Neuzeit“ und werden in der TEI-Edition wie folgt
+               umgesetzt:</p>
+            
+            <ul>
+               
+               <li>Unsichere Lesungen wurden in der Transkription durch [?] kenntlich gemacht - diese
+                  werden in der Kodierung mit dem Element <code>unclear</code> ausgedrückt. Der Grund für
+                  die unsichere Lesung wird im Attribut <code>reason</code> angegeben, das Werte wie etwa
+                  <code>illegible</code>, <code>damage</code> oder <code>faded</code> enthalten kann. </li>
+               
+               <li>Sowohl Auflösungen von Kürzungen als auch Zusätze der Bearbeiterin wurden in der
+                  Transkription in eckige Klammern [ ] gesetzt. Für Auflösungen von Abkürzungen, die
+                  zumeist durch Abkürzungszeichen markiert sind, wird auf das dafür vorgesehene Element
+                  <code>ex</code> zurückgegriffen. Was in der Transkription durch die Verwendung eckiger
+                  Klammern für sowohl Abkürzungsauflösungen als auch für Ergänzungen durch die
+                  Bearbeiterin gleichgesetzt wird, wird in der TEI-Kodierung unterschieden: Für
+                  Ergänzungen, die im Original gänzlich fehlen, etwa durch Auslassung, der Inhalt aber
+                  mit hoher Wahrscheinlichkeit durch Kontext rekonstruierbar ist, wird <code>supplied</code>
+                  mit einem obligatorischem <code>resp</code>, das angibt, wer für die Ergänzung
+                  verantwortlich ist, verwendet.</li>
+               
+               <li>Auslassungen der Bearbeiterin, weil der Text durch Unlesbarkeit oder Schaden nicht
+                  rekonstruierbar sind, wurden in der Transkription durch [...] gekennzeichnet. Die
+                  Punktezahl entspricht dabei ungefähr der Anzahl der ausgelassenen Buchstaben. Auslassungen
+                  in der Transkription, die zwar erkennbar, aber nicht rekonstruierbar sind, werden
+                  durch <code>gap</code> innerhalb eines <code>unclear</code>-Elements ausgedrückt, dessen
+                  <code>reason</code> auf die Ursache der Unlesbarkeit hinweist. Kommt es zu
+                  Auslassungen in der Transkription durch Schäden im Original, sodass Text gar nicht
+                  mehr lesbar ist (z. B. durch Schaden), so wird ausschließlich <code>gap</code> mit einem
+                  entsprechendem <code>reason</code>-Attribut (etwa <code>damage</code>) verwendet.</li>
+               </ul>
+            </section>
+         <section>
+            
+            <h3>Dokumentbeziehungen</h3>
+            
+            <p>Textgenetische Zusammenhänge zwischen Dokumenten werden mit <code>filiation</code>, um z.
+               B. eine Beziehung wie "ist Abschrift von" darzustellen - es gibt also an, in welchem
+               Verhältnis ein Dokument zu einer anderen Textfassung desselben Inhalts steht. Das
+               Attribut <code>type</code> verweist auf einen von zwei möglichen Werten:</p>
+            
+            
+            <ul>
+               
+               <li><code>antigraph</code>: Das Dokument, auf das verwiesen wird, ist die Vorlage für
+                  eine Abschrift.</li>
+               
+               <li><code>apograph</code>: Das Dokument, auf das verwiesen wird, ist eine Abschrift, die
+                  von einem Antigraphen (Vorlage) angefertigt wurde.</li>
+               </ul>
+            
+            <p>Briefwechsel und Antwortbeziehungen werden in <code>correspContext</code> innerhalb von
+               <code>ref</code> durch <code>prev</code> und <code>next</code> mit einem Verweis auf das
+               jeweilige Dokument ausgedrückt. <code>prev</code> verweist auf das vorangehende Schreiben
+               in der Korrespondenzreihenfolge, <code>next</code> verweist auf das folgende
+               Schreiben.</p>
+            
+            <p>Für Begleitschreiben wird im <code>correspContext</code> innerhalb von <code>ref</code> das
+               Attribut <code>type</code> mit dem Wert <code>encloses</code> verwendet. Es kennzeichnet,
+               dass das vorliegende Dokument eine Beilage enthält und verweist mit <code>target</code>
+               auf das beigefügte Dokument. Der Wert <code>enclosedBy</code> bezeichnet umgekehrt, dass
+               das vorliegende Dokument selbst als Beilage in einem anderen Schriftstück enthalten
+               ist.</p>
+            
+            <xmp xmlns:ex="http://www.tei-c.org/ns/Examples">
+            <!-- In 0093_0094.xml -->
+            <correspContext xmlns="http://www.tei-c.org/ns/Examples">
+              <ref type="encloses" target="0095_0096.xml">Dienstliche Anweisung zur Kleidung der
+                Kleriker, 16. Februar 1705</ref>
+            </correspContext>
+            
+            <!-- In 0095_0096.xml -->
+            <correspContext xmlns="http://www.tei-c.org/ns/Examples">
+              <ref type="enclosedBy" target="0093_0094.xml">Begleitschreiben zu einer
+                Fahndungsliste</ref>
+            </correspContext>
+          </xmp>
+            </section>
+         <section>
+            
+            <h3>Erwähnte Personen, Organisationen und Orte</h3>
+            
+            <p>In den Texten erwähnte Entitäten werden annotiert, in vorgesehene Register für jeweils
+               Personen, Orte und Organisationen überführt und durch die Vergabe von <code>xml:id</code>
+               innerhalb des gesamten Projekts eindeutig identifizierbar gemacht.</p>
+            </section>
+         <section>
+            
+            <h4>Unsichere Absender, Adressaten und Datumsangaben</h4>
+            
+            <p> Die Edition sieht vor, dass <code>correspDesc</code> in allen Dokumenten vollständig mit
+               zwei <code>correspAction</code>-Elementen versehen ist – eines mit
+               <code>type</code>=<code>sent</code> für den Absender und eines mit
+               <code>type</code>=<code>received</code> für den Adressaten sowie mit einem Datumsvermerk
+               (<code>date</code> innerhalb von <code>correspAction</code> bzw. auch
+               <code>msDesc</code>/<code>msContents</code>/<code>msItem</code>/<code>docDate</code>). Auch wenn diese
+               Angaben fehlen oder unsicher sind, wird der entsprechende Platzhalter gefüllt, um
+               Vollständigkeit zu gewährleisten. </p>
+            
+            <ul>
+               
+               <li>
+                  
+                  <h5>Teilweise unbekannte Personennamen</h5>
+                  
+                  <p>Unsicherheiten in Namen oder Titeln werden im Text wie gewohnt mit <code>unclear</code>
+                     oder <code>gap</code> ausgezeichnet, gemäß den in dieser ODD beschriebenen allgemeinen
+                     Regeln: </p>
+                  
+                  <xmp xmlns:ex="http://www.tei-c.org/ns/Examples">
+                <persName xmlns="http://www.tei-c.org/ns/Examples" ref="../lists/personen.xml#p_JMT"> Johan Michallen Tu<unclear resp="#VD" reason="illegible">
+                    <gap unit="char" quantity="4"/>
+                  </unclear>d </persName>
+              </xmp>
+                  </li>
+               
+               <li>
+                  
+                  <h5>Teilweise unbekanntes Datum</h5>
+                  
+                  <p> Ist das genaue Datum nicht bekannt, aber ein Eingrenzungsbereich rekonstruierbar,
+                     werden die Attribute <code>notBefore</code> und <code>notAfter</code> in ISO-Format
+                     vergeben.</p>
+                  
+                  <xmp xmlns:ex="http://www.tei-c.org/ns/Examples">
+                <msContents xmlns="http://www.tei-c.org/ns/Examples">
+                  <msItem>
+                    <docDate notBefore="1687-09-16" notAfter="1697-09-16">16. September 16?7</docDate>
+                  </msItem>
+                </msContents>
+              </xmp>
+                  
+                  <p>Diese Lösung wird bevorzugt, wenn ein Zeitraum des möglichen Datums (z. B. hier in
+                     diesem Beispiel durch die Amtszeiten des Pfarrers, der den Brief versendet)
+                     abgeleitet werden kann. Die Markierung einzelner unsicherer Ziffern mit
+                     <code>unclear</code> ist in ISO-Attributwerten nicht möglich und wird daher nicht im
+                     Attribut, sondern nur im Fließtext durch "?" genutzt.</p>
+                  </li>
+               
+               <li>
+                  
+                  <h5>Vollständig unbekannt</h5>
+                  
+                  <p> Ist eine Angabe nicht zu erschließen, wird der Inhalt mit "unbekannt" befüllt: </p>
+                  
+                  <xmp xmlns:ex="http://www.tei-c.org/ns/Examples">
+                <msContents xmlns="http://www.tei-c.org/ns/Examples">
+                  <msItem>
+                    <docDate>unbekannt</docDate>
+                  </msItem>
+                </msContents>
+              </xmp>
+                  </li>
+               
+               
+               <li>
+                  
+                  <h5>Unbekannter, aber rekonstruierbarer Absender oder Adressat</h5>
+                  
+                  <p>Ist der Absender oder Adressat im Dokument nicht explizit genannt, aber kontextuell
+                     oder aufgrund editorischer Vorarbeiten (Wessely/Knappitsch) mit sehr hoher
+                     Wahrscheinlichkeit zu erschließen, übernimmt die Edition die rekonstruierte
+                     Person/Institution. Sie wird durch <code>cert</code>=<code>high</code> gekennzeichnet.
+                     Weitere Abstufungen (z. B. <code>medium</code>) werden im Projekt nicht verwendet, da
+                     die Rekonstruktionen aus Wessely/Knappitsch übernommen werden und der Grad der
+                     Sicherheit nicht eingeschätzt werden kann, da keine unmittelbar standardisierten
+                     Wahrscheinlichkeitsgrades angegeben sind und es wird von einer hohen
+                     Wahrscheinlichkeit ausgegangen. Eine feinere Abstufung (z. B. <code>medium</code> oder
+                     <code>low</code>) würde eine eigene kritische Neubewertung erfordern, die im Rahmen
+                     dieses Projekts nicht geleistet wird.</p>
+                  </li>
+               </ul>
+            </section>
+      </main>
+      <footer class="site-footer">
+         <div class="container site-footer-inner">
+            <div>
+               <h4>Kontakt</h4>
+            </div>
+         </div>
+      </footer>
+   </body>
+</html>
