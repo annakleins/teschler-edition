@@ -104,7 +104,7 @@
                 <div>
                     <ab resp="#VI2"><date when="1946-06-19">19. VI. 1646</date></ab>
                     <ab resp="#VI1">1646</ab>
-                    <ab resp="">Extract Aus der <persName ref="../lists/personen.xml#p_HZ">herrn
+                    <p>Extract Aus der <persName ref="../lists/personen.xml#p_HZ">herrn
                                 Zach<unclear resp="#VD" reason="faded"><gap unit="char" quantity="4"
                                 /></unclear></persName> prothocoll zu <placeName
                             ref="../lists/orte.xml#o_Schl">S<unclear resp="#VD" reason="faded"
@@ -115,7 +115,7 @@
                             >reffend</unclear>
                         <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
                             /></unclear>
-                        <placeName ref="../lists/orte.xml#o_NiP">Naidegg</placeName></ab>
+                        <placeName ref="../lists/orte.xml#o_NiP">Naidegg</placeName></p>
                 </div>
             </div>
         </body>

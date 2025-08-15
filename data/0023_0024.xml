@@ -213,7 +213,7 @@
                     <placeName ref="..lists/orte.xml#o_Haus">Hau<ex>s</ex></placeName></persName></signed></closer>
             </div>
             <div>
-                <ab resp=""><unclear resp="#VD" reason="faded"><gap unit="line" quantity="1"
+                <p><unclear resp="#VD" reason="faded"><gap unit="line" quantity="1"
                         /></unclear>
                     <unclear resp="#VD" reason="faded"><gap unit="line" quantity="1"/></unclear>
                     Mein <persName ref="../lists/personen.xml#p_LT">Ludwig Teschl</persName>
@@ -229,8 +229,8 @@
                         <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
                         /></unclear> im <orgName ref="../lists/org.xml#org_KSbg"
                         >consistorii</orgName>
-                    <date when="1643-03-04">4. martii 1643</date></ab>
-                <ab resp="">Verlogne supplication des über- wisen werb<ex>e</ex>n <persName
+                    <date when="1643-03-04">4. martii 1643</date></p>
+                <ab resp="#VI1">Verlogne supplication des über- wisen werb<ex>e</ex>n <persName
                         ref="../lists/personen.xml#p_LT">Ludbig<ex>en</ex> Teschlers</persName> zu
                     Haus.</ab>
             </div>

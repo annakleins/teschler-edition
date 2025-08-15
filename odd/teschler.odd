@@ -253,8 +253,7 @@
               <p>Ist der Absender oder Adressat im Dokument nicht explizit genannt, aber kontextuell
                 oder aufgrund editorischer Vorarbeiten (Wessely/Knappitsch) mit sehr hoher
                 Wahrscheinlichkeit zu erschließen, übernimmt die Edition die rekonstruierte
-                Person/Institution. Sie wird durch <att>cert</att>=<val>high</val> und mit
-                  <att>resp</att> gekennzeichnet, um auf die verantwortliche Quelle zu verweisen.
+                Person/Institution. Sie wird durch <att>cert</att>=<val>high</val> gekennzeichnet.
                 Weitere Abstufungen (z. B. <val>medium</val>) werden im Projekt nicht verwendet, da
                 die Rekonstruktionen aus Wessely/Knappitsch übernommen werden und der Grad der
                 Sicherheit nicht eingeschätzt werden kann, da keine unmittelbar standardisierten
