@@ -14,94 +14,256 @@
             >Edition</ref> entsteht.</p>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <appInfo>
+        <application ident="RomaJS" version="1.1.2" when="2025-06-02T11:36:53.925Z">
+          <desc>File edited with <ref target="https://github.com/TEIC/romajs">RomaJS</ref></desc>
+        </application>
+      </appInfo>
+    </encodingDesc>
   </teiHeader>
   <text>
     <body>
-      <div>
-        <head>Projektziel</head>
-        <p>Das Projekt nimmt sich die digitale Edition eines Handschriftenkonvoluts vor, das
-          Dokumente aus den Jahren 1618 bis 1715 umfasst und neben kirchlichen Verwaltungsakten,
-          Dokumente zu einem Magiedelikts in Haus im Ennstal (Steiermark) um den Angeklagten Ludwig
-          Teschler enthält.</p>
-        <p/>
-        <p>Ziel des Projekts ist die TEI-P5-Kodierung der Dokumente. Dabei soll zusätzlich ein Fokus
-          auf der Erfassung von Relationen, einerseits zwischen den in den Texten erwähnten
-          Entitäten (Personen, Organisationen, Orte), und andererseits zwischen den Dokumenten
-          selbst liegen. Vor allem in Bezug auf den "Fall Teschler", auf den sich ein Teilbereich
-          der Texte bezieht, ist eine Vielzahl an Zusammenhängen zu beobachten: zwischen Personen
-          (wer ist in den Fall involviert, wer interagiert mit wem?) sowie zwischen Dokumenten (z.
-          B. Antwortschreiben, Entwürfe, Abschriften etc.)</p>
-        <p>In den Texten erwähnte Entitäten werden extrahiert, in vorgesehene Register für <ref
-            target="../lists/personen.xml">Personen</ref>, <ref target="../lists/orte.xml"
-            >Orte</ref> und <ref target="../lists/org.xml">Organisationen</ref> überführt und, durch
-          die Vergabe von <att>xml:id</att>, eindeutig identifizierbar gemacht, um sie innerhalb des
-          gesamten Projekts referenzierbar zu machen. Letzteres soll auch für die einzelnen
-          Dokumente gelten.</p>
+      <div xml:id="projektbeschreibung">
         <div>
-          <head>Zu den Dokumenten</head>
-          <p>Das Korpus umfasst verschiedene Arten von Texten - darunter zu einem großen Teil
-            Weisungen, aber auch Bittschriften, Berichte, Protokolle, Listen etc. Um Zuusammenhängen
-            wie "Antwort auf", "Entwurf zu" etc. zwischen einigen der Texte darszustellen, wird etwa
-              <gi>filiation</gi> verwendet, dessen Attributwerte (<att>protograph</att>,
-              <att>antigraph</att>, <att>apograph</att>) auf die Art des Verhältnisses im
-            Entstehungsprozess eines Textes zwischen Dokumenten hinweist.</p>
-          <p>...</p>
-          <p>Briefwechsel und Antwortbeziehungen werden in <gi>correspContext</gi>/<gi>ref</gi>
-            durch <att>prev</att> und <att>next</att> mit einem Verweis auf das jeweilige Dokument
-            ausgedrückt.</p>
+          <head type="main">Projektkontext und Ziel</head>
+          <p>Dieses Editionsprojekt nimmt sich die digitale Edition eines Handschriftenkonvoluts
+            vor, das Dokumente aus den Jahren 1618 bis 1715 umfasst und neben kirchlichen
+            Verwaltungsakten, Dokumente zu einem Magiedelikts in Haus im Ennstal (Steiermark) um den
+            Angeklagten Ludwig Teschler enthält.</p>
+          <p>Basis für dieses Projekt ist die Edition <ref
+              target="https://unipub.uni-graz.at/obvugroa/content/titleinfo/846321">Der Fall Ludwig
+              Teschler von Christian Wessely und Evelyn Knappitsch</ref>, aus der die Digitalisate,
+            Transkriptionen sowie Kontextinformationen stammen.</p>
+          <p>Ziel des Projekts ist die TEI-P5-Kodierung der Dokumente. Zusätzlich soll ein Fokus auf
+            der Erfassung von Relationen, einerseits zwischen den in den Texten erwähnten Entitäten
+            (Personen, Organisationen, Orte), und andererseits zwischen den Dokumenten selbst
+            liegen. Vor allem in Bezug auf den "Fall Teschler", auf den sich ein Teilbereich der
+            Texte bezieht, ist eine Vielzahl an Zusammenhängen zu beobachten: zwischen Personen (wer
+            ist in den Fall involviert, wer interagiert mit wem?) sowie zwischen Dokumenten (z. B.
+            Antwortschreiben, Entwürfe, Abschriften etc.)</p>
+        </div>
+        <div>
+          <head type="main">Korpusbeschreibung und Editionsrichtlinien</head>
+          <p>Das Korpus umfasst verschiedene Arten von Dokumenten – darunter zu einem großen Teil
+            Weisungen, aber auch Bittschriften, Berichte, Protokolle, Listen und Verträge. Die
+            Kategorisierung dieser Texttypen orientiert sich an einer aktenkundlichen Analyse und
+            wurde in eine eigene <ref target="../../lists/texttypes-tax.xml">Taxonomie</ref>
+            überführt.</p>
+          <p>Die Dateinamen folgen der im Konvolut vorgefundenen Benennung und Reihenfolge.
+            Beispiel: Die Datei "0021_0022.xml" bezeichnet ein Schriftstück, das sich aus den beiden
+            Seiten der Dateien 0021 und 0022 zusammensetzt (Vorder- und Rückseite). Innerhalb der
+            TEI-Datei wird der Seitenwechsel mit <gi>pb</gi> und einem ein <att>n</att>-Attribut mit
+            aufsteigender Nummerierung, abhängig von der Gesamtseitenzahl, markiert. Zusätzlich wird
+            die erste Seite des Dokuments mit einer entsprechenden <att>xml:id</att> nach der
+            Originalnummerierung in der Form <val>dXX</val> ausgewiesen.</p>
 
-          <p>Da das Korpus verschiedene Texttypen umfasst, wurde der Versuch unternommen, eine
-            Kategorisierung vorzunehmen, die die Texte aus Sicht frühneuzeitlicher Aktenkunde
-            sinnvoll einordnet. Diese Kategorisierung wurde in eine eigene <ref
-              target="../lists/texttypes-tax.xml">Taxonomie</ref> überführt.</p>
           <div>
-            <head>Zur Taxonomie der Kategorisierung von Dokumenttypen:</head>
-            <p>...</p>
+            <head type="sub">Formale Dokumentmerkmale und ihre TEI-Umsetzung</head>
+            <list>
+              <item>
+                <label>Außenadresse</label>
+                <p>Ein großer Teil der Dokumente weist eine Reskriptenfaltung auf, durch die ein
+                  Schreiben ohne Kuvert gefaltet und geschlossen wird. Durch diese Faltung wird auf
+                  der letzten Seite, die durch die Faltung Außen sichtbar blieb, eine Außenadresse
+                  angebracht. In diesem Projekt wird diese als <gi>opener</gi> mit <gi>salute</gi>
+                  und den entsprechenden Entitäten in TEI umgesetzt.</p>
+              </item>
+              <item>
+                <label>Siegel</label>
+                <p>In vielen Dokumenten vorhanden, im vorliegenden Projekt jedoch (noch) nicht
+                  kodiert.</p>
+              </item>
+              <item>
+                <label>Archivvermerke</label>
+                <p>Auf fast allen Dokumenten sind nachträgliche Datierungs- und bzw. oder
+                  Betreffvermerke, die wohl archivarischen oder administrativen Zwecken dienen und
+                  nicht Teil des ursprünglichen Dokumententextes sind, angebracht. Diese Vermerke
+                  stammen teilweise aus unterschiedlichen Händen. Sie sind im Projekt mit
+                  projektspezifisch abgeänderten <gi>ab</gi>-Element ausgezeichnet, da in den
+                  TEI-Guidelines kein unmittelbar passendes Element gefunden wurde. Das Attribut
+                    <att>resp</att> verweist auf die Verantwortlichkeit (<val>#VI1</val> und
+                    <val>#VI2</val> bezeichnen "verantwortliche Instanzen", erstere ist
+                  verantwortlich für einen zur Entstehung des Dokuments zeitnahen Vermerk, die
+                  andere für Vermerke, die wesentlich später entstanden und vermutlich lokaler
+                  Archivierung dienten).</p>
+              </item>
+              <item>
+                <label>Intitulatio</label>
+                <p>Die Stelle, die den Aussteller eindeutig benennt, wird als
+                    <gi>opener</gi>/<gi>byline</gi> kodiert. In den Dokumenten des vorliegenden
+                  Korpus befindet sich dieser Abschnitt meist zu Beginn des Dokuments und hebt sich
+                  optisch vom folgenden Textkörper ab. In diesem Projekt wird die intitulatio mit
+                    <gi>byline</gi> innerhalb eines <gi>opener</gi>-Elements beschrieben, weil es
+                  nach seiner <ref
+                    target="https://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-byline.html"
+                    >TEI-Definition</ref> hier am treffensten erscheint.</p>
+              </item>
+              <item>
+                <label>Textkörper</label>
+                <p>Der folgende Textkörper wird in Absätzen (<gi>p</gi>) strukturiert.</p>
+              </item>
+              <item>
+                <label>Closer</label>
+                <p>Der abschließende Teil (Ort, Datum, Unterschrift) wird in <gi>closer</gi>
+                  modelliert, darin <gi>dateline</gi> und <gi>signed</gi>.</p>
+              </item>
+              <item>
+                <label>Postskriptum</label>
+                <p>Falls vorhanden, wird es mit <gi>postscript</gi> ausgezeichnet.</p>
+              </item>
+            </list>
+            <p>Alle Tags sind im Abschnitt zur Customization genauer erklärt.</p>
           </div>
         </div>
         <div>
-          <head>Transkriptionsrichtlinien</head>
+          <head type="sub">Transkriptionsrichtlinien</head>
           <p>Die Transkriptionen des Originalmaterials und die Identifizierung der beteiligten Hände
-            wurden von Veronika Drescher durchgeführt und wurden für dieses Projekt übernommen.
-            Dabei wurden auch die Transkriptionsrichtlinien übernommen und entsprechend der TEI
-            umgesetzt.</p>
-          <p>Die Richtlinien, auf denen die Transkription Veronika Dreschers basiert, orientieren
-            sich an den <ref>„Empfehlungen zur Edition frühneuzeitlicher Texte“ des Arbeitskreises
-              „Editionsprobleme der Frühen Neuzeit“</ref> und werden in der TEI-Edition wie folgt
-            umgesetzt. Eine ausführliche Beschreibung aller Elemente befindet sich im Abschnitt zur
-              <ref target="#customization">Customization.</ref></p>
+            wurden von Veronika Drescher durchgeführt und für dieses Projekt übernommen. Dabei
+            wurden auch die Transkriptionsrichtlinien übernommen und entsprechend der TEI umgesetzt.
+            Die Richtlinien, auf denen die Transkription Veronika Dreschers basiert, orientieren
+            sich an den „Empfehlungen zur Edition frühneuzeitlicher Texte“ des Arbeitskreises
+            „Editionsprobleme der Frühen Neuzeit“ und werden in der TEI-Edition wie folgt
+            umgesetzt:</p>
           <list>
             <item>Unsichere Lesungen wurden in der Transkription durch [?] kenntlich gemacht - diese
               werden in der Kodierung mit dem Element <gi>unclear</gi> ausgedrückt. Der Grund für
               die unsichere Lesung wird im Attribut <att>reason</att> angegeben, das Werte wie etwa
                 <val>illegible</val>, <val>damage</val> oder <val>faded</val> enthalten kann. </item>
             <item>Sowohl Auflösungen von Kürzungen als auch Zusätze der Bearbeiterin wurden in der
-              Transkription in eckige Klammern [ ] gesetzt. Für Auflösungen von Abkürzungen wird auf
-              das dafür vorgesehene Element <gi>ex</gi> zurückgegriffen. Was in der Transkription
-              durch die Verwendung eckiger Klammern für sowohl Abkürzungsauflösungen als auch für
-              Ergänzungen durch die Bearbeiterin gleichgesetzt wird, wird in der TEI-Kodierung
-              unterschieden: Für Ergänzungen, die im Original gänzlich fehlen, etwa durch
-              Auslassung, der Inhalt aber mit hoher Wahrscheinlichkeit durch Kontext rekonstruierbar
-              ist, wird <gi>supplied</gi> mit einem obligatorischem <att>resp</att>, das angibt, wer
-              für die Ergänzung verantwortlich ist, verwendet.</item>
-            <item>Auslassungen des Bearbeiters, weil der Text durch Unlesbarkeit oder Schaden nicht
+              Transkription in eckige Klammern [ ] gesetzt. Für Auflösungen von Abkürzungen, die
+              zumeist durch Abkürzungszeichen markiert sind, wird auf das dafür vorgesehene Element
+                <gi>ex</gi> zurückgegriffen. Was in der Transkription durch die Verwendung eckiger
+              Klammern für sowohl Abkürzungsauflösungen als auch für Ergänzungen durch die
+              Bearbeiterin gleichgesetzt wird, wird in der TEI-Kodierung unterschieden: Für
+              Ergänzungen, die im Original gänzlich fehlen, etwa durch Auslassung, der Inhalt aber
+              mit hoher Wahrscheinlichkeit durch Kontext rekonstruierbar ist, wird <gi>supplied</gi>
+              mit einem obligatorischem <att>resp</att>, das angibt, wer für die Ergänzung
+              verantwortlich ist, verwendet.</item>
+            <item>Auslassungen der Bearbeiterin, weil der Text durch Unlesbarkeit oder Schaden nicht
               rekonstruierbar sind, wurden in der Transkription durch [...] gekennzeichnet. Die
-              Punktezahl entspricht dabei ungefähr den ausgelassenen Buchstabenbestand. Diese
-              Auslassungen in der Transkription werden durch <gi>gap</gi> innerhalb eines
-                <gi>unclear</gi>-Elements ausgedrückt, dessen <att>reason</att> auf die Ursache der
-              Unlesbarkeit hinweist.</item>
-            <item>...</item>
+              Punktezahl entspricht dabei ungefähr der Anzahl der ausgelassenen Buchstaben. Auslassungen
+              in der Transkription, die zwar erkennbar, aber nicht rekonstruierbar sind, werden
+              durch <gi>gap</gi> innerhalb eines <gi>unclear</gi>-Elements ausgedrückt, dessen
+                <att>reason</att> auf die Ursache der Unlesbarkeit hinweist. Kommt es zu
+              Auslassungen in der Transkription durch Schäden im Original, sodass Text gar nicht
+              mehr lesbar ist (z. B. durch Schaden), so wird ausschließlich <gi>gap</gi> mit einem
+              entsprechendem <att>reason</att>-Attribut (etwa <val>damage</val>) verwendet.</item>
           </list>
-          <p>Die Dateinamen basieren auf der übernommenen Benennung und Ordnung in der
-            Auffindungsreihenfolge des Konvoluts. Beispiel: Die Datei <ref
-              target="../data/0021_0022.xml">0021_0022.xml</ref> bezeichnet ein Schriftstück, das
-            sich aus den beiden Seiten der Dateien 0021 und 0022 zusammensetzt, also der Vorder- und
-            Rückseite eines Blatts. Innerhalb der TEI-Datei wird der Seitenwechsel (in den meisten
-            Fällen von Vorder- und Rückseite) durch die Verwendung von <gi>pb</gi> markiert und
-            sofern es sich um eine neue Datei im Sinne der übernommenen Nummerierung handelt, wird
-            eine <att>xml:id</att> vergeben, die sich aus "d" (für 'Dokument') und der Nummer
-            entsprechend der Reihenfolge zusammensetzt - im genannten Beispiel also <val>d21</val>
-            und <val>d22</val>.</p>
+        </div>
+        <div>
+          <head type="sub">Dokumentbeziehungen</head>
+          <p>Textgenetische Zusammenhänge zwischen Dokumenten werden mit <gi>filiation</gi>, um z.
+            B. eine Beziehung wie "ist Abschrift von" darzustellen - es gibt also an, in welchem
+            Verhältnis ein Dokument zu einer anderen Textfassung desselben Inhalts steht. Das
+            Attribut <att>type</att> verweist auf einen von zwei möglichen Werten:</p>
+
+          <list>
+            <item><val>antigraph</val>: Das Dokument, auf das verwiesen wird, ist die Vorlage für
+              eine Abschrift.</item>
+            <item><val>apograph</val>: Das Dokument, auf das verwiesen wird, ist eine Abschrift, die
+              von einem Antigraphen (Vorlage) angefertigt wurde.</item>
+          </list>
+          <p>Briefwechsel und Antwortbeziehungen werden in <gi>correspContext</gi> innerhalb von
+              <gi>ref</gi> durch <att>prev</att> und <att>next</att> mit einem Verweis auf das
+            jeweilige Dokument ausgedrückt. <att>prev</att> verweist auf das vorangehende Schreiben
+            in der Korrespondenzreihenfolge, <att>next</att> verweist auf das folgende
+            Schreiben.</p>
+          <p>Für Begleitschreiben wird im <gi>correspContext</gi> innerhalb von <gi>ref</gi> das
+            Attribut <att>type</att> mit dem Wert <val>encloses</val> verwendet. Es kennzeichnet,
+            dass das vorliegende Dokument eine Beilage enthält und verweist mit <att>target</att>
+            auf das beigefügte Dokument. Der Wert <val>enclosedBy</val> bezeichnet umgekehrt, dass
+            das vorliegende Dokument selbst als Beilage in einem anderen Schriftstück enthalten
+            ist.</p>
+          <egXML xmlns="http://www.tei-c.org/ns/Examples">
+            <!-- In 0093_0094.xml -->
+            <correspContext>
+              <ref type="encloses" target="0095_0096.xml">Dienstliche Anweisung zur Kleidung der
+                Kleriker, 16. Februar 1705</ref>
+            </correspContext>
+            
+            <!-- In 0095_0096.xml -->
+            <correspContext>
+              <ref type="enclosedBy" target="0093_0094.xml">Begleitschreiben zu einer
+                Fahndungsliste</ref>
+            </correspContext>
+          </egXML>
+        </div>
+        <div>
+          <head type="sub">Erwähnte Personen, Organisationen und Orte</head>
+          <p>In den Texten erwähnte Entitäten werden annotiert, in vorgesehene Register für jeweils
+            Personen, Orte und Organisationen überführt und durch die Vergabe von <att>xml:id</att>
+            innerhalb des gesamten Projekts eindeutig identifizierbar gemacht.</p>
+        </div>
+        <div>
+          <head type="subsub">Unsichere Absender, Adressaten und Datumsangaben</head>
+          <p> Die Edition sieht vor, dass <gi>correspDesc</gi> in allen Dokumenten vollständig mit
+            zwei <gi>correspAction</gi>-Elementen versehen ist – eines mit
+              <att>type</att>=<val>sent</val> für den Absender und eines mit
+              <att>type</att>=<val>received</val> für den Adressaten sowie mit einem Datumsvermerk
+              (<gi>date</gi> innerhalb von <gi>correspAction</gi> bzw. auch
+              <gi>msDesc</gi>/<gi>msContents</gi>/<gi>msItem</gi>/<gi>docDate</gi>). Auch wenn diese
+            Angaben fehlen oder unsicher sind, wird der entsprechende Platzhalter gefüllt, um
+            Vollständigkeit zu gewährleisten. </p>
+          <list>
+            <item>
+              <label>Teilweise unbekannte Personennamen</label>
+              <p>Unsicherheiten in Namen oder Titeln werden im Text wie gewohnt mit <gi>unclear</gi>
+                oder <gi>gap</gi> ausgezeichnet, gemäß den in dieser ODD beschriebenen allgemeinen
+                Regeln: </p>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <persName ref="../lists/personen.xml#p_JMT"> Johan Michallen Tu<unclear resp="#VD"
+                    reason="illegible">
+                    <gap unit="char" quantity="4"/>
+                  </unclear>d </persName>
+              </egXML>
+            </item>
+            <item>
+              <label>Teilweise unbekanntes Datum</label>
+              <p> Ist das genaue Datum nicht bekannt, aber ein Eingrenzungsbereich rekonstruierbar,
+                werden die Attribute <att>notBefore</att> und <att>notAfter</att> in ISO-Format
+                vergeben.</p>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <msContents>
+                  <msItem>
+                    <docDate notBefore="1687-09-16" notAfter="1697-09-16">16. September 16?7</docDate>
+                  </msItem>
+                </msContents>
+              </egXML>
+              <p>Diese Lösung wird bevorzugt, wenn ein Zeitraum des möglichen Datums (z. B. hier in
+                diesem Beispiel durch die Amtszeiten des Pfarrers, der den Brief versendet)
+                abgeleitet werden kann. Die Markierung einzelner unsicherer Ziffern mit
+                  <gi>unclear</gi> ist in ISO-Attributwerten nicht möglich und wird daher nicht im
+                Attribut, sondern nur im Fließtext durch "?" genutzt.</p>
+            </item>
+            <item>
+              <label>Vollständig unbekannt</label>
+              <p> Ist eine Angabe nicht zu erschließen, wird der Inhalt mit "unbekannt" befüllt: </p>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <msContents>
+                  <msItem>
+                    <docDate>unbekannt</docDate>
+                  </msItem>
+                </msContents>
+              </egXML>
+            </item>
+
+            <item>
+              <label>Unbekannter, aber rekonstruierbarer Absender oder Adressat</label>
+              <p>Ist der Absender oder Adressat im Dokument nicht explizit genannt, aber kontextuell
+                oder aufgrund editorischer Vorarbeiten (Wessely/Knappitsch) mit sehr hoher
+                Wahrscheinlichkeit zu erschließen, übernimmt die Edition die rekonstruierte
+                Person/Institution. Sie wird durch <att>cert</att>=<val>high</val> und mit
+                  <att>resp</att> gekennzeichnet, um auf die verantwortliche Quelle zu verweisen.
+                Weitere Abstufungen (z. B. <val>medium</val>) werden im Projekt nicht verwendet, da
+                die Rekonstruktionen aus Wessely/Knappitsch übernommen werden und der Grad der
+                Sicherheit nicht eingeschätzt werden kann, da keine unmittelbar standardisierten
+                Wahrscheinlichkeitsgrades angegeben sind und es wird von einer hohen
+                Wahrscheinlichkeit ausgegangen. Eine feinere Abstufung (z. B. <val>medium</val> oder
+                  <val>low</val>) würde eine eigene kritische Neubewertung erfordern, die im Rahmen
+                dieses Projekts nicht geleistet wird.</p>
+            </item>
+          </list>
         </div>
       </div>
 
@@ -113,7 +275,7 @@
           <moduleRef key="core"
             include="p title respStmt resp date note pb unclear gap ref rs add del label"/>
           <moduleRef key="textstructure"
-            include="TEI text body dateline docDate div opener closer signed salute postscript"/>
+            include="TEI text body dateline docDate div opener closer signed salute postscript byline front"/>
           <moduleRef key="msdescription"
             include="collection filiation msContents msDesc msIdentifier msItem repository"/>
           <moduleRef key="transcr" include="supplied addSpan ex delSpan"/>
@@ -121,6 +283,41 @@
             include="persName person listPerson forename surname roleName orgName listPlace place placeName listOrg org location nameLink occupation addName"/>
           <moduleRef key="linking" include="ab anchor"/>
 
+          <elementSpec ident="filiation" mode="change">
+            <desc xml:lang="en"> records the textual relationship of the current document to another
+              version of the same text. In this project, two values of <att>type</att> are used:
+                <val>antigraph</val> and <val>apograph</val>. </desc>
+            <attList>
+              <attDef ident="type" mode="change">
+                <desc versionDate="2025-05-06" xml:lang="en"> Specifies the type of genetic
+                  relationship to another document. Allowed values: <val>antigraph</val> and
+                    <val>apograph</val>. </desc>
+                <valList type="closed" mode="replace">
+                  <valItem ident="antigraph">
+                    <desc xml:lang="en"> this document is the exemplar for a copy (apograph).
+                    </desc>
+                  </valItem>
+                  <valItem ident="apograph">
+                    <desc xml:lang="en"> version of a text produced following an exemplar (the
+                      antigraph). </desc>
+                  </valItem>
+                </valList>
+              </attDef>
+            </attList>
+            <exemplum>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <msContents>
+                  <msItem>
+                    <!-- ... -->
+                    <filiation type="antigraph">Vermutlich Vorlage für <ref target="0021_0022.xml"
+                        >Ausgabenliste in Sachen Teschler, 1643</ref> und erste Fassung einer
+                      späteren Reinschrift, die versendet wurde und über ein Antwortschreiben <ref
+                        target="0036_0037_0038.xml"/> bezeugt ist.</filiation>
+                  </msItem>
+                </msContents>
+              </egXML>
+            </exemplum>
+          </elementSpec>
           <elementSpec ident="persName" mode="change">
             <classes mode="change">
               <memberOf key="att.cmc" mode="delete"/>
@@ -172,8 +369,6 @@
               <attDef ident="style" mode="delete"/>
               <attDef ident="rendition" mode="delete"/>
               <attDef ident="source" mode="delete"/>
-              <attDef ident="cert" mode="delete"/>
-              <attDef ident="resp" mode="delete"/>
               <attDef ident="key" mode="delete"/>
             </attList>
           </elementSpec>
@@ -331,6 +526,14 @@
                     <desc versionDate="2025-04-07" xml:lang="en">refers to the document which
                       replies to the given document.</desc>
                   </valItem>
+                  <valItem mode="add" ident="encloses">
+                    <desc versionDate="2025-08-12" xml:lang="en"> refers to a document enclosed with
+                      the current one, which is a "Begleitschreiben". </desc>
+                  </valItem>
+                  <valItem mode="add" ident="enclosedBy">
+                    <desc versionDate="2025-08-12" xml:lang="en"> refers to a document
+                      ("Begleitschreiben") that encloses the current document. </desc>
+                  </valItem>
                 </valList>
               </attDef>
             </attList>
@@ -413,6 +616,17 @@
             <attList>
               <attDef ident="resp" mode="change" usage="req"/>
             </attList>
+            <exemplum>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <ab resp="#VI2">Salzburg, 20. IV. 1695</ab>
+              </egXML>
+            </exemplum>
+            <exemplum>
+              <egXML xmlns="http://www.tei-c.org/ns/Examples">
+                <ab resp="#VI1"><persName ref="../lists/personen.xml#p_LT">Ludwig Täschl</persName>
+                  riemers superstition <date when="1642">1642</date></ab>
+              </egXML>
+            </exemplum>
           </elementSpec>
           <elementSpec ident="postscript" mode="change">
             <desc versionDate="2025-05-26" xml:lang="en">is used for passages added after the closer
@@ -451,6 +665,61 @@
               <memberOf key="att.placement" mode="delete"/>
               <memberOf key="att.typed" mode="delete"/>
               <memberOf key="att.written" mode="delete"/>
+            </classes>
+            <attList>
+              <attDef ident="n" mode="delete"/>
+              <attDef ident="xml:lang" mode="delete"/>
+              <attDef ident="xml:base" mode="delete"/>
+              <attDef ident="xml:space" mode="delete"/>
+              <attDef ident="change" mode="delete"/>
+              <attDef ident="facs" mode="delete"/>
+              <attDef ident="corresp" mode="delete"/>
+              <attDef ident="synch" mode="delete"/>
+              <attDef ident="sameAs" mode="delete"/>
+              <attDef ident="copyOf" mode="delete"/>
+              <attDef ident="next" mode="delete"/>
+              <attDef ident="prev" mode="delete"/>
+              <attDef ident="exclude" mode="delete"/>
+              <attDef ident="select" mode="delete"/>
+              <attDef ident="rend" mode="delete"/>
+              <attDef ident="style" mode="delete"/>
+              <attDef ident="rendition" mode="delete"/>
+              <attDef ident="cert" mode="delete"/>
+              <attDef ident="resp" mode="delete"/>
+              <attDef ident="source" mode="delete"/>
+            </attList>
+          </elementSpec>
+          <moduleRef key="corpus" include="particDesc"/>
+          <elementSpec ident="byline" mode="change">
+            <classes mode="change">
+              <memberOf key="att.cmc" mode="delete"/>
+            </classes>
+            <attList>
+              <attDef ident="n" mode="delete"/>
+              <attDef ident="xml:lang" mode="delete"/>
+              <attDef ident="xml:base" mode="delete"/>
+              <attDef ident="xml:space" mode="delete"/>
+              <attDef ident="change" mode="delete"/>
+              <attDef ident="facs" mode="delete"/>
+              <attDef ident="corresp" mode="delete"/>
+              <attDef ident="synch" mode="delete"/>
+              <attDef ident="sameAs" mode="delete"/>
+              <attDef ident="copyOf" mode="delete"/>
+              <attDef ident="next" mode="delete"/>
+              <attDef ident="prev" mode="delete"/>
+              <attDef ident="exclude" mode="delete"/>
+              <attDef ident="select" mode="delete"/>
+              <attDef ident="rend" mode="delete"/>
+              <attDef ident="style" mode="delete"/>
+              <attDef ident="rendition" mode="delete"/>
+              <attDef ident="source" mode="delete"/>
+              <attDef ident="cert" mode="delete"/>
+              <attDef ident="resp" mode="delete"/>
+            </attList>
+          </elementSpec>
+          <elementSpec ident="front" mode="change">
+            <classes mode="change">
+              <memberOf key="att.declaring" mode="delete"/>
             </classes>
             <attList>
               <attDef ident="n" mode="delete"/>
