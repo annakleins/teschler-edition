@@ -19,19 +19,27 @@
                     ODD</ref> dokumentiert und begründet.</p>
             <classDecl>
                 <taxonomy xml:id="textTypes">
-                    <category xml:id="weisung">
+                    <category xml:id="Weisung">
                         <catDesc>Anordnungen einer höhergestellten Instanz an eine
                             untergeordnete.</catDesc>
                     </category>
-                    <category xml:id="bericht">
-                        <catDesc>Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+                    <category xml:id="Begleitschreiben">
+                        <catDesc>Schreiben, das ein oder mehrere Dokumente als Beilage
+                            übermittelt.</catDesc>
                     </category>
-                    <category xml:id="bittschrift">
+                    <category xml:id="Bericht">
+                        <catDesc>Berichte, Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
+                    </category>
+                    <category xml:id="Bittschrift">
                         <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
                             an eine übergeordnete.</catDesc>
                     </category>
-                    <category xml:id="vertrag">
+                    <category xml:id="Vertrag">
                         <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+                    </category>
+                    <category xml:id="Patent">
+                        <catDesc>Ein „offener“ herrscherlicher Erlass oder eine Bekanntmachung; an
+                            die Öffentlichkeit adressiert.</catDesc>
                     </category>
                 </taxonomy>
             </classDecl>

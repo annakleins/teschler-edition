@@ -24,6 +24,15 @@
    <text>
       <body>
          <listPlace>
+            <place xml:id="o_Adm">
+               <placeName>Admont</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Liezen</region>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4000516-1</idno>
+            </place>
             <place xml:id="o_CS">
                <placeName>Chiemsee</placeName>
                <location>
@@ -31,6 +40,32 @@
                   <region>Bayern</region>
                </location>
                <idno type="GND">5164720-5</idno>
+            </place>
+            <place xml:id="o_ET">
+               <placeName>Ennstal</placeName>
+               <location>
+                  <country key="AT"/>
+               </location>
+               <idno type="GND">4014825-7</idno>
+            </place>
+            <place xml:id="o_FSt">
+               <placeName>Friedstein</placeName>
+            </place>
+            <place xml:id="o_Grz">
+               <placeName>Graz</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4021912-4</idno>
+            </place>
+            <place xml:id="o_Grim">
+               <placeName>Grimming (Berg)</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4799186-0</idno>
             </place>
             <place xml:id="o_Haus">
                <placeName>Haus im Ennstal</placeName>
@@ -40,6 +75,14 @@
                </location>
                <idno type="GND">4096019-5</idno>
             </place>
+            <place xml:id="o_Ird">
+               <placeName>Irdning</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4210151-7</idno>
+            </place>
             <place xml:id="o_L">
                <placeName>Linz</placeName>
                <location>
@@ -48,12 +91,27 @@
                </location>
                <idno type="GND">4074255-6</idno>
             </place>
+            <place xml:id="o_NiP">
+               <placeName>Neidegg in Preunegg</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region><placeName ref="#o_Schl">Schladming</placeName></region>
+                  <region>Steiermark</region>
+               </location>
+            </place>
             <place xml:id="o_Oh">
                <placeName>Oberhaus</placeName>
                <location>
                   <country key="AT"/>
                   <region>Steiermark</region>
                </location>
+            </place>
+            <place xml:id="o_PT">
+               <placeName>Paltental</placeName>
+               <location>
+                  <country key="AT"/>
+               </location>
+               <idno type="GND">7547674-5</idno>
             </place>
             <place xml:id="o_Rdst">
                <placeName>Radstadt</placeName>
@@ -63,12 +121,55 @@
                </location>
                <idno type="GND">4116893-8</idno>
             </place>
+            <place xml:id="o_Rotm">
+               <placeName>Rottenmann</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Liezen</region>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4325434-2</idno>
+            </place>
             <place xml:id="o_Sbg">
                <placeName>Salzburg</placeName>
                <location>
                   <country key="AT"/>
                </location>
                <idno type="GND">4076982-3</idno>
+            </place>
+            <place xml:id="o_Schl">
+               <placeName>Schladming</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Liezen</region>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4052575-2</idno>
+            </place>
+            <place xml:id="o_Seck">
+               <placeName>Seckau</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Murtal</region>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4054068-6</idno>
+            </place>
+            <place xml:id="o_Stmk">
+               <placeName>Steiermark</placeName>
+               <location>
+                  <country key="AT"/>
+               </location>
+               <idno type="GND">4057092-7</idno>
+            </place>
+            <place xml:id="o_TF">
+               <placeName>Trautenfels</placeName>
+               <location>
+                  <country key="AT"/>
+                  <region>Liezen</region>
+                  <region>Steiermark</region>
+               </location>
+               <idno type="GND">4120073-1</idno>
             </place>
             <place xml:id="o_Werfen">
                <placeName>Werfen</placeName>

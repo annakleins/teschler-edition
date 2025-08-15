@@ -24,6 +24,13 @@
    <text>
       <body>
          <listPerson>
+            <person xml:id="p_AA">
+               <persName>
+                  <forename>Adam</forename>
+                  <surname>Auner</surname>
+               </persName>
+               <occupation>Marktschreiber zu <orgName ref="../lists/orte.xml#o_Schl">Schladming</orgName></occupation>
+            </person>
             <person xml:id="p_AW">
                <persName>
                   <forename>Albert</forename>
@@ -32,20 +39,48 @@
                <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
                   Haus</orgName></occupation>
             </person>
+            <person xml:id="p_AZ">
+               <persName>
+                  <forename>Andre</forename>
+                  <surname type="main">Zanleutner</surname>
+                  <surname type="variant">Zenleüthner</surname>
+               </persName>
+            </person>
             <person xml:id="p_AS">
                <persName>
                   <forename>Anna</forename>
                   <surname>Schwaiger</surname>
+                  <roleName>Mutter Ludwig Teschlers</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_ALue">
+               <persName>
+                  <forename>Anselm</forename>
+                  <surname>Lürzer</surname>
+                  <nameLink>von</nameLink>
+                  <surname>Zechental</surname>
+               </persName>
+               <occupation>Abt von <orgName ref="org.xml#org_StAdm">Admont</orgName></occupation>
+            </person>
+            <person xml:id="p_AvA">
+               <persName>
+                  <roleName>Archidiakon von <orgName ref="org.xml#org_Adm">Admont</orgName></roleName>
+               </persName>
+            </person>
+            <person xml:id="p_AL">
+               <persName>
+                  <roleName>Arzt aus <placeName ref="orte.xml#o_L">Linz</placeName>
+                  </roleName>
                </persName>
             </person>
             <person xml:id="p_BS">
-               <persName type="main">
+               <persName>
                   <forename>Barbara</forename>
-                  <surname>Schlemmerin</surname>
+                  <surname type="main">Schlemmerin</surname>
                </persName>
-               <persName type="variant">
+               <persName>
                   <forename>Barbara</forename>
-                  <surname>Khrahaimerin</surname>
+                  <surname type="variant">Khrahaimerin</surname>
                </persName>
                <occupation>Hebamme</occupation>
             </person>
@@ -56,11 +91,12 @@
                </persName>
                <occupation>Sauschneider</occupation>
             </person>
-            <person xml:id="p_AL">
+            <person xml:id="p_CT">
                <persName>
-                  <roleName>Arzt aus <placeName ref="orte.xml#o_L">Linz</placeName>
-                  </roleName>
+                  <forename>Caspar</forename>
+                  <surname>Täxer</surname>
                </persName>
+               <occupation>Pulvermacher</occupation>
             </person>
             <person xml:id="p_CW">
                <persName>
@@ -70,18 +106,84 @@
                <occupation>Ministrant der <orgName ref="org.xml#org_PfH">Pfarre
                   Haus</orgName></occupation>
             </person>
-            <person xml:id="p_CS">
-               <persName type="main">
+            <person xml:id="p_CA">
+               <persName>
                   <forename>Christoph</forename>
-                  <surname>Schrepf</surname>
+                  <surname>Assieger</surname>
                </persName>
-               <persName type="variant">
-                  <forename>Christopherus</forename>
+               <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_CS">
+               <persName>
+                  <forename type="main">Christoph</forename>
+                  <forename type="variant">Christopherus</forename>
                   <surname>Schrepf</surname>
                </persName>
                <occupation>Konsistorialrat des <orgName ref="org.xml#org_KSbg">Konsistorium
                      Salzburg</orgName></occupation>
                <idno type="GND">129828882</idno>
+            </person>
+            <person xml:id="p_CSt">
+               <persName>
+                  <forename>Christian</forename>
+                  <surname>Stärchl</surname>
+               </persName>
+            </person>
+            <person xml:id="p_DS">
+               <persName>
+                  <forename>Dorothea</forename>
+                  <surname><unclear resp="#VD" reason="damage">Sch<gap unit="char" quantity="6"/></unclear></surname>
+               </persName>
+            </person>
+            <person xml:id="p_dE">
+               <persName>
+                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear>drumer</forename>
+                  <surname>Endl</surname>
+               </persName>
+            </person>
+            <person xml:id="p_ES">
+               <persName>
+                  <forename>Emeramus</forename>
+                  <surname>Schütz</surname>
+               </persName>
+            </person>
+            <person xml:id="p_EL">
+               <persName>
+                  <forename>Erhard</forename>
+                  <surname>Leittinger</surname>
+                  <roleName>Bürger von <placeName ref="orte.xml#o_Haus">Haus</placeName></roleName>
+               </persName>
+            </person>
+            <person xml:id="p_EZ">
+               <persName>
+                  <forename>Erhardt</forename>
+                  <surname>Zefferer</surname>
+               </persName>
+            </person>
+            <person xml:id="p_FD">
+               <persName>
+                  <forename>Franz</forename>
+                  <surname>Dreer</surname>
+               </persName>
+               <occupation>Director des <orgName ref="../lists/org.xml#org_KSbg">Salzburger Konsistoriums</orgName></occupation>
+            </person>
+            <person xml:id="p_FFvR">
+               <persName>
+                  <forename>Franz</forename>
+                  <forename>Ferdinand</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Rummel</surname>
+               </persName>
+               <occupation>Bischof von Wien</occupation>
+            </person>
+            <person xml:id="p_FJR">
+               <persName>
+                  <forename>Franz</forename>
+                  <forename>Joseph</forename>
+                  <surname>Rascher</surname>
+               </persName>
+               <occupation>Sekretär <orgName ref="../lists/org.xml#org_StAdm">Admont</orgName></occupation>
             </person>
             <person xml:id="p_FbKSbg">
                <persName>
@@ -90,14 +192,58 @@
                   </roleName>
                </persName>
             </person>
+            <person xml:id="p_FPvA">
+               <persName>
+                  <forename type="main">Friedrich</forename>
+                  <forename type="variant">Fridericus</forename>
+                  <roleName>Prior von Admont</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_GvS">
+               <persName>
+                  <forename>Georg</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Stubenberg</surname>
+               </persName>
+               <occupation>Landeshauptmann der Steiermark</occupation>
+               <idno type="GND">1170026281</idno>
+            </person>
             <person xml:id="p_GvTuH">
                <persName>
                   <forename>Guidobald</forename>
                   <roleName>Graf</roleName>
                   <nameLink>von</nameLink>
                   <surname>Thun und Hohenstein</surname>
-                  </persName>
+               </persName>
                <idno type="GND">117360708</idno>
+            </person>
+            <person xml:id="p_GvT">
+               <persName>
+                  <forename><unclear resp="#VD"><gap unit="char" quantity="2"/></unclear></forename>
+                  <roleName>Graf</roleName>
+                  <nameLink>von</nameLink>
+                  <surname>Trautmanstorff</surname>
+               </persName>
+               <occupation>Komissär für das Enns- und Paltental</occupation>
+            </person>
+            <person xml:id="p_hvB">
+               <persName>
+                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"/></unclear>had</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Bellmond</surname>
+               </persName>
+            </person>
+            <person xml:id="p_HaMo">
+               <persName>
+                  <forename>Hanns</forename>
+                  <surname>Moser</surname>
+               </persName>
+            </person>
+            <person xml:id="p_HI">
+               <persName>
+                  <addName>Herr</addName>
+                  <forename>Inneweger</forename>
+               </persName>
             </person>
             <person xml:id="p_HM">
                <persName>
@@ -108,17 +254,32 @@
                   Haus</orgName></occupation>
             </person>
             <person xml:id="p_HT">
-               <persName type="main">
+               <persName>
                   <addName>Herr</addName>
-                  <forename>Tezen</forename>
+                  <surname type="main">Tezen</surname>
+                  <surname type="variant">Tez</surname>
+                  <surname  type="variant">Töz</surname>
                </persName>
-               <persName type="main">
+            </person>
+            <person xml:id="p_HZ">
+               <persName>
                   <addName>Herr</addName>
-                  <forename>Tez</forename>
+                  <forename>Zach<unclear resp="#VD"><gap unit="char" quantity="4"
+                     /></unclear></forename>
                </persName>
-               <persName type="variant">
-                  <addName>Herr</addName>
-                  <forename>Töz</forename>
+            </person>
+            <person xml:id="p_JT">
+               <persName>
+                  <forename>J</forename>
+                  <surname>Teübl<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                  /></unclear></surname>
+               </persName>
+            </person>
+            <person xml:id="p_JSch">
+               <persName>
+                  <forename>Jakob</forename>
+                  <surname>Schreyer</surname>
+                  <roleName>Landpfleger zu Wolkenstein</roleName>
                </persName>
             </person>
             <person xml:id="p_JL">
@@ -126,6 +287,45 @@
                   <forename>Jakob</forename>
                   <surname>Leitinger</surname>
                </persName>
+            </person>
+            <person xml:id="p_JZ">
+               <persName>
+                  <forename>Jodocus</forename>
+                  <surname>Zeller</surname>
+               </persName>
+               <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_JB">
+               <persName>
+                  <forename>Johan</forename>
+                  <surname>Buck</surname>
+               </persName>
+               <occupation>Kanzler des <orgName ref="../lists/org.xml#org_KSbg">Salzburger Konsistoriums</orgName></occupation>
+            </person>
+            <person xml:id="p_JR">
+               <persName>
+                  <forename>Johann</forename>
+                  <surname>Riept</surname>
+               </persName>
+               <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
+            <person xml:id="p_JMT">
+               <persName>
+                  <forename>Johan Michallen</forename>
+                  <surname>Tu<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="4"
+                        /></unclear>d</surname>
+                  <roleName>Kanzler Konsistorium Salzburg</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_JCLang">
+               <persName>
+                  <forename>Johann</forename>
+                  <forename>Christoph</forename>
+                  <surname>Lang</surname>
+               </persName>
+               <occupation>Landpfleger zu Irdning</occupation>
             </person>
             <person xml:id="p_JCL">
                <persName>
@@ -144,6 +344,13 @@
                </persName>
                <occupation>Priester</occupation>
             </person>
+            <person xml:id="p_JHP">
+               <persName>
+                  <forename>Johann</forename>
+                  <forename>Heinrich</forename>
+                  <surname>Pascha</surname>
+               </persName>
+            </person>
             <person xml:id="p_JHS">
                <persName>
                   <forename>Johann</forename>
@@ -152,29 +359,66 @@
                </persName>
                <occupation>Kanzler des Fürsterzbischofs</occupation>
             </person>
+            <person xml:id="p_JJvM">
+               <persName>
+                  <forename>Johann</forename>
+                  <forename>Julius</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Moll</surname>
+               </persName>
+               <occupation>Kanoniker, Pfarrer</occupation>
+               <idno type="GND">1019764643</idno>
+            </person>
+            <person xml:id="p_JD">
+               <persName>
+                  <forename>Joseph</forename>
+                  <surname>Dominicus</surname>
+               </persName>
+               <occupation>Bischof von <orgName ref="../lists/org.xml#org_Seck">Seckau</orgName></occupation>
+               <idno type="GND">118713175</idno>
+            </person>
             <person xml:id="p_LT">
-               <persName type="main">
-                  <forename>Ludwig</forename>
-                  <surname>Teschler</surname>
-               </persName>
-               <persName type="variant">
-                  <forename>Ludwig</forename>
-                  <surname>Taschler</surname>
-               </persName>
-               <persName type="variant">
-                  <forename>Ludwig</forename>
-                  <surname>Täschler</surname>
-               </persName>
-               <persName type="variant">
-                  <forename>Ludwig</forename>
-                  <surname>Däschler</surname>
-               </persName>
-               <persName type="variant">
-                  <forename>Ludwig</forename>
-                  <surname>Deschler</surname>
+               <persName>
+                  <forename type="main">Ludwig</forename>
+                  <surname type="main">Teschler</surname>
+                  <surname type="variant">Taschler</surname>
+                  <surname type="variant">Täschler</surname>
+                  <surname type="variant">Däschler</surname>
+                  <surname type="variant">Deschler</surname>
                </persName>
                <occupation>Handwerker</occupation>
                <idno type="GND">1238046207</idno>
+            </person>
+            <person xml:id="p_MB">
+               <persName>
+                  <forename>Michaell</forename>
+                  <surname>Bayr</surname>
+               </persName>
+               <occupation>Sekretär des <persName ref="#p_GvS"><roleName>Landeshauptmanns</roleName>
+                     Georg von Stubenberg</persName></occupation>
+            </person>
+            <person xml:id="p_ML">
+               <persName>
+                  <forename>Mathias</forename>
+                  <surname>Letmayr</surname>
+               </persName>
+               <occupation>Marktrichter von <placeName ref="orte.xml#o_H"
+                  >Haus</placeName></occupation>
+            </person>
+            <person xml:id="p_MTvS">
+               <persName>
+                  <forename>Margarete</forename>
+                  <forename>Theresia</forename>
+                  <roleName>Kaiserin</roleName>
+               </persName>
+               <idno type="GND">118730991</idno>
+            </person>
+            <person xml:id="p_MS">
+               <persName>
+                  <forename>Maria</forename>
+                  <surname type="main">Schupfer</surname>
+                  <surname type="variant">Schupferin</surname>
+               </persName>
             </person>
             <person xml:id="p_MAvS">
                <persName>
@@ -207,6 +451,24 @@
                   </roleName>
                </persName>
             </person>
+            <person xml:id="p_MEGvS">
+               <persName>
+                  <forename>Maximilian</forename>
+                  <forename>Ernst</forename>
+                  <roleName>Graf</roleName>
+                  <nameLink>von</nameLink>
+                  <surname>Scherffenberg</surname>
+               </persName>
+               <idno type="GND">1024055744</idno>
+            </person>
+            <person xml:id="p_OC">
+               <persName>
+                  <forename>Oßwald</forename>
+                  <surname>Caspar</surname>
+               </persName>
+               <occupation>Pfarrer der <orgName ref="org.xml#org_PfH">Pfarre
+                  Haus</orgName></occupation>
+            </person>
             <person xml:id="p_PL">
                <persName>
                   <forename>Paris</forename>
@@ -216,11 +478,63 @@
                <occupation>Erzbischof von Salzburg</occupation>
                <idno type="GND">11873931X</idno>
             </person>
+            <person xml:id="p_PfAlt">
+               <persName>
+                  <roleName>Pfarrer von Altenmarkt</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_PvA">
+               <persName>
+                  <roleName>Prälat von <orgName ref="org.xml#org_Adm">Admont</orgName></roleName>
+               </persName>
+            </person>
+            <person xml:id="p_PzR">
+               <persName>
+                  <roleName>Propst zu <orgName ref="org.xml#org_KlRo">Rottenmann</orgName>
+                  </roleName>
+               </persName>
+            </person>
+            <person xml:id="p_RM">
+               <persName>
+                  <forename>Rupert</forename>
+                  <surname>Molitoris</surname>
+               </persName>
+            </person>
+            <person xml:id="p_RS">
+               <persName>
+                  <forename>Reinhard</forename>
+                  <surname>Soppidor</surname>
+               </persName>
+            </person>
+            <person xml:id="p_RzSchl">
+               <persName>
+                  <roleName>Richter zu <placeName ref="../lists/orte.xml#o_Schl">Schladming</placeName></roleName>
+               </persName>
+            </person>
             <person xml:id="p_RW">
                <persName>
                   <forename>Rosina</forename>
                   <surname>Wälckhl</surname>
                </persName>
+            </person>
+            <person xml:id="p_SAch">
+               <persName>
+                  <unclear resp="#VD" reason="illegible"><forename>S</forename>
+                     <surname>Achel</surname></unclear>
+               </persName>
+               <occupation>Schreiber/Vertreter im Auftrag des Stifts Admont</occupation>
+            </person>
+            <person xml:id="p_Schmdt">
+               <persName>
+                  <roleName>die Schmidtin</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_SW">
+               <persName>
+                  <forename>Sebastian</forename>
+                  <surname>Walther</surname>
+               </persName>
+               <occupation>Kooperator zu <orgName ref="../lists/org.xml#org_PfH">Haus</orgName></occupation>
             </person>
             <person xml:id="p_StadtrRdst">
                <persName>
@@ -228,10 +542,54 @@
                   </roleName>
                </persName>
             </person>
+            <person xml:id="p_UVIII">
+               <persName>
+                  <forename>Urban</forename>
+                  <genName>VIII</genName>
+                  <roleName>Papst</roleName>
+               </persName>
+               <idno type="GND">118625586</idno>
+            </person>
             <person xml:id="p_VhB">
                <persName>
                   <roleName>Vikar vom Hl. Blut</roleName>
                </persName>
+            </person>
+            <person xml:id="p_VSch">
+               <persName>
+                  <roleName>Vikar von Schladming</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_WvS">
+               <persName>
+                  <forename>Wolf</forename>
+                  <roleName>Graf</roleName>
+                  <nameLink>von</nameLink>
+                  <surname>Schrottenbach</surname>
+               </persName>
+            </person>
+            <person xml:id="p_WFvL">
+               <persName>
+                  <forename>Wolff</forename>
+                  <forename>Friedrich</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Lainingen</surname>
+               </persName>
+            </person>
+            <person xml:id="p_WWvS">
+               <persName>
+                  <forename>Wolff</forename>
+                  <forename>Wilhelm</forename>
+                  <nameLink>von</nameLink>
+                  <surname>Schrottenberg</surname>
+               </persName>
+            </person>
+            <person xml:id="p_WK">
+               <persName>
+                  <forename>Wolfgang</forename>
+                  <surname>Kerschpaumer</surname>
+               </persName>
+               <idno type="GND">1140661833</idno>
             </person>
          </listPerson>
       </body>
