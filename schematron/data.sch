@@ -6,7 +6,7 @@
     
     <pattern>
         <rule context="//tei:title">
-            <assert test="matches(., '.+, (([1-3]?\d\. [A-Z][a-zäöü]+ \d{4})|(Datum unbekannt)|(\d{4}))')"/>
+            <assert test="matches(., '.+, (([1-3]?[0-9]\. [A-Z][a-zäöü]+ [0-9?]{4})|(Datum unbekannt)|([0-9?]{4}))')"/>
         </rule>
     </pattern>
     
