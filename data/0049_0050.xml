@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Exequien für I.K.M Kaiserin Margaretha Maria, 20. März 1673</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1673-03-20"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_WFvL">Wolff Friedrich von
+                        Lainingen</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1673-03-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d49" n="1"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1673-03-20">20. III. 1673</date></ab>
+                </div>
+                <pb n="2"/>
+                <div>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzb<ex>urgischen</ex> consistorii zu
+                                dennen geistlichen sachen verordnete praesident unnd räthe
+                                etc.</orgName></byline></opener>
+                    <p>Unser fr<ex>eundlichster</ex> willigr dienst unnd grueß zuvor
+                                <rs>hochehrwurdig<ex>er</ex> in gott besonders lieber herr unnd
+                            freundt</rs>.</p>
+                    <p>Demnach den allerhey<ex>ligi</ex>sten gott seinen unerforschlichen willen
+                        nach beliebt hat der <rs ref="../lists/personen.xml#p_MTvS">jezt
+                            regierendten kay<ex>serlichen</ex> may<ex>estät</ex> etc. etc. gemahlin
+                            die allerdurchl<ex>eic</ex>htigiste großmechtigiste fürstin unnd frau
+                            frau Mar- garetha Maria römische kayserin auch zu Hungarn und Böaimb
+                            königin erzherzogin zu Össterreich geborne infantin in Hispanien
+                                <unclear resp="#VD" reason="faded">unser</unclear> allergenedigiste
+                            frau</rs> von diesen zergenglichen hoffentlich zu dem ewigen leben ganz
+                        gnediglich abzufordern <unclear resp="#VD" reason="faded">unnd</unclear>
+                        sich in alweeg gebühren will s<ex>ein</ex>er kay<ex>serlichen</ex>
+                            may<ex>estät</ex> etc. abge- leibtn <unclear resp="#VD"
+                            reason="illegible">s</unclear>eele zu etwa behueffendten trost unnd hayl
+                        die <unclear resp="#VD" reason="faded">ge</unclear>wonliche exequias
+                        gebuhrentermassen ferder<ex>l</ex>ich zu halten, alß ist au<ex>ß</ex> ihrer
+                            hochfürst<ex>lichen</ex> g<ex>ne</ex>d<ex>igist</ex>er unser
+                            g<ex>ne</ex>digister fürsten und herrns etc. g<ex>ne</ex>digisten
+                        bevelch unser verordnung hiemit d<ex>as</ex> oban- geregte exequien für sein
+                            kay<ex>serlichen</ex> may<ex>estät</ex> etc. durch dero ganze dioeces,
+                        sowoll bey allen und jeden clöstern als haupt und pfarr, auch
+                        and<ex>er</ex>en <unclear resp="#VD" reason="faded">curads</unclear>
+                        <pb xml:id="d50" n="3"/> kirchen unverlengt und fleissigist angestelt unnd ver-
+                        richtet als von ain<ex>e</ex>n jeden zerrsten ain seelmess andechtig
+                        gesprochen d<ex>as</ex> volckh auch zuvor ab offentlicher canzl hierzue
+                        angelegenlichist ermahnet unnd also in diesen d<ex>as</ex> wenigiste nit
+                        verabsaumbet werde. Hieran beschiecht hegst gedacht seiner
+                            hochfürst<ex>licher</ex> g<ex>na</ex>den etc. g<ex>nä</ex>digister
+                        bevelch.</p>
+                    <closer><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>, den <date
+                            when="1673-03-20">20. martii <unclear resp="#VD" reason="faded"
+                                >1</unclear>6<unclear resp="#VD" reason="faded">7</unclear>3</date>.
+                                <signed><persName ref="../lists/personen.xml#p_WFvL">Wolff Friderich
+                                    v<ex>on</ex> Lainingen</persName>
+                            <unclear resp="#VD" reason="faded"><gap unit="char" quantity="6"
+                                /></unclear></signed></closer>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

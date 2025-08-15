@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Begleitschreiben eines Dokumentes, das öffentlich zu
+                    verkündigen ist, 27. Februar 1704</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1704-02-27"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvT"><roleName><unclear resp="#VD"><gap
+                                    unit="char" quantity="2"/></unclear>Graf von
+                            Trautmanstorff</roleName></persName>
+                    <placeName ref="../lists/orte.xml#o_TF">Trautenfels</placeName>
+                    <date when="1704-02-27"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC" cert="high" resp="#VD">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH" cert="high" resp="#VD">Pfarre Haus im
+                        Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus" cert="high" resp="#VD">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Begleitschreiben"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d39" n="1"/>
+                <opener><rs ref="../lists/personen.xml#p_OC">Woll ehrwiirdig in gott
+                            christ<ex>licher</ex> edl wohlgelehrter Sonders geehrter herr
+                        pfarrer</rs></opener>
+                <p>nebst übersendtung <rs>beyfindiges com<ex>m</ex>issions patent</rs>, habe euer
+                        woh<ex>lgeboren</ex>
+                    <unclear resp="#VD">ehrwe</unclear> hirmit ersuechen wollen die belieben disses
+                    drey son- <add place="above">od<ex>er</ex></add> feyertag nacheinand<ex>er</ex>
+                    publicieren zu lassen und dem volckh alles ge- fählig wohl zuverstehen
+                    geben.</p>
+                <p>Vor Mühewaltung dessen verbleibe euer wohlehrwürd<ex>iger</ex></p>
+                <closer><dateline><placeName ref="../lists/orte.xml#o_TF">Trautenfels</placeName>
+                        <date when="1704-02-27">a<ex>nno</ex> 27. febr<ex>uari</ex>
+                        1704</date></dateline>
+                    <signed><persName ref="../lists/personen.xml#p_GvT"><unclear resp="#VD"><gap
+                                    unit="char" quantity="1"/></unclear> graff von
+                            Trautmannstorff</persName></signed></closer>
+                <postscript>
+                    <label>ps</label>
+                    <p>hibey volgt auch eines vord<ex>er</ex>
+                        <orgName ref="../lists/org.xml#org_VSchl">vicariat Schladming</orgName></p>
+                </postscript>
+                <pb xml:id="d40" n="2"/>
+            </div>
+        </body>
+    </text>
+</TEI>

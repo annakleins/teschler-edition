@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weisung zum Fest der Unbefleckten Empfängnis, 1. Oktober
+                    1629</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1629-10-01"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1629-10-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JR">Johann Riept</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d127" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 31. X. 1629</ab>
+                    <ab resp="#VI1">Deß neuen <unclear resp="#VD" reason="faded"><gap unit="char"
+                                quantity="9"/></unclear> conceptionis 8 <supplied resp="#VD"
+                            >decem</supplied>b<supplied resp="#VD">ris</supplied> b<ex>eatae</ex>
+                            v<ex>irginis</ex> m<ex>ariae</ex> p<ex>rae</ex>sentiert 24 <supplied
+                            resp="#VI2">octo</supplied>b<supplied resp="#VD">ri</supplied>s
+                        1629</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_JR">würdig und
+                                gelerthen unserm beson- ders lieben m<ex>agistro</ex> Johann Riept
+                                pfarrern zue Hauß</persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline><supplied resp="#VD">Des h</supplied>oc<supplied resp="#VD"
+                                >hfürstlichen salzburgischen consistorii zu den</supplied>
+                            <supplied resp="#VD">geistlichen sachen veror</supplied>dnete <supplied
+                                resp="#VD">praesident und </supplied>
+                            <supplied resp="#VD">rä</supplied>the.</byline></opener>
+                    <p>Unsern grueß zuvor <ex>würdig g</ex>elerther besunders lieber.</p>
+                    <p>Es habe die röm<supplied resp="#VD" reason="damage">ische </supplied>
+                            kay<supplied resp="#VD">serliche</supplied> m<supplied resp="#VD"
+                            >ayestät</supplied> unser allerg<supplied resp="#VD"
+                        >nädig</supplied>ister <supplied resp="#VD">h</supplied>e<supplied
+                            resp="#VD">rr</supplied> an den hochwür<supplied resp="#VD"
+                            reason="damage">digi</supplied>sten u<supplied resp="#VD"
+                        >ns</supplied>ern a<supplied resp="#VD">llergnädigi</supplied>ste<supplied
+                            resp="#VD">n</supplied> fürsten und herrn zue Salzburg b<gap unit="char"
+                            quantity="4" reason="damage"/> wegen deren ihrer m<supplied resp="#VD"
+                            >ayestät</supplied> v<supplied resp="#VD">on</supplied> de<ex>m</ex>
+                        allmechtigen vo<gap unit="char" quantity="4" reason="damage"/>s durch
+                        fürbitt der <supplied resp="#VD">a</supplied>ll<supplied resp="#VD"
+                            >erheiligisten</supplied> him<ex>m</ex>elkönigin <gap unit="char"
+                            quantity="5" reason="damage"/>eawen <gap unit="char" quantity="8"
+                            reason="damage"/>la<unclear resp="#VD"><gap unit="char" quantity="2"
+                            /></unclear>t<ex>e</ex>n <unclear resp="#VD" reason="faded"><gap
+                                unit="char" quantity="8"/></unclear> lichen <unclear resp="#VD"><gap
+                                unit="char" quantity="4" reason="damage"/></unclear> tag derselben
+                            <unclear resp="#VD" reason="faded"><gap unit="char" quantity="17"
+                            /></unclear> fürterhin und jehrlich<ex>e</ex>n durch den <unclear
+                            resp="#VD" reason="faded"><gap unit="char" quantity="5"/></unclear> so
+                        weit zu derselbe in alle <supplied resp="#VD" reason="damage"
+                        >öst</supplied>erreichischen <supplied resp="#VD">l</supplied>ande auch
+                            <unclear resp="#VD" reason="faded"><gap unit="char" quantity="9"
+                            /></unclear> f<supplied resp="#VD">ü</supplied>rb<supplied resp="#VD"
+                            >i</supplied>tt ged<unclear resp="#VD">nkh<gap unit="char" quantity="35"
+                            /></unclear> genade das zu erstber<gap unit="char" quantity="9"
+                            reason="damage"/>st der <supplied resp="#VD"
+                            >unbef</supplied>lekht<ex>e</ex>n einege<unclear resp="#VD"><gap
+                                unit="char" quantity="2"/></unclear>khnus oder übergebe<unclear
+                            resp="#VD">ne <gap unit="char" quantity="3"/></unclear>st<unclear
+                            resp="#VD"><gap unit="char" quantity="2"/></unclear> gottesgeberer
+                            <unclear resp="#VD"><gap unit="char" quantity="21"/></unclear> welches
+                        jederzeit <unclear resp="#VD"><gap unit="char" quantity="15"/></unclear>
+                        <date when="1629-12-08">8te decembris</date>
+                        <unclear resp="#VD"><gap unit="char" quantity="14"/></unclear>ffeig <unclear
+                            resp="#VD"><gap unit="char" quantity="25"/></unclear>
+                        <unclear resp="#VD"><gap unit="char" quantity="6"/></unclear> auf offener
+                        canzl der gemain bey <unclear resp="#VD"><gap unit="char" quantity="3"
+                            /></unclear> ge- horsamb der christlichen kierche <supplied resp="#VD"
+                            >sowo</supplied>hl be<supplied resp="#VD">y ewrer</supplied> selbs
+                            pfa<unclear resp="#VD"><gap unit="char" quantity="8"/></unclear> dem
+                            <supplied resp="#VD">vicar</supplied>iat Schladming geb<unclear
+                            resp="#VD"><gap unit="char" quantity="2"/></unclear>ttet auch die
+                        gottsdienst darnach anstellet darbey d<unclear resp="#VD"><gap unit="char"
+                                quantity="3"/>di</unclear>e gottliche allmacht <supplied resp="#VD"
+                            >n</supplied>eben dien<unclear resp="#VD"><gap unit="char" quantity="19"
+                            /></unclear> ung für dise so <supplied resp="#VD">g</supplied>rosse
+                            erz<supplied resp="#VD">aig</supplied>te wolthaten umb ver- <unclear
+                            resp="#VD"><gap unit="char" quantity="1"/></unclear>eichung noch
+                            fer<supplied resp="#VD">d</supplied>eren gottlich<unclear resp="#VD"
+                                ><gap unit="char" quantity="18"/></unclear>
+                        <unclear resp="#VD"><gap unit="char" quantity="7"/></unclear> werden solle
+                            <unclear resp="#VD"><gap unit="char" quantity="1"
+                            /></unclear>erlas<unclear resp="#VD"><gap unit="char" quantity="13"
+                            /></unclear>tehl barlich zugeschech<unclear resp="#VD"><gap unit="char"
+                                quantity="3"/></unclear>. W<supplied resp="#VD">ür</supplied> sein
+                        euch mit guetem genaigt.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1629-10-01">1sten octobris anno 1<supplied resp="#VD"
+                                    >6</supplied>29</date>.</dateline>
+                        <unclear resp="#VD"><gap unit="char" quantity="10"/></unclear></closer>
+                </div>
+                <pb xml:id="d129" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

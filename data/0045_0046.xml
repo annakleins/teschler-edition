@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Begleitschreiben zu einer Fahndungsliste, 2. Mai 1714</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1714-05-02"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JD">Joseph Dominicus</persName>
+                    <orgName ref="../lists/org.xml#org_Seck">Bistum Seckau</orgName>
+                    <placeName ref="../lists/orte.xml#o_Seck">Seckau</placeName>
+                    <date when="1714-05-02"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_ALvZ">Anselm Lürzer von
+                        Zechental</persName>
+                    <orgName ref="../lists/org.xml#org_Adm">Stift Admont</orgName>
+                    <placeName ref="../lists/orte.xml#orte_Adm">Admont</placeName>
+                </correspAction>
+                <correspContext>
+                    <ref type="encloses" target="0007_0008.xml">Abschrift einer Fahndungsliste</ref>
+                </correspContext>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Begleitschreiben"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d45" n="1"/>
+                <div>
+                    <ab resp="#VI2">Graz, 2. V. 1714</ab>
+                    <ab resp="#VI1">1714</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_ALue">hochwürdig in
+                                gott, wohledlgebohrn auch hochge- lehrten herrn Anselmo,
+                                    ord<ex>inis</ex> S<ex>ancti</ex> Benedicti zu Admont
+                                    abbt<ex>e</ex>n der röm<ex>ischen</ex> kay<ex>serlichen</ex>
+                                    may<ex>estät</ex> etc. rath</persName></salute> vagierende
+                        clericos betr<ex>effend</ex></opener>
+                    <pb n="2"/>
+                    <opener><salute><rs ref="../lists/personen.xml#p_ALue">Hochwürdiger in gott
+                                wohledl gebohrn, auch hochgelehrt.</rs></salute></opener>
+                    <p><rs ref="../lists/personen.xml#p_ALue">Hochgeehrter herr abbt</rs>. Nachdeme
+                        mir ganz glaubwür- dig beygebracht worden, das nicht allein hier zu
+                            <placeName ref="../lists/orte.xml#o_Grz">Gräz</placeName>, son- dern
+                        auch in ganzen <placeName ref="../lists/orte.xml#o_Stmk">landt
+                            Steyer</placeName> sich einige priester befin- den, welche nebst deme,
+                        das sye ihre nomina cognomi- na, und klaider im<ex>m</ex>erdar mutieren, mit
+                        falsis und fictis testimoniis, sowohl geist- alß weltliche bethören, die
+                        stipendia und eleemosynas pro sacrificiis von orth zu orth einsamblen und
+                        extorquieren, auch höchst sträflich- und scandalosen lebenswandl führen, die
+                        meisten aber deren, auß denen jenigen seyn sollen, welche vor einige zeit
+                        von Wienn ihres yblen verhaltens halber relegiert worden, habe ich <rs
+                            ref="../lists/personen.xml#p_FFvR">s<ex>eine</ex>e
+                                l<ex>ieb</ex>bd<ex>en</ex> herrn bischoffen von Wienn</rs> umb die
+                        specification deroselbigen priestern dienstfreundtlichist angesprochen,
+                        solche auch unter dato <date when="1714-03-17">17. martii 1714</date>
+                        würkhlichen erhalten. Habe demnach von ernenter specification ewer
+                            hochw<ex>ürden</ex> hiemit eine <rs>ab- schrüfft</rs> zu dem ende
+                            com<ex>m</ex>unicieren wollen, das sye solche nicht allein dero
+                        unterhabenden löb<ex>lichen</ex>
+                        <orgName ref="../lists/org.xml#org_Adm">stüfft Admont</orgName>, son- dern
+                        auch allen unter dero <rs>archidiaconat befindtlichen sowohl Pfahrern</rs>
+                        alß auch andern auf ein od<ex>er</ex> andern orth <pb xml:id="d46" n="3"/>
+                        aufgestölten geistlichen vorstehern zu deroselben verhal- tungs nachricht
+                        intimiren und selbigen bedeuthen khönen lassen, das sye inspecificirte übel
+                        notierte priester genau aufzeichnen, und so fehrn sich ein oder anderer
+                        vagi- render unbekhandt oder suspecter geistlicher, so wohl in saecular oder
+                        Petriner, alß religiosen habit in deren pfarren verspürren lassen sollen,
+                        selbigen nicht allein die eleemosynas vor sich selbsten sondern auch durch
+                        dero pfarrkhinder denegieren und abschlagen zu lassen, auch mit betrohung
+                        des brachii saecularis ernstlich ab- nemben dienstgefölligkheiten
+                        deroselbsten allstetts woll- beygethan.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Grz">Gräz</placeName> den
+                                <date when="1714-05-02">2. maii 1714</date></dateline>.
+                                <signed><persName ref="../lists/personen.xml#p_JD">Ewer hochwürden
+                                dienstberaithwilliger Joseph Dominic<ex>us</ex> bischoff zu
+                                Seggau</persName></signed></closer>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

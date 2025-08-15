@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Bericht über eine Vernehmung (Konkubinat?), 12. Jänner 1619</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1619-01-12"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JZ">Jodocus Zeller</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                    <date when="1619-01-12"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d74" n="1"/>
+                <div>
+                    <ab resp="#VI2"><supplied resp="#VD" reason="damage">Hau</supplied>s, 12. I.
+                        1619</ab>
+                </div>
+                <div>
+                    <opener><gap unit="char" quantity="2" reason="damage"/>
+                        <gap unit="char" quantity="3" reason="damage"/>
+                        <orgName ref="../lists/org.xml#org_KSbg">hochf<supplied resp="#VD"
+                                reason="damage">ü</supplied>r<supplied resp="#VD" reason="damage"
+                                >stlichem con</supplied>sisto- rem zu Salzburg</orgName></opener>
+                    <pb n="2"/>
+                    <p><unclear resp="#VD" reason="damage"><gap unit="line" quantity="1"/></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="27"
+                            /></unclear> he <unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="3"/></unclear> pfahrr Hauß <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="35"/></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="34"
+                            /></unclear> nach de<unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="30"/></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"
+                            /></unclear> bey einer ledigen persohn. <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="7"/></unclear> sch<unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="1"/>g<gap
+                                unit="char" quantity="40"/></unclear> khinder erworben beede zu
+                        copuliern welch<ex>es</ex> er weill <unclear resp="#VD" reason="faded"><gap
+                                unit="char" quantity="3"/></unclear> das sie befreundten sein
+                            ver<unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
+                            /></unclear>den habe <unclear resp="#VD" reason="damage"
+                        >ab</unclear>geschlagen <unclear resp="#VD" reason="faded">un</unclear>dt
+                        ihn an ihr hochf<ex>ü</ex>r<ex>stliche</ex> g<ex>naden</ex> gewisen wie er
+                        dan deß- wegen supplication einkhommen etc. <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="7"/></unclear> von ihro
+                            hochw<ex>ürden</ex> unnd g<ex>naden</ex> das jehne allen hierzue
+                        gehörigen <unclear resp="#VD" reason="damage">billic</unclear>he khundt
+                        schaffen solte ein ziehen mier auferlegt ist worden unnd hab ich diese
+                        sachen im beysein <persName ref="../lists/personen.xml#p_SW">herrn Sebastian
+                            Walthers <roleName><unclear resp="#VD" reason="damage"
+                                    >co</unclear>p<unclear resp="#VD" reason="damage">e</unclear>-
+                                ratorn zue Haus</roleName></persName>, <persName
+                            ref="../lists/personen.xml#p_AA">Adamen Auner <roleName>rathsburger unnd
+                                markhtschreiber zu Schlädming</roleName></persName> unnd <persName
+                            ref="../lists/personen.xml#p_EL">Erha<ex>rden</ex> Leitt<ex>inger</ex>
+                            <roleName>burgern zu Haus</roleName></persName>, nachgeschribner weis
+                            fürge<ex>nomen</ex></p>
+                    <p><unclear resp="#VD" reason="damage">Erstens ist</unclear> gewis, das sie
+                            be<unclear resp="#VD" reason="damage">ede</unclear> catholisch sein.
+                            <supplied resp="#VD" reason="damage">Zum zweiten</supplied> geben sie
+                        beede bes<unclear resp="#VD" reason="damage">tend</unclear>ig <unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="8"/></unclear> das
+                        sie beede <unclear resp="#VD" reason="damage"><gap unit="char" quantity="10"
+                            /></unclear> freundtschafft bis nach erzeugung des andern khindts
+                            <unclear resp="#VD" reason="damage">ni</unclear>chts haben gewust.</p>
+                    <p>Drittens das sie nach er<unclear resp="#VD" reason="faded">kh</unclear>antnus
+                        der freundtschafft sich <ex>fer</ex>ners nit vermischt.</p>
+                    <p>Zum vierten haben sie weder ha<unclear resp="#VD" reason="faded">imblich
+                            n</unclear>och offentliches versprechen der ehe halber gehalten.</p>
+                    <p>Fünfftens war<unclear resp="#VD" reason="faded">um</unclear>ben sie den
+                        ehestandt so starkh <unclear resp="#VD" reason="damage"
+                            >ne</unclear>gie<unclear resp="#VD" reason="damage">re</unclear>n ist
+                        die ursach fürgeben, das die khinder möchten ehelich werd<ex>e</ex>n,
+                        welches sie nochmallen begehr<ex>e</ex>n.</p>
+                    <p>Zum seechsten seint debito modo drey a<unclear resp="#VD" reason="damage"
+                                ><gap unit="char" quantity="1"/></unclear>ges<unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="14"/></unclear> was sye von
+                        beeder freundtschafft wissen <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="10"/></unclear> worden <pb xml:id="d75" n="3"/>
+                        <unclear resp="#VD" reason="damage"><gap unit="line" quantity="1"
+                            /></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="line" quantity="1"
+                            /></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"
+                            /></unclear>derh<unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="6"/></unclear>ere<unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="4"/></unclear>che <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="21"/></unclear>
+                        <persName ref="../lists/personen.xml#p_dE"><unclear resp="#VD"
+                                reason="damage"><gap unit="char" quantity="3"/></unclear>drumer
+                            Endl</persName> unnd der <persName ref="../lists/personen.xml#p_DS"
+                            >Dorothea <unclear resp="#VD" reason="damage">Sch<gap unit="char"
+                                    quantity="6"/></unclear></persName> sein zwen leiblichn brüder
+                        gewest <unclear resp="#VD" reason="damage"><gap unit="char" quantity="15"
+                            /></unclear> und g<ex>naden</ex> gehorsamblich zuberichten hab ich
+                            <unclear resp="#VD" reason="damage">ni</unclear>t <unclear resp="#VD"
+                            reason="damage"><gap unit="char" quantity="4"/></unclear>en underlassen.
+                        Was nun dieselbe weiters <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="3"/></unclear> bevelch<ex>e</ex>n werden, dem
+                        will ich schuldigelich <unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="1"/></unclear>och <unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="6"/></unclear> e<ex>uer</ex>
+                            hochw<ex>ürden</ex> unnd g<ex>naden</ex> mich zu gnaden gehorsamblich
+                            bev<unclear resp="#VD" reason="damage">elc</unclear>hent.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Haus">Hauß</placeName> den
+                                <date when="1619-01-12">12. Jenner a<ex>nno</ex>
+                            1619</date></dateline>
+                        <signed>E<ex>uer</ex>
+                            <persName ref="../lists/personen.xml#p_JZ">hochw<ex>ürden</ex> und
+                                    g<ex>naden</ex> gehorsamber <unclear resp="#VD" reason="damage"
+                                    >Jodoc</unclear>us Zeller</persName></signed></closer>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

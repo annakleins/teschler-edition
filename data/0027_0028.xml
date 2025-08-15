@@ -5,7 +5,8 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="de">Rückfrage, ob Ludwig Taschler in (weltlicher) Haft sei, 15. Dezember 1642</title>
+                <title xml:lang="de">Rückfrage, ob Ludwig Taschler in (weltlicher) Haft sei, 15.
+                    Dezember 1642</title>
                 <respStmt>
                     <resp>Transkription und Identifizierung der beteiligten Hände</resp>
                     <persName xml:id="VD">Veronika Drescher</persName>
@@ -68,14 +69,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d27"/>
+                <pb xml:id="d27" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                         <date when="1642-12-15">15. XII. 1642</date></ab>
@@ -88,39 +89,48 @@
                         >1643</date></ab>
                 </div>
                 <div>
-                    <opener>
-                        <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
-                                hochgelehrten un- serm besonders lieben rahtsfreundt Alberto Wid-
-                                man s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
-                                d<ex>octo</ex>ri und <roleName>pfarherrn zu <orgName
-                                        ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName>
-                                etc.</persName></salute>
-                    </opener>
-                    <pb/>
-                    <p><orgName ref="../lists/org.xml#org_KSbg">Des <orgName
-                                ref="../lists/org.xml#org_KSbg">hochfurst<ex>lichen</ex>
-                                    salzb<ex>urgischen</ex> consistorii zu denen
-                                    geist<ex>lichen</ex> sachen verordnete praesident und rähte
-                                etc.</orgName></orgName></p>
-                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
-                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter
-                            besonders lieber rahtsfreundt etc.</rs>
-                    </p>
-                    <p>Demnach wür nit aigentlich wissen, ob <persName
-                            ref="../lists/personen.xml#p_LT"><roleName>der riemer</roleName> Ludwig
-                            Teschler</persName> seines verbrechens halber, von der weltlichen
-                        obrigkheit in verhaft gezogen, oder wie lange er in der kheichen gehalten
-                        worden, als habt ihr unns dessen uneinstellig zuberichten, vollziecht hieran
-                        unsern willen und mainung. Und wür verbleiben euch be- nebens mit
-                            fr<ex>eundlichstem</ex> guetem willen beygethan.</p>
-                    <closer>
-                        <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den
-                                <date when="1642-12-15">15. decemb<ex>ris</ex>
-                            1642</date></dateline>
-                        <signed><persName ref="../lists/personen.xml#p_CS">Christopher<ex>us</ex>
-                                <unclear resp="#VD" reason="illegible">Schrepf</unclear></persName></signed>
-                    </closer>
+                    <div>
+                        <opener>
+                            <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                                    hochgelehrten un- serm besonders lieben rahtsfreundt Alberto
+                                    Wid- man s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                        d<ex>octo</ex>ri und <roleName>pfarherrn zu <orgName
+                                            ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName>
+                                    etc.</persName></salute>
+                        </opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline><orgName ref="../lists/org.xml#org_KSbg">Des <orgName
+                                    ref="../lists/org.xml#org_KSbg">hochfurst<ex>lichen</ex>
+                                        salzb<ex>urgischen</ex> consistorii zu denen
+                                        geist<ex>lichen</ex> sachen verordnete praesident und rähte
+                                    etc.</orgName></orgName></byline></opener>
+                        <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                                ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter
+                                besonders lieber rahtsfreundt etc.</rs>
+                        </p>
+                        <p>Demnach wür nit aigentlich wissen, ob <persName
+                                ref="../lists/personen.xml#p_LT"><roleName>der riemer</roleName>
+                                Ludwig Teschler</persName> seines verbrechens halber, von der
+                            weltlichen obrigkheit in verhaft gezogen, oder wie lange er in der
+                            kheichen gehalten worden, als habt ihr unns dessen uneinstellig
+                            zuberichten, vollziecht hieran unsern willen und mainung. Und wür
+                            verbleiben euch be- nebens mit fr<ex>eundlichstem</ex> guetem willen
+                            beygethan.</p>
+                        <closer>
+                            <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                                den <date when="1642-12-15">15. decemb<ex>ris</ex>
+                                1642</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_CS"
+                                        >Christopher<ex>us</ex>
+                                    <unclear resp="#VD" reason="illegible"
+                                    >Schrepf</unclear></persName></signed>
+                        </closer>
+                    </div>
                 </div>
+                <pb n="3"/>
+                <pb n="4"/>
             </div>
         </body>
     </text>

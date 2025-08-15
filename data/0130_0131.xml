@@ -68,14 +68,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d130"/>
+                <pb xml:id="d130" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>,
                             <date when="1642-08-30">30. VIII. 1642</date></ab>
@@ -84,43 +84,53 @@
                         >1642</date></ab>
                 </div>
                 <div>
-                    <opener>
-                        <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
-                                hochgelehrten unserm besonders lieben rathsfreundt Alberto Widman
-                                    s<ex>ancti</ex>s<ex>simae</ex> theo<ex
-                                    >logiae</ex> d<ex>octo</ex>ri und <roleName>pfarrherrn zue
-                                        <orgName ref="../lists/org.xml#org_PfH"
+                    <div>
+                        <opener>
+                            <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                                    hochgelehrten unserm besonders lieben rathsfreundt Alberto
+                                    Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                        d<ex>octo</ex>ri und <roleName>pfarrherrn zue <orgName
+                                            ref="../lists/org.xml#org_PfH"
                                     >Hauß</orgName></roleName></persName>. </salute>
-                    </opener>
-                    <pb/>
-                    <p>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
-                                salzb<ex>urgischen</ex> consistorii zu denen geist<ex>lichen</ex>
-                            sachen verordnete praesident und räthe etc.</orgName></p>
-                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
-                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter,
-                            besonders lieber rathsfreundt.</rs></p>
-                    <p>Was uns ihr und<ex>er</ex>
-                        <date when="1643-08-17">dato 17. huius</date> bey bringern dits aignem poten
-                        wegen vermuetlichen zaubereyen, so in d<ex>er</ex> kirchen aufm hochaltar
-                        gefundten worden, berichtlichen üb<supplied resp="#VD" reason="damage"
-                            >er</supplied>schriben, haben wür ßambt dem mitgeschikhten säkhl
-                        empfangen und vernom<ex>m</ex>en, wollen auch nit underlassen die sachen <rs
-                            ref="../lists/personen.xml#p_PL">ihrer hochfürst<ex>lichen</ex>
-                                g<ex>naden</ex> unßerm g<ex>nädig</ex>isten fürsten und
-                            herrn</rs> mit umbständten, umb dero- ßelben g<ex>nädig</ex>istn
-                        resolution und<ex>er</ex>thenigist vorzutragen, welches ihr doch
-                        der zeit noch bey eüch in gehaimb zu behalten, und uns d<ex>er</ex> jenige
-                        gleiches säkhl so ihr noch bey handten habt, bey gueter gelegenhait mit
-                        nechstem einzuschikhen wisset, und wür ver- bleiben euch anbey mit
-                            fr<ex>eundlichem</ex> guetem willen beygethan.</p>
-                    <closer>
-                        <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salz- burg</placeName>
-                            den <date when="1642-08-30">30. augustii 1642</date></dateline>
-                        <signed><persName ref="../lists/personen.xml#p_CS">Christopher<ex>us</ex>
-                                <unclear resp="#VD" reason="illegible"
-                            >Schrepf</unclear></persName></signed>
-                    </closer>
+                        </opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <p>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
+                                    salzb<ex>urgischen</ex> consistorii zu denen
+                                    geist<ex>lichen</ex> sachen verordnete praesident und räthe
+                                etc.</orgName></p>
+                        <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                                ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelehrter,
+                                besonders lieber rathsfreundt.</rs></p>
+                        <p>Was uns ihr und<ex>er</ex>
+                            <date when="1643-08-17">dato 17. huius</date> bey bringern dits aignem
+                            poten wegen vermuetlichen zaubereyen, so in d<ex>er</ex> kirchen aufm
+                            hochaltar gefundten worden, berichtlichen üb<supplied resp="#VD"
+                                reason="damage">er</supplied>schriben, haben wür ßambt dem
+                            mitgeschikhten säkhl empfangen und vernom<ex>m</ex>en, wollen auch nit
+                            underlassen die sachen <rs ref="../lists/personen.xml#p_PL">ihrer
+                                    hochfürst<ex>lichen</ex> g<ex>naden</ex> unßerm
+                                g<ex>nädig</ex>isten fürsten und herrn</rs> mit umbständten, umb
+                            dero- ßelben g<ex>nädig</ex>istn resolution und<ex>er</ex>thenigist
+                            vorzutragen, welches ihr doch der zeit noch bey eüch in gehaimb zu
+                            behalten, und uns d<ex>er</ex> jenige gleiches säkhl so ihr noch bey
+                            handten habt, bey gueter gelegenhait mit nechstem einzuschikhen wisset,
+                            und wür ver- bleiben euch anbey mit fr<ex>eundlichem</ex> guetem willen
+                            beygethan.</p>
+                        <closer>
+                            <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salz-
+                                    burg</placeName> den <date when="1642-08-30">30. augustii
+                                    1642</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_CS"
+                                        >Christopher<ex>us</ex>
+                                    <unclear resp="#VD" reason="illegible"
+                                    >Schrepf</unclear></persName></signed>
+                        </closer>
+                    </div>
                 </div>
+                <pb xml:id="d131" n="3"/>
+                <pb n="4"/>
             </div>
         </body>
     </text>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Reue eines Pönitenten, 14. August 1687</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1687-08-14"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JT">J Teübl</persName>
+                    <persName ref="../lists/personen.xml#p_JMT">Johan Michallen Tu<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="4"/></unclear>d</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1687-08-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d5" n="1"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>,
+                            <date when="1687-08-14">14. VIII. 1687</date></ab>
+                    <ab resp="#VI1">prae<ex>sentatum</ex> d<ex>ie</ex> 16. augusti 1687 ratione sepultura</ab>
+                </div>
+                <div>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_OC">würdigen und gelehrten unserm be- sonders
+                                    lieben mag<ex>istro</ex> Oswalden Caspar <supplied resp="#VD"
+                                        reason="damage"><roleName>pfarrern zu
+                                        Hauß</roleName></supplied></persName></salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex> consistorii zu denen
+                                    chrisst<ex>lichen</ex> sachen v<ex>er</ex>ordnete praesident, director,
+                                    canzler und räthe etc.</orgName></byline></opener>
+                        <p>Unsern freund<ex>lichsten</ex> grues zuvor, würdiger und geleh<ex>rter</ex> besonders
+                            lieber. Auf euer gethreues anfragen khombt euch hirmit zur andtwortt,
+                            daß wof<unclear resp="#VD" reason="faded"><gap unit="char" quantity="2"
+                                /></unclear>n d<unclear resp="#VD" reason="faded">en</unclear>
+                            yberschriben <persName ref="../lists/personen.xml#p_EZ">Erhardt
+                                Zefferer</persName> biß an sein endt poeni- ten<unclear resp="#VD"
+                                reason="faded"><gap unit="char" quantity="1"/></unclear> verharren
+                            solte, er der geist<ex>lichen</ex> sep<unclear resp="#VD" reason="faded"
+                                >u</unclear>ltur fechig s<unclear resp="#VD" reason="faded">eie
+                                dem</unclear> ihr sodan nach zu khom<unclear resp="#VD"
+                                reason="faded">men</unclear>
+                            <unclear resp="#VD" reason="faded">haben</unclear> werdet.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                    >Salzburg</placeName> den <date when="1687-08-14">14 aug<ex>usti</ex>
+                                    1687</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_JT">J<unclear resp="#VD" reason="illegible"><gap
+                                            unit="char" quantity="5"/></unclear> Teübl<unclear
+                                        resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                                        /></unclear></persName>
+                                <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
+                                    /></unclear>
+                                <unclear resp="#VD" reason="damage"><gap unit="char" quantity="8"
+                                    /></unclear>
+                                <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                                    /></unclear>täubach director <persName ref="../lists/personen.xml#p_JMT">Johan Michall<ex>e</ex>n Tu<unclear
+                                    resp="#VD" reason="illegible"><gap unit="char" quantity="4"
+                                    /></unclear>d <roleName>canzler</roleName></persName></signed></closer>
+                        <pb xml:id="d6" n="3"/>
+                        <pb n="4"/>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

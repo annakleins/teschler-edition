@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weisung betreffend vagabundierender Personen an die
+                    Öffentlichkeit, 1. April 1651</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1651-04-01"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JSch">Jakob Schreyer, <roleName>Landpfleger zu Wolkenstein</roleName></persName>
+                    <placeName ref="../lists/orte.xml#o_FSt">Friedstein</placeName>
+                    <date when="1651-04-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_Oefk">Öffentlichkeit</orgName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung #Patent"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d109" n="1"/>
+                <div>
+                    <ab resp="#VI1"><placeName ref="../lists/orte.xml#o_FSt">Friedstein</placeName>
+                        <date when="1651-04-01">1. IV. 1651</date></ab>
+                    <ab resp="#VI1"><date when="1651">1651</date></ab>
+                </div>
+                <div>
+                    <div>
+                        <p>Patent</p>
+                        <p>Verkhindigung deß herrnlossen unnd auß dem lanndt ziechendten gesindl
+                                betröff<ex>end</ex></p>
+                    </div>
+                    <div>
+                        <ab resp="#VI1">hat auf offner khanzl miess<ex>e</ex>n vrles<ex>e</ex>n
+                                werd<ex>e</ex>n</ab>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <p><persName ref="../lists/personen.xml#p_JSch">Ich Jacob Scheyrer
+                                    <roleName>lanndtspfleger zu Wolckh<ex>en</ex>- stain, verwalter
+                                    der herrschafften Fridtstain, Oberstainach und der herrligkhait
+                                    Clainsölckh, auch marckhgrichts unnd hofzinß obrig- khait zu
+                                    Schlädming</roleName>,</persName> gibe allen in dem <orgName
+                                ref="../lists/org.xml#org_LGWSt">lanndtgricht
+                                Wolckh<ex>en</ex>stain</orgName> ligenndten zu wohnnern vonn
+                            lanndtgrichts wegen zuvernemben demnach noch de <date when="1642-09-12"
+                                >anno <ex>1</ex>642 isten jahr den 12.
+                                <ex>septem</ex>b<ex>ris</ex></date> ist von <rs>ihr
+                                    röm<ex>ischen</ex> khay<ex>serlichen</ex> may<ex>estät</ex> alß
+                                unnseren allergnedigisten herrn unnd lanndtsfürssten</rs> wegen der
+                            sich im lanndt hin unnd wider befindendten haimblich<ex>en</ex> khriegs
+                            werbern, alß deß schetlichen unnd unzimblich<ex>en</ex>
+                            <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                                /></unclear>orttierens, rottiern und straiffen der soldaten, unnd
+                            andern mit denselben umbziechenndten herrnloßen unnd leichtferttigen
+                            gesindls nit weniger den <date when="1643-04-30">30. appril
+                                <ex>1</ex>643</date> vonn mehr höchst gedacht <rs>ihro
+                                    röm<ex>ischen</ex> khay<ex>serlichen</ex>
+                                    may<ex>es</ex>t<ex>ät</ex></rs> auf ain hochlöbliche regierung,
+                            unnd von selber auf die <rs>hochlöbliche lanndtshaubtmanschafft</rs>,
+                            wegen deß zu frie- ling, unnd somerzeiten, auß dem lanndtnembendten
+                            außlauff deß paurers dienst volckh, unnd ihre der angesessenen paurern
+                            er- wachßene khinder, in daß <rs>Österreich</rs>, auf daß
+                                <rs>Ungerische</rs>, unnd annderer orthen, durch offne genneralia,
+                            so g<ex>nä</ex>d<ex>iglich</ex> ist alß ge- messen inhibiert unnd
+                            eingestelt worden unnd under andern auch auf daß <orgName
+                                ref="../lists/org.xml#org_LGWSt">lanndtgricht
+                                Wolckhenstain</orgName>, vonn hochstgedachten tribu- natien an diser
+                            inhibition zuhalten, gnedigiste verordnung<ex>en</ex> abganng<ex>en</ex>
+                            mit disem bevlh, daß allen obangezognen verordnung<ex>en</ex>
+                            gehorsambist nachgelebt unnd gegen den verbröchern, unnd uber- trettern,
+                            derselben, mit in oben unnd schonn vorhero in disem publicierten
+                            genneralien begriffen, bestraffungen unverschant vorthgefahren unnd
+                            einstöllungen beschechen solle.</p>
+                        <p>Wann aber mehrers, unnd glaubwierdig vorkhombt, daß erstlichen, wider daß
+                            den <date when="1642-09-17">17. <ex>septem</ex>b<ex>ris</ex>
+                                <ex>1</ex>642</date> wie auch wider daß den <date when="1643-04-30"
+                                >30. appril <ex>1</ex>643</date> schonn verflossnen jahren ergangne
+                            gnedigiste patent, sich aller- lay herrenlosses absonderlich<ex>es</ex>
+                            auß dem <placeName ref="../lists/orte.xml#o_Sbg"
+                                >Salzburgerlanndt</placeName>, herrein schlaiffenndtes unnd
+                            abdannckhtes gesindl, mit rottiern, unnd <unclear resp="#VD"
+                                reason="illegible"><gap unit="char" quantity="1"/></unclear>orttir-
+                            en, den gemainch mann auf dem lanndt beschwerlich, mit ihren pfening,
+                            nit verlieb nemben, die armen underthannen, nach ihrem <add
+                                place="margin">gefallen tribulliern zum hochsten benöttig ja sosgahr
+                                mit dem prant und lezlich<ex>en</ex> mit leibs und lebens gefahr,
+                                dannen sie noch ihren </add> willen mit der gab nit besöttigen will
+                            betrohen, ungebierliche unnd hochsträffige noth sollen vorkheren.</p>
+                        <p>Fehrers, unnd sonnderlich auch der auß dem lanndt nemendten außlauffern
+                            deß paurern dienstvolckh der angesessenen paurern aigne khinder auf daß
+                                <rs>Ungerische</rs>, <rs>Payrn</rs> unnd anderer orthen, sich der
+                            zeit heiffig befindet, ja so gar da der arme paurers mann, seinem
+                            dienstpoten lannger erhalten, unnd ime uber den vorhero
+                                gewohnlich<ex>en</ex> von gebrichig<ex>en</ex> lidlohn, mit ainen
+                            daller, unnd mehrers hinzue schiessen <unclear resp="#VD" reason="faded"
+                                ><gap unit="char" quantity="2"/></unclear>ll <pb xml:id="d108" n="3"/>
+                            vonn dem dienst alsobalt außzusezen, dem leykhauff widerumb zurugg
+                            geben, ausserlanndts zugehen sich verlauth<ex>en</ex> lassen, unnd in
+                                d<ex>as</ex> werckh stellen, will ich es alleß wider mehr
+                            obangezogne genneralia höchstlichen streiittet also unnd dahero will
+                            zuhanndthabung der mehr, unnd offters oben erholten
+                                g<ex>na</ex>d<ex>en</ex> außgeferttigten genneralien daß <orgName
+                                ref="../lists/org.xml#org_LGWSt">lanndtgricht
+                                Wolckhenstain</orgName>, allen unnder derselben lanndtgricht-
+                                lich<ex>en</ex> jurißdiction befindeten inwohnnern,
+                                bedeüth<ex>en</ex>, daß wann sich bey ihren heüssern, der
+                            abgedanckhten soldaten, oder anders zueschlaiffendtes leichtferttiges,
+                            unnd herrlosses gesind<ex>el</ex> ainer oder mehr befinden, mit dem
+                            außgeworffnen pfening, mit verlieb nemben, euch umb ain mehrers
+                            tribulliern, mit pranndt laibs- unnd lebens ge- fahr bet<ex>ro</ex>hen,
+                            oder andere nothfähl vorkheren sollen, ihr daß <orgName
+                                ref="../lists/org.xml#org_LGWSt">landt- gricht</orgName> anrueffen,
+                            da ihr aber dasselbe nit so geschwindt erraichen möget, eure nachbarn so
+                            euch hilf zulaisten schuldig, zuhilf nemben, die ubertretter behendig,
+                            unnd zu der bestraffung, dem landtgricht- stöllen sollet, nit weniger
+                            ist der außlauff, auß dem lanndt deß paurern dienstgsindl, gannz
+                            verbotten, unnd da ainer oder and<ex>er</ex>er darwider thain wurde,
+                            sollen sie vermug der destwegen außgang<ex>enen</ex> genneralien
+                            bestrafft werden. Wie dann dahero, und zu disem ende in dem <orgName
+                                ref="../lists/org.xml#org_LGWSt">landtgericht</orgName> aigne
+                            aufsecher bestölt, unnd selbe außtrettenndte persohnnen
+                                absonderlich<ex>en</ex> die vonn ihrer obrigkhait oder dem landtge-
+                            richt khain licenz oder schein vorzuweisen haben, mit allem waß sie nun
+                            bey sich haben, auf zuhalten, unnd dem lanndtgricht zubringen bevelcht
+                            nebens auch jeden paurers mann in disem wider sein außtr<unclear
+                                resp="#VD" reason="illegible"><gap unit="char" quantity="2"
+                                /></unclear>gen dienstpoten sein beschwähr an gehörig<ex>en</ex>
+                                orth<ex>en</ex> vor zubring<ex>en</ex> bevorstehen, hierüber ime
+                                absonderlich<ex>en</ex>, vonn dem lanndtgericht, der billiche schuz
+                            getragen werden solle etc.</p>
+                        <p>Unnd weilln auch neben dem wider elln gewicht, unnd mass von dennen armen
+                            leithen öffers beschwernussen vorkhumen, in deme absonderlich<ex>en</ex>
+                            die fleischhackher, khramer, beckhen, unnd auch ains thails wierth in
+                            daß landtgrichtliche, sonnderns gerin<ex>n</ex>gers gewicht elln unnd
+                            mass brauchen, sich dardurch mit dem unrechten pfenning bereichen,
+                            herentgegen, der arme mann schaden leidet, destwegen, ainem jedwedern
+                            der nun ain geringers gewicht, elln oder mass empfachet, solliches der
+                            lanndtgrichts obrigkhait anzuteütten, anlegen wüll, worauf die
+                            gebürliche bestraffung vorkhert, und abstellung dessen beschechen
+                            solle.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_FSt"
+                                    >Fridtstain</placeName> den den <date when="1659-04-01">1.
+                                        appr<ex>ilis</ex> 1659</date></dateline>
+                            <signed><persName ref="../lists/personsn.xml#p_JS">Jacob Scheyrer
+                                        <roleName>lanndts-
+                            pfleger</roleName></persName></signed></closer>
+                    </div>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

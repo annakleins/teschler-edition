@@ -27,8 +27,8 @@
                <msContents>
                   <msItem>
                      <docDate>unbekannt</docDate>
-                     <filiation type="protograph">Vermutlich Vorlage für <ref target="0021_0022.xml"
-                        /> und erste Fassung einer späteren Reinschrift, die versendet wurde und
+                     <filiation type="antigraph">Vermutlich Vorlage für <ref target="0021_0022.xml"
+                        >Ausgabenliste in Sachen Teschler, 1643</ref> und erste Fassung einer späteren Reinschrift, die versendet wurde und
                         über ein Antwortschreiben <ref target="0036_0037_0038.xml"/> bezeugt
                         ist.</filiation>
                   </msItem>
@@ -46,14 +46,14 @@
       </encodingDesc>
       <profileDesc>
          <textClass>
-            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
          </textClass>
       </profileDesc>
    </teiHeader>
    <text>
       <body>
          <div>
-            <pb xml:id="d25"/>
+            <pb xml:id="d25" n="1"/>
             <p>Notwendge expens, so <add place="above">im namen</add> des <persName
                   ref="../lists/personen.xml#p_LT">Ludbig <supplied resp="#VD"
                   >Tesch</supplied>lers</persName> auf gang<ex>en</ex> weg<ex>en</ex> seines
@@ -99,7 +99,7 @@
                   all<ex>e</ex>m 5ß gesezt gehabt jezt aber 1f 2ß 10f 2ß</p>
          </div>
          <div>
-            <pb xml:id="d26"/>
+            <pb xml:id="d26" n="2"/>
             <p>Wie nun das examen und berricht ganz und gar <supplied resp="#VD">zu</supplied>
                   stand<ex>en</ex> gebracht, hat aber- mall <persName
                   ref="../lists/personen.xml#p_StadtrRdst">her stodtricht<ex>er</ex></persName> zu

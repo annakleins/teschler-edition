@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Exequien für I.K.M Kaiserin Margaretha Maria, 6. April 1673</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1673-04-06"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_SAch"><unclear resp="#VD" reason="illegible">S. Achel</unclear></persName>
+                    <placeName ref="../lists/orte.xml#o_Adm">Admont</placeName>
+                    <date when="1673-04-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_CA">Christoph Assieger</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d51" n="1"/>
+                <div>
+                    <ab resp="#VI2">Admont 6. IV. 1673</ab>
+                    <ab resp="#VI1">1673</ab>
+                    <ab resp="#VI1">Exequiem pro <persName ref="../lists/personen.xml#p_MTvS"
+                            >imperatrice Margar<supplied resp="#VD" reason="damage"
+                            >rete</supplied></persName></ab>
+                    <ab resp="#VI1">Todtfall und exequien der <persName
+                            ref="../lists/personen.xml#p_MTvS">römisch<ex>e</ex>n khaiserin
+                            Margaretha Maria infantin in Spanien</persName> betr<ex>effend</ex></ab>
+                </div>
+                <div>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_CA">hochwürdig
+                                    edl unndt hochgelert<ex>e</ex>n Herrn Christoph Assieger
+                                        j<ex>uris</ex> v<ex>eteris</ex> d<ex>octo</ex>ri undt
+                                        <roleName>pfarrherrn zu Hauß etc.</roleName> meinen
+                                    hochgehrten hern Hauß</persName></salute>
+                        </opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><salute><rs ref="../lists/personen.xml#p_CA">Hochwürdiger, edler und hochgelehrter
+                            herr</rs>.</salute></opener>
+                        <p>Es würdet deroselben ohne daß bewust sein der tödtlichn
+                        hintrits auß disem zergänglichen verhoffentlich zu dem ewigen
+                        leben ihrer <rs ref="../lists/personen.xml#p_MTvS">röm<ex>ischen</ex> khay<ex>serlichen</ex> may<ex>estät</ex>
+                            unserer allergnedigist<ex>e</ex>n
+                        landtsfürstin</rs>, also ist ain decret, wie auß <rs>beyligender
+                        copia</rs> zuersehen, an ihr <rs>hochw<ex>ürden</ex> und
+                                g<ex>nä</ex>d<ex>igen</ex> herrn pralathen
+                        alß erzpriestern etc. von dem <orgName ref="../lists/org.xml#org_KSbg">hochwürdig<ex>e</ex>n consistorio
+                        zu Salzburg</orgName></rs> ergangen, daß er ainem jeden seelsorger und
+                        priester seines districts ain seelmess zulesen auftrag<ex>e</ex>n
+                        und darzue daß volckh berueff<ex>e</ex>n, darzue sie von ihr
+                                hochw<ex>ürdigen</ex>
+                        und g<ex>nä</ex>d<ex>igen</ex> g<ex>naden</ex> vermahnet werden.
+                        Von denen <rs>herren gehaimben räthen zu Gräz</rs> aber noch ain
+                        anders, daß ain jeder sovil er messen für obbemelte
+                            <rs ref="../lists/personen.xml#p_MTvS">römische khayserin</rs> lesen würdet ihro g<ex>na</ex>d<ex>en</ex> dem
+                        <rs>herrn praelathen</rs> specificierter überschreibn, damit sie
+                        von ihme die zahl von der ganzen priesterschafft al-
+                        hiesigen archidiaconats haben mögen, welche zwayen
+                        gebotten dann euer hochw<ex>ürden</ex> mit erstem
+                            nachzukhomb<ex>e</ex>n
+                        wissen werden.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Adm"
+                                    >Admont</placeName> d<ex>e</ex>n <date when="1673-04-06">6.
+                                    aprilis a<ex>nno</ex> 1673</date>.</dateline>
+                            <signed>Eur hochwürden dienstergebener <unclear resp="#VD"
+                                    reason="illegible">S Achel</unclear></signed></closer>
+                        <postscript>
+                            <label>ps</label>
+                            <p>den bevelch woll<ex>e</ex>n ihr hochwürd<ex>e</ex>n auch <rs
+                                    ref="../lists/personen.xml#p_VSch">herr<ex>e</ex>n vicario zu
+                                    <placeName ref="../lists/orte.xml#o_Schl">Schladming</placeName></rs> auftrag<ex>e</ex>n.</p>
+                        </postscript>
+                    </div>
+                </div>
+                <pb n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

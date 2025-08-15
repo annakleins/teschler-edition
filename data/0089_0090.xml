@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Kirchenstrafe wegen Tod eines Säuglings im Bett der Mutter, 14. Oktober 1703</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1703-10-14"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                    Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_MEGvS">Maximilian Ernst Graf von Scherffenberg</persName>
+                    <persName ref="../lists/personen.xml#p_FD">Franz Dreer</persName>
+                    <persName ref="../lists/personen.xml#p_JB">Johan Buck</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1698-12-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d89" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 14. X. 1703</ab>
+                    <ab resp="#VI1">pres<ex>entatum</ex> die <date when="1703-11-09">9. a<unclear resp="#VD" reason="illegible">nno 1</unclear>703</date></ab> 
+                    <ab resp="#VI1">ratione oppressionis prolis 1703</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_OC">würdigen und gelehrten
+                    unserm besonders lieben m<ex>agistro</ex> Oßwalden
+                    Caspar pfarrern zu Hauß</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex> consistorii
+                    zu den<ex>e</ex>n geistlich<ex>e</ex>n sachen v<ex>er</ex>ordnete prae-
+                    sident , director, canzler und rhäte etc.</orgName></byline></opener>
+                    <p>Unser fr<ex>eundlichster</ex> grues zuvor <rs ref="../lists/personen.xml#p_OC">würdiger und ge-
+                    lehrter besonders lieber</rs>. Demnach wür
+                    <rs>auß euerem alhero erstadten bericht</rs> erseh<ex>e</ex>n,
+                    daß in der <placeName ref="../lists/orte.xml#o_Haus">hochfürst<ex>lichen</ex> hoffmarck zu Hauß </placeName><persName ref="../lists/personen.xml#p_MS">Maria
+                    Schupferin burger<ex>in</ex> gastgebin</persName> ihr khleines,
+                    und nur 15 wochen altes khindt den ersten
+                    diß bey der nacht zu sich in d<ex>as</ex> bött genom<ex>me</ex>n, und
+                    hernach morgens todt in dem bött gefundten,
+                    alß habt in unserm nam<ex>me</ex>n ihr, euerer discretion
+                    nach, pro qualitate personarum et circumstan-
+                    tiarum, gedachten eheleuthen ingehaimb, ne dese-
+                    rantur ad judicium saeculare, zu wohlverdienter
+                    straff ein khürchfahrt neben ablegung einer reü-
+                    miettigen beicht, ut ab hoc peccato reservato
+                    pro foro interno absolvantur, od<ex>er</ex> etlich pfundt wax
+                    zu euerer g<ex>nä</ex>digist anverthrauten pfarrkhürch<ex>e</ex>n
+                    aufzutragen.</p> <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date when="1703-11-14">14. <ex>novem</ex>bris a<ex>nno</ex> 1703</date></dateline>
+                    <signed><persName ref="../lists/personen.xml#p_MEGvS">M<supplied resp="#VD">aximilian</supplied> E<supplied resp="#VD">rnst</supplied> g<ex>raf</ex> v<ex>on</ex> Scherffenberg</persName>
+                        <persName ref="../lists/personen.xml#p_FD">Franz Dreer
+                    <roleName>director</roleName></persName>
+                        <persName ref="../lists/personen.xml#p_JB">Johan Buck <roleName>canzler</roleName></persName></signed></closer>
+                </div>
+                <pb xml:id="d90" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>
+

@@ -68,14 +68,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d112"/>
+                <pb xml:id="d112" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                         <date when="1642-10-13">13. X. 1642</date></ab>
@@ -88,50 +88,60 @@
                         <unclear resp="#VD"><gap unit="char" quantity="5"/></unclear></ab>
                 </div>
                 <div>
-                    <opener>
-                        <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig ed<supplied
-                                    resp="#VD" reason="damage">l und hoch</supplied>gel<supplied
-                                    resp="#VD" reason="damage">erten</supplied> unserm besonders
-                                lieben <supplied resp="#VD" reason="damage">ra</supplied>thsfreundt
-                                Alberto Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
-                                    d<ex>octo</ex>ri und <roleName>pfarr- herrn zue <orgName
-                                        ref="../lists/org.xml#org_PfH"
-                                >Hauß</orgName>.</roleName></persName></salute>
-                    </opener>
-                    <pb/>
-                    <p><orgName ref="../lists/org.xml#org_KSbg">De<supplied resp="#VD"
-                                reason="faded">s hochfürstlichen salzburgischen</supplied>
-                            consistorii zu <supplied resp="#VD" reason="faded">den
-                                gei</supplied>st<supplied resp="#VD" reason="faded">lichen sachen
-                                vero</supplied>rdnete prae- <supplied resp="#VD" reason="faded"
-                                >sident und räth</supplied>e etc.</orgName></p>
-                    <p>Unsern grues und fr<ex>eundlichsten</ex> dienst zuvor <rs
-                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelerter
-                                bes<unclear resp="#VD" reason="damage">onder</unclear>s lieber raths
-                            freundt.</rs> Was unß ihr wegen <persName
-                            ref="../lists/personen.xml#p_BS">Barbara Schlemerin sonst
-                            Khrahaimerin</persName> genant halben zu <placeName
-                            ref="../lists/orte.xml#o_Haus">Hauß</placeName> berichtlichen
-                        uberschriben haben wir vernom<ex>m</ex>en, und würdet hierauf die
-                        billichkheit von gebürnd<ex>er</ex> instanz vorzenemben und abzehandten nit
-                            und<ex>er</ex>lassen werden, sovil ab<ex>er</ex> den <persName
-                            ref="../lists/personen.xml#p_LT">Ludwig Teschler</persName> bewert, habt
-                        ihr demselben über außgestandtne achttagige keichenstraff darzu ehr von
-                            d<ex>er</ex> weltlichen obrigkheit gehalten würd werden, ein walfahrt zu
-                        den <orgName ref="../lists/org.xml#org_KKRdst">patribus capuc- cinis auf
-                                <placeName ref="../lists/org.xml#org_Rdst"
-                            >Ratstatt</placeName></orgName> zuverrichten, und mit einer beicht und
-                        communion zetl zubescheinen, auf zu tragen, und unß der execution
-                        zuberichten. Und wir sein euch be<supplied resp="#VD" reason="damage"
-                            >n</supplied>eben mit fr<ex>eundlichem</ex> guetem willen
-                        wolbeygethan.</p>
-                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
-                            den <date when="1642-11-20">20. <ex>novem</ex>bris
-                            1642</date></dateline>
-                        <signed><persName>Christopher<ex>us</ex>
-                                <unclear resp="#VD" reason="illegible"
-                            >Schrepf</unclear></persName></signed></closer>
+                    <div>
+                        <opener>
+                            <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig
+                                        ed<supplied resp="#VD" reason="damage">l und
+                                        hoch</supplied>gel<supplied resp="#VD" reason="damage"
+                                        >erten</supplied> unserm besonders lieben <supplied
+                                        resp="#VD" reason="damage">ra</supplied>thsfreundt Alberto
+                                    Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                        d<ex>octo</ex>ri und <roleName>pfarr- herrn zue <orgName
+                                            ref="../lists/org.xml#org_PfH"
+                                        >Hauß</orgName></roleName></persName>.</salute>
+                        </opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener>
+                            <byline><orgName ref="../lists/org.xml#org_KSbg">De<supplied resp="#VD"
+                                        reason="faded">s hochfürstlichen salzburgischen</supplied>
+                                    consistorii zu <supplied resp="#VD" reason="faded">den
+                                        gei</supplied>st<supplied resp="#VD" reason="faded">lichen
+                                        sachen vero</supplied>rdnete prae- <supplied resp="#VD"
+                                        reason="faded">sident und räth</supplied>e
+                                etc.</orgName></byline>
+                        </opener>
+                        <p>Unsern grues und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                                ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelerter
+                                    bes<unclear resp="#VD" reason="damage">onder</unclear>s lieber
+                                raths freundt.</rs> Was unß ihr wegen <persName
+                                ref="../lists/personen.xml#p_BS">Barbara Schlemerin sonst
+                                Khrahaimerin</persName> genant halben zu <placeName
+                                ref="../lists/orte.xml#o_Haus">Hauß</placeName> berichtlichen
+                            uberschriben haben wir vernom<ex>m</ex>en, und würdet hierauf die
+                            billichkheit von gebürnd<ex>er</ex> instanz vorzenemben und abzehandten
+                            nit und<ex>er</ex>lassen werden, sovil ab<ex>er</ex> den <persName
+                                ref="../lists/personen.xml#p_LT">Ludwig Teschler</persName> bewert,
+                            habt ihr demselben über außgestandtne achttagige keichenstraff darzu ehr
+                            von d<ex>er</ex> weltlichen obrigkheit gehalten würd werden, ein
+                            walfahrt zu den <orgName ref="../lists/org.xml#org_KKRdst">patribus
+                                capuc- cinis auf <placeName ref="../lists/org.xml#org_Rdst"
+                                    >Ratstatt</placeName></orgName> zuverrichten, und mit einer
+                            beicht und communion zetl zubescheinen, auf zu tragen, und unß der
+                            execution zuberichten. Und wir sein euch be<supplied resp="#VD"
+                                reason="damage">n</supplied>eben mit fr<ex>eundlichem</ex> guetem
+                            willen wolbeygethan.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                    >Salzburg</placeName> den <date when="1642-11-20">20.
+                                        <ex>novem</ex>bris 1642</date></dateline>
+                            <signed><persName>Christopher<ex>us</ex>
+                                    <unclear resp="#VD" reason="illegible"
+                                    >Schrepf</unclear></persName></signed></closer>
+                    </div>
                 </div>
+                <pb xml:id="d114" n="3"/>
+                <pb n="4"/>
             </div>
         </body>
     </text>

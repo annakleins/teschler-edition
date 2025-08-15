@@ -74,14 +74,14 @@
                 </correspContext>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bittschrift"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bittschrift"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d19"/>
+                <pb xml:id="d19" n="1"/>
                 <p>Den <persName ref="../lists/personen.xml#p_JG"
                             ><roleName>landpfahr<ex>e</ex>n</roleName> Joanne<ex>m</ex>
                         Guster</persName> betreffent quoad formator, ich wais weiters nicht, als wos
@@ -127,7 +127,7 @@
                     ihne und mich derschlagen khein streich ist ihme von was nit
                         wid<ex>er</ex>steh<ex>e</ex>n von mir gar nicht berait als das ich im han
                     gesagt ob er ain merder sei</p>
-                <pb xml:id="d20"/>
+                <pb xml:id="d20" n="2"/>
                 <p>d<ex>er</ex>
                     <rs>ein vcari<ex>us</ex></rs> ist meines bedun<supplied resp="#VD"
                         >khen</supplied> ein religios gewes<ex>e</ex>n aber darueben ein lebendig
@@ -196,6 +196,8 @@
                     <dateline><placeName ref="../lists/orte.xml#o_Sbg"
                         >Salzburg</placeName></dateline></closer>
             </div>
+            <pb n="3"/>
+            <pb n="4"/>
         </body>
     </text>
 </TEI>

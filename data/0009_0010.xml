@@ -61,14 +61,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d10"/>
+                <pb xml:id="d10" n="1"/>
                 <opener>
                     <add place="margin">An d<ex>as</ex>
                         <orgName ref="../lists/org.xml#org_KSbg">hochwürdig consistorium in
@@ -92,7 +92,7 @@
                     <add place="above">nachvolgunder massen</add> mit genad<ex>e</ex>n
                         vernem<ex>m</ex>en. <del><gap unit="line" quantity="4"/></del>
                     <add place="margin"><del><gap unit="line" quantity="5"/></del></add>
-                    <pb/> undter d<ex>as</ex> alter tuech legen damit d<ex>as</ex> h<ex>eilige</ex>
+                    <pb n="2"/> undter d<ex>as</ex> alter tuech legen damit d<ex>as</ex> h<ex>eilige</ex>
                     meeß opfer daryber gelesen werde, <ex>e</ex>r wele ime derentwegen
                         lohn<ex>e</ex>n, d<ex>aß</ex> er w<ex>ol</ex> zufriden sein soll, habe
                     solches unbedacht <unclear resp="#VD" reason="faded"><gap unit="char"
@@ -121,7 +121,7 @@
                     bith destweg<ex>e</ex>n umb genedige straff und sagt die sach<ex>e</ex>n were
                     nachvolg- entermass<ex>e</ex>n an ime selbst<ex>e</ex>n in der war- heit also
                     beschaffen.</p>
-                <pb xml:id="d9"/>
+                <pb xml:id="d9" n="3"/>
                 <p>und het ime vor 4 jaren, <unclear resp="#VD" reason="illegible"><gap unit="char"
                             quantity="4"/></unclear> sein und seiner muetter offters
                         anhalt<ex>e</ex>n, <persName ref="../lists/personen.xml#p_BS">Barbara
@@ -165,7 +165,7 @@
                         daselbst<ex>e</ex>n aufgehalt<ex>e</ex>n, und zu ime <unclear resp="#VD"
                         reason="faded"><gap unit="char" quantity="2"/></unclear> seiner new<unclear
                         resp="#VD" reason="faded"><gap unit="word" quantity="3"/></unclear>
-                    <pb/> etwas von <unclear resp="#VD" reason="illegible"><gap unit="char"
+                    <pb n="4"/> etwas von <unclear resp="#VD" reason="illegible"><gap unit="char"
                             quantity="4"/>bwerch</unclear>
                     <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"/></unclear>
                     30 kr<ex>euzer</ex> werth begerth und ime dargeg<ex>e</ex>n in ein<ex>e</ex>n

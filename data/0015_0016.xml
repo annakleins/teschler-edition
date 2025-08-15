@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Exequien für P. Urban VIII, 16. August 1644</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1644-08-16"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvTuH">Guidobald <roleName>Graf von
+                            Thun</roleName></persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1644-08-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d15" n="1"/>
+                <div>
+                    <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        <date when="1644-08-16">16. VIII. 1644</date></ab>
+                    <ab resp="#VI1">accepi in die <unclear resp="#VD" reason="illegible"><gap
+                                unit="char" quantity="3"/></unclear>latorii <unclear resp="#VD"
+                            reason="illegible"><gap unit="char" quantity="1"/>
+                            <gap unit="char" quantity="3"/></unclear> bapt patr<unclear resp="#VD"
+                            reason="illegible"><gap unit="char" quantity="2"/></unclear>
+                        <date when="1644">1644</date></ab>
+                    <ab resp="#VI1">exequien pro <persName ref="../lists/personen.xml#p_UVIII"
+                            >Urbano VIII.</persName> p.m. <date when="1644">1644</date></ab>
+                </div>
+                <div>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig,
+                                    edel und hochge- lerten unserm besonders lieben ratsfreundt
+                                    Alberto Widman s<ex>ancti</ex>s<ex>simae</ex>
+                                        theo<ex>logiae</ex> doctori und <roleName>pfarrherrn zu
+                                            <orgName ref="../lists/org.xml#org_PfH"
+                                        >Hauß</orgName></roleName></persName></salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den<ex>en</ex>
+                                    geist<ex>lichen</ex> sachen verordnete praesident, und
+                                räthe</orgName> etc.</byline></opener>
+                        <p>Unsern gruaß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                                ref="../lists/personen.xml#p_AW">ehrwür- dig, edl, und hochgelerter
+                                    besond<ex>er</ex>s lieber raths freundt</rs>. Demnach gott
+                                d<ex>er</ex> all- mechtig seinem unwandlbar<ex>e</ex>n willen nach
+                            den allerheyligisten in gott vattern und herrn, <persName
+                                ref="../lists/personen.xml#p_UVIII">herrn Urbanum diß namens den
+                                achten <roleName>röm<ex>ischen</ex> pabst</roleName></persName> von
+                            disem zergang- lichen leben, ungezweifelt zu den ewigen freüden
+                            abgefordert, dessen allmacht ihr- re päbst<ex>liche</ex>
+                                hey<ex>ligkeit</ex> die ewige kurche, und am jungsten tag, mit allen
+                            ausserwölten ein fröliche auferstehung zuverleichen
+                                g<ex>nä</ex>di<ex>gi</ex>st geruehen wolln. Alß will sich in all-
+                            weg gebür<ex>e</ex>n deroselben lobwürdigiste ge- dechtnus
+                                christ<ex>licher</ex> catho<ex>lischer</ex> gebrauch, und
+                            billichister schuldigkeit noch andechtig- lich zubegehen und zuhalten.
+                            Ist dero- halben deß hochwürdigisten unsers gne- digisten fürsten und
+                            herrens etc. gmessener bevelch hirmit, daß ihr nit allein für euch
+                            selbst bey eurer kirchen allerhechstgedach- ter ihrer
+                                päbst<ex>lichen</ex> heyl<ex>igkeit</ex> hechst seligisten
+                            angedenckhens, aufs fürd<ex>er</ex>lichiste, die ge- breüchige exequias
+                            neben anderen an- <pb xml:id="d16" n="3"/> dechtigem gebett anstellet, und
+                            haltet, auch den darzu durch euch fürgenombnen tag, der pfarrmenig,
+                            damit sie sich ihrer gelegenheit nach darbey ein zustöllen wisse, auf
+                            der canzl zuvor ankhündet, und sie darneben gott den allmechtigen umb
+                                wid<ex>er</ex> vervüch- ung eines seiner kirchen fürstendigen haubts
+                            inbrünstig zubitten, ermahnet, sond<ex>ern</ex> auch darob und daran
+                            seyet, damit bey andern eurn filialen dergleichen nit mind<ex>er</ex>
+                            begangen und verricht werde. An deme beschicht ihrer
+                                hochf<ex>ü</ex>r<ex>stlichen</ex> g<ex>naden</ex> zuverlessiger will
+                            und mainung. Und wier sein euch beneben mit fr<ex>eundlichstem</ex>
+                            guettem willen wolbeygethan.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                    >Salzburg</placeName> den <date when="1644-08-16">16. augusti
+                                        a<ex>nno</ex> 1644</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_GvTuH">Guidobaldt Graff
+                                    von Thun</persName></signed></closer>
+                    </div>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

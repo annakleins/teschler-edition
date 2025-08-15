@@ -72,14 +72,14 @@
             </correspContext>
          </correspDesc>
          <textClass>
-            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
          </textClass>
       </profileDesc>
    </teiHeader>
    <text>
       <body>
          <div>
-            <pb xml:id="d21"/>
+            <pb xml:id="d21" n="1"/>
             <p>Expens <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
                   /></unclear>we<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"
                   /></unclear>e<unclear resp="#VD" reason="faded"><gap unit="char" quantity="1"
@@ -136,7 +136,7 @@
                   reason="illegible">senet</unclear> weg<ex>en</ex>
                <unclear resp="#VD" reason="illegible">machtes</unclear> nacht gesezt aber jezt 10f
                6ß dise uncosten begere ich werd<ex>e</ex>n sie 6 bezalt von weme es sei. 11f 2</p>
-            <pb xml:id="d22"/>
+            <pb xml:id="d22" n="2"/>
             <ab resp="VI2"><date when="1643">1643</date></ab>
             <p>expens weg<ex>en</ex> d<ex>er</ex>
                <persName ref="../lists/personen.xml#p_LT"><unclear resp="#VD" reason="faded"><gap

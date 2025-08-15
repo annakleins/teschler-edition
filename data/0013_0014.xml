@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Schulden bei der Bruderschaft Raittung (Schladming), 3. Juli 1708</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1708-07-03"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                    Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JCLang">Johann Christoph Lang</persName>
+                    <placeName ref="../lists/orte.xml#o_Ird">Irdning</placeName>
+                    <date when="1708-07-03"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d13" n="1"/>
+                <div>
+                    <ab resp="#VI2">Irdning 3. VII. 1708</ab>
+                    <ab resp="#VI1">1708</ab>
+                </div>
+                <div>
+                    <opener>Schlad<ex>minger</ex> brud<ex>er</ex>schaf<ex>ft</ex> raitt<ex>ung</ex>
+                        1708 <salute>Dem <persName ref="../lists/personen.xml#p_OC">hochwürdig in
+                                gott woll edl undt hoch- gelehrt<ex>e</ex>n herren m<ex>agistro</ex>
+                                Oßwaldt Casparn der h<ex>eilige</ex> schrifft, undt recht<ex>e</ex>n
+                                canditatui con- firmiert<ex>e</ex>n pfarrherr<ex>e</ex>n zu Hauß
+                                undt Gröbming etc.</persName> Ihro hochw<ex>ürden</ex> meinem
+                                hochg<ex>eehrten</ex> herrn patron zubehendig</salute>
+                        <placeName ref="../lists/orte.xml#o_Haus">Hauß</placeName></opener>
+                    <pb n="2"/>
+                    <opener><salute><rs ref="../lists/personen.xml#p_OC">Hochwürdig in gott
+                                wolledler undt hoch- gelehrter, hochgeehrtester herr
+                            etc.</rs></salute></opener>
+                    <p>Euer hochw<ex>ohlgeboren</ex> von 30. abgeruckht<ex>e</ex>n monnathß ist mier
+                        gestert abents rechts word<ex>e</ex>n vernimbe auß selb<ex>e</ex>n, daß euer
+                            hochw<ex>ohlgeboren</ex> die bruederschafft raittung zu <placeName
+                            ref="../lists/orte.xml#o_Schl">Schläd- ming</placeName> auf heut
+                        angesteldt, bey welcher sye mich auch leid<ex>e</ex>n meg<ex>en</ex>, wehre
+                        gehrn er- schinnen, wann ichs umb 3 tag eher and<ex>er</ex>er anstaldt
+                        halben gewusst, geschickht gahr guett, so waiß mann, waß <persName
+                            ref="../lists/personen.xml#p_HI">h<ex>err</ex> Inne- weger</persName>
+                        dem gottßhauß, undt der brueder- schafft zusamben schuldig ist, auß dem
+                        einschluss ersehen euer hochw<ex>ohlgeboren</ex> daß ihre
+                            hochgräff<ex>liche</ex>
+                        <unclear resp="#VD"><gap unit="char" quantity="3"/></unclear>
+                        <rs>mein g<ex>nä</ex>dig<ex>iste</ex>e frau, frau gräffin</rs>, dem
+                        Inneweger, abwoll<ex>e</ex>n er etliche 100fl vill jahr ohne interesse
+                        genossen, nach dem es mit euer hochw<ex>ohlgeboren</ex> uberlegt
+                        word<ex>e</ex>n, doch dergestaldten daß er Inneweger die 1000fl also <pb n="3"
+                            xml:id="d14"/> gleich abführen in gnad<ex>e</ex>n nachseh<ex>e</ex>n
+                        wollen, wessentweg<ex>en</ex> ich dann, umb alles dermahl<ex>e</ex>n
+                        einistens in richtig kheidt bring<ex>en</ex> zekhenn<ex>e</ex>n hinauf
+                            zuraiß<ex>e</ex>n <add place="interlinear">undt</add> in sachen mit euer
+                            hoch<ex>wohlgeboren</ex> zusprech<ex>e</ex>n vermaint, so doch umd deß
+                        gottßhaußes besser<ex>e</ex>n nuz<ex>e</ex>n will<ex>e</ex>n, in khürze
+                            gescheh<ex>e</ex>n muess, bitte deroweg<ex>en</ex> euer
+                            hochw<ex>ohlgeboren</ex> belieb<ex>e</ex>n nur einem tag zubenehnen,
+                        damit ich aber damahl<ex>e</ex>n wid<ex>er</ex>umb<ex>e</ex>n nachen Hauß
+                        rai- sen khann, so woll<ex>e</ex>n wür bey dem <rs>Mayr in der Aun</rs>
+                            zusamb<ex>e</ex>n khomb<ex>e</ex>n, undt die abrädung pfleg<ex>en</ex>,
+                            sonst<ex>e</ex>n bin ich schon auch beraith gahr hinauf
+                            zureitt<ex>e</ex>n der <rs ref="../lists/personen.xml#p_RzSchl">richter
+                            zu Schlädming</rs>, undt <persName ref="../lists/personen.xml#p_HI"
+                            >Innerwe- ger</persName> miess<ex>e</ex>n ebenmessig dahin
+                            erscheinn<ex>e</ex>n sehe iedoch alles zu euer hochw<ex>olgeborner</ex>
+                        guet- ter disposition, undt verharre nebst höf- licher empfelhung.</p>
+                    <closer>Euer hochw<ex>ohlegeboren</ex>
+                        <dateline><placeName ref="../lists/orte.xml#o_Ird">Irdning</placeName>
+                                d<ex>e</ex>n <date when="1708-07-03">3 juli 1708</date></dateline>
+                        <signed>Dienstschuldigister <persName ref="../lists/personen.xml#p_JCLang"
+                                >Johann Christoph Lanng
+                                <roleName>landtßpflegeralda</roleName></persName></signed></closer>
+                    <pb n="4"/>
+                    <postscript>
+                        <p>Euer hochw<ex>ohlgeboren</ex> belieben, dem <persName
+                                ref="../lists/personen.xml#p_HI">Inneweger</persName> inmitlß zu sich
+                                beruef<ex>e</ex>n zlassen, undt zufrag<ex>en</ex>, wie undt wann er
+                                zahl<ex>e</ex>n khann, wid<ex>er</ex>igens mechte er abgeschäzt
+                                werd<ex>e</ex>n, im so grosses capitäll, khann mit guetten gewissen
+                            nicht lenger totter lig<ex>en</ex> bleib<ex>e</ex>n.</p>
+                    </postscript>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

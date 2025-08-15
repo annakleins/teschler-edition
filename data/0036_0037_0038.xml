@@ -70,14 +70,14 @@
             </correspContext>
          </correspDesc>
          <textClass>
-            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+            <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
          </textClass>
       </profileDesc>
    </teiHeader>
    <text>
       <body>
          <div>
-            <pb xml:id="d36"/>
+            <pb xml:id="d36" n="1"/>
             <div>
                <ab resp="#VI2">
                   <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
@@ -87,43 +87,51 @@
                   <persName ref="../lists/personen.xml#p_LT">Ludwig Täschl</persName>1643</ab>
             </div>
             <div>
-               <opener>
-                  <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
-                        hochgelehrten unserm besonders lieben rahtsfreundt Alberto Widman s<ex
-                           resp="#VD">ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> d<ex>octo</ex>ri
-                        und <roleName>pfarhern zu <orgName ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName></persName>
-                  </salute>
-               </opener>
-               <pb/>
-               <p>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
-                        salzb<ex>urgischen</ex> consistorii zu denen geist<ex>lichen</ex> sachen
-                     verordnete praesident und räthe etc.</orgName></p>
-               <p>Unßern grueß und fr<ex>eundlichsten</ex> dienst zuuor <rs
-                     ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochge- lehrter besonders
-                     lieber rahtsfreundt etc.</rs></p>
-               <p>Waß an unß ihr w<supplied resp="#VD" reason="damage">egen</supplied>
-                  <persName ref="../lists/personen.xml#p_LT">Ludwigen Teschlern</persName> alß
-                  delinquenten ver- waigerten zehrungs uncosten, so in deßhalben beschechnen <ref
-                     target="0020_0021.xml">examine</ref> eüch aufgeloffen ßein sollen <gap
-                     unit="char" quantity="3"/>gstlich habt gelangen lassen, d<ex>as</ex> haben wür
-                  in g<ex>naden</ex> mit mererm vernom<ex>m</ex>en. Weilen nun aber der obbeßagte
-                     <persName ref="../lists/personen.xml#p_LT">Tesch- ler</persName> sich darüber
-                  hechlich beschwert, und bey unß supplicando wegen relaxierung dißes allzuhohen
-                  begern, einkhom<ex>m</ex>en ist, also ist hirmit unßer bevelch, das ihr der
-                  auferloffnen zehrung halber, ein ordentlichen specificirten anschlag unß alhero
-                  überschikhet, damit man darauß sehen möge, ob mehrgedachter <persName
-                     ref="../lists/personen.xml#p_LT">Teschler</persName> rechtmessige urßachen sich
-                  derentwegen zubeschweren gehabt habe, und alßdan ferner d<ex>as</ex> jenig, so die
-                  billichkheit erfordert, statuirt, und verordnet werden khönne.</p>
-               <closer>Vollziecht hieran unßern willen und mainung und wür ßein euch an- nebens mir
-                     fr<ex>eundlichstem</ex> guetem willen wolbeygethan. <dateline><placeName
-                        ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date
-                        when="1643-03-20">20. martii 1643</date></dateline>
-                  <signed>
-                     <persName ref="../lists/personen.xml#p_CS">Christophor<ex>us</ex>
-                        <unclear resp="#VD" reason="illegible">Schrepf</unclear></persName>
-                  </signed></closer>
+               <div>
+                  <opener>
+                     <salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                           hochgelehrten unserm besonders lieben rahtsfreundt Alberto Widman s<ex
+                              resp="#VD">ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                              d<ex>octo</ex>ri und <roleName>pfarhern zu <orgName
+                                 ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName></persName>
+                     </salute>
+                  </opener>
+               </div>
+               <pb n="2"/>
+               <div>
+                  <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex>
+                           salzb<ex>urgischen</ex> consistorii zu denen geist<ex>lichen</ex> sachen
+                        verordnete praesident und räthe etc.</orgName></byline></opener>
+                  <p>Unßern grueß und fr<ex>eundlichsten</ex> dienst zuuor <rs
+                        ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochge- lehrter besonders
+                        lieber rahtsfreundt etc.</rs></p>
+                  <p>Waß an unß ihr w<supplied resp="#VD" reason="damage">egen</supplied>
+                     <persName ref="../lists/personen.xml#p_LT">Ludwigen Teschlern</persName> alß
+                     delinquenten ver- waigerten zehrungs uncosten, so in deßhalben beschechnen <ref
+                        target="0020_0021.xml">examine</ref> eüch aufgeloffen ßein sollen <gap
+                        unit="char" quantity="3"/>gstlich habt gelangen lassen, d<ex>as</ex> haben
+                     wür in g<ex>naden</ex> mit mererm vernom<ex>m</ex>en. Weilen nun aber der
+                     obbeßagte <persName ref="../lists/personen.xml#p_LT">Tesch- ler</persName> sich
+                     darüber hechlich beschwert, und bey unß supplicando wegen relaxierung dißes
+                     allzuhohen begern, einkhom<ex>m</ex>en ist, also ist hirmit unßer bevelch, das
+                     ihr der auferloffnen zehrung halber, ein ordentlichen specificirten anschlag
+                     unß alhero überschikhet, damit man darauß sehen möge, ob mehrgedachter
+                        <persName ref="../lists/personen.xml#p_LT">Teschler</persName> rechtmessige
+                     urßachen sich derentwegen zubeschweren gehabt habe, und alßdan ferner
+                        d<ex>as</ex> jenig, so die billichkheit erfordert, statuirt, und verordnet
+                     werden khönne.</p>
+                  <closer>Vollziecht hieran unßern willen und mainung und wür ßein euch an- nebens
+                     mir fr<ex>eundlichstem</ex> guetem willen wolbeygethan. <dateline><placeName
+                           ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date
+                           when="1643-03-20">20. martii 1643</date></dateline>
+                     <signed>
+                        <persName ref="../lists/personen.xml#p_CS">Christophor<ex>us</ex>
+                           <unclear resp="#VD" reason="illegible">Schrepf</unclear></persName>
+                     </signed></closer>
+               </div>
             </div>
+            <pb n="3"/>
+            <pb n="4"/>
          </div>
       </body>
    </text>

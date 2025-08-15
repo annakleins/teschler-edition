@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Teil eines Dokuments in verderbtem Latein, 13. März 1647</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1647-03-13"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target=""/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d100" n="1"/>
+                <p>Respondi die <date when="1647-03-13">13. martii 1647</date> q<ex>uo</ex>d die 7
+                        kh<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
+                        /></unclear> in <placeName ref="../lists/orte.xml#o_Rotm"
+                        >Rottenman</placeName> non reperi <unclear resp="#VD" reason="illegible"
+                            ><gap unit="char" quantity="7"/></unclear> q<ex>ui</ex>a se conhibiat
+                    pridie gratiu<ex>m</ex> zum landt tag me insinuisse <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="6"/>
+                        <gap unit="char" quantity="2"/></unclear> canoni <unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="2"/>
+                        <gap unit="char" quantity="4"/></unclear> advent<ex>us</ex>
+                        testatu<ex>m</ex> ad admittenda<ex>m</ex> visita<ex>tionem</ex> in
+                        temporalib<ex>us</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="7"/></unclear>
+                        p<ex>ro</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="8"/></unclear>
+                    post <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
+                        /></unclear>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salisburgo</placeName> petre hae
+                        d<ex>e</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"/></unclear>
+                        cu<ex>m</ex>
+                    <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="4"/></unclear>
+                    a <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="6"
+                        /></unclear> gracensi novu<ex>m</ex> mordatu<ex>m</ex> d<ex>e</ex> non
+                    admittenda <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="5"
+                        /></unclear> visita<ex>r</ex>e x me alt<ex>er</ex>i<ex>us</ex> nisi aliud
+                        iubea<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="1"
+                        /></unclear> int<ex>r</ex>a tentato<ex>rum</ex> x</p>
+            </div>
+            <pb xml:id="d101" n="2"/>
+        </body>
+    </text>
+</TEI>

@@ -44,14 +44,19 @@
         <profileDesc>
             <correspDesc>
                 <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_AW" cert="">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
                     <date when="1642-11-17"/>
                 </correspAction>
                 <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JCvL">Johann Christoph von Liechtenstein</persName>
                     <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht #bittschrift"
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht #Bittschrift"
                 />
             </textClass>
         </profileDesc>
@@ -59,16 +64,16 @@
     <text>
         <body>
             <div>
-                <pb xml:id="d30"/>
+                <pb xml:id="d30" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Hauss</placeName>
                         <date when="1642-10-17">17. X. 1642</date></ab>
                 </div>
                 <div>
-                    <opener><rs ref="../lists/personen.xml#p_JCL">Hochwürdiger fürst,
+                    <opener><salute><rs ref="../lists/personen.xml#p_JCL">Hochwürdiger fürst,
                                 genedig<ex>er</ex> her</rs> auch <rs ref="../lists/org.xml#org_KSbg"
                                 >hochw<ex>ürdige</ex> edle hochgel<ex>e</ex>rte genedige
-                            hochgebittende herrn.</rs></opener>
+                            hochgebittende herrn.</rs></salute></opener>
                     <p>Ich khan nit umbeh<ex>e</ex>n aus schultigkeit und tragend<ex>e</ex>m ambt
                             e<ex>uer</ex> für<ex>stlichen</ex> gn<ex>aden</ex> hochw<ex>ürden</ex>
                         und gn<ex>aden</ex> in d<ex>er</ex> diemuth zu berricht<ex>e</ex>n, das
@@ -127,7 +132,7 @@
                 </div>
             </div>
             <div>
-                <pb xml:id="d29"/>
+                <pb xml:id="d29" n="2"/>
                 <p>bitt bey diser beschaffenhait e<ex>uer</ex> hochw<ex>ohlgeborenes</ex>
                         consist<ex>orium</ex> (doch ohne geringste mas gebung) undternig genedige
                     verordnung zu <unclear resp="#VD" reason="faded"><gap unit="char" quantity="2"

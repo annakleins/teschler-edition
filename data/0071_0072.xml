@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weisung, Dr. Rupert Molitoris als Pfarrer in Werfen (Altpfarre
+                    von Riept) zu installieren, 14. Mai 1629</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1629-05-14"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JCL">Johann Christoph von
+                        Liechtenstein</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1629-05-14"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JR">Johann Riept</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d71" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 14. V. 1629</ab>
+                    <ab resp="#VI1">H<ex>errn</ex> Rupert Molitor alß pfarrer zu Werf<ex>e</ex>n zu
+                            installir<ex>e</ex>n 1629.</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_JR">würdigen und
+                                gelerten unserm besonders lieben m<ex>agistro</ex> Johann Rieppt
+                                pfarrerrn zu Hauß</persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den
+                                    geist<ex>lichen</ex> sachen verordnete prae- sident und räthe.
+                                etc.</orgName></byline></opener>
+                    <p>Unsern grueß zuvor <rs ref="../lists/personen.xml#p_JR">wurdiger und gelerter
+                            be- sonders lieber etc.</rs> Demnach ihre
+                                <rs>hochf<ex>ü</ex>r<ex>stliche</ex> g<ex>naden</ex> un- ser
+                                g<ex>nä</ex>di<ex>gi</ex>ster fürst und herr zue
+                                Salzb<ex>u</ex>r<ex>g</ex> etc.</rs> für- weisern dits <persName
+                            ref="../lists/personen.xml#p_RM">Rupertum Molitorem
+                                s<ex>anctis</ex>s<ex>imae</ex> theologiae
+                            doctore<ex>m</ex></persName> die durch euch vacierende <orgName
+                            ref="../lists/org.xml#org_PfW">pfarr Werffen</orgName>
+                            g<ex>nä</ex>di<ex>gi</ex>st conferiert, und er darauf alberait orden-
+                        lich investiert worden ist, alß bevelchen wir euch ihr ihne auf nechst,
+                            od<ex>er</ex> khunfftigen son- tag hernach, da es im<ex>m</ex>er sein
+                        khan in bey sein dero pfarrmenig, der gemain offent- lich vorstellet, und
+                        installieret wie nit wenig<ex>er</ex> euch mit ihme wegen rati temporis und
+                            and<ex>er</ex>en sovil möglich in der güette vergleichet und von dessen
+                        ewern vergleich beglaubte co- pias alhero überschickhet da aber ihr auch in
+                        der gleichen mitl nit einlassen, od<ex>er</ex> ain- part<ex>e</ex>n wurdet
+                        khünden seind wir hier<ex>....</ex>n ewers berichts khünfftig unserer
+                        weiterer verordnung willen mit nechstem alhero gewer- tig. Und wir
+                        verbleiben euch mit guetten beygethan.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salz-
+                                burg</placeName> den <date when="1629-03-14">14. martii
+                            1629</date>.</dateline>
+                        <persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu
+                                Chimbs<supplied resp="#VD" reason="faded"
+                        >ee</supplied></persName></closer>
+                </div>
+                <pb xml:id="d72" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Urgenz um Signatur und Siegel auf einem Dokument
+                    (Pfarrübergabe), 16. Mai 1629</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1629-05-16"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_hvB"><unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"
+                    /></unclear>had von Bellmond</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1629-05-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JR">Johann Riept</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d69" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 16. V. 1629</ab>
+                    <ab resp="#VI1">Installation und ver- gleich mit h<ex>errn</ex> Rup<ex>erti</ex>
+                        Molitor pfarrern zu Werf<ex>e</ex>n 1629</ab>
+                </div>
+                <div>
+                    <opener>Dem <persName ref="../lists/personen.xml#p_JR">wurdig und gelerten
+                            unserm beson- ders lieben m<ex>a</ex>g<ex>ist</ex>ro Johann Riept pfarr
+                            hern zue Hauß</persName></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den
+                                    geist<ex>lichen</ex> sach<ex>en</ex> verordnete praesi- dent
+                                    u<ex>nd</ex> räthe etc.</orgName></byline></opener>
+                    <p>Unsern grueß zuvor würdig und gelerter beson- ders lieber. Wir haben auß
+                        ewrem eingelang- ten bericht und der beylage <unclear resp="#VD"
+                            reason="faded"><ex>mit m</ex></unclear>ehrem in g<unclear resp="#VD"
+                            reason="faded">na</unclear>den vernom<ex>m</ex>en, welcher massen ihr
+                            <persName ref="../lists/personen.xml#p_RM">docto- ren Rupertem
+                            Molitorem</persName> auf ewer abgetret- tene <orgName
+                            ref="../lists/org.xml#org_PfW">pfarr Werffen</orgName> installiert, und
+                        euch mit ihme deß rati temoris halber verglichen habt. Wie wir es nun bey
+                        der vorgangenen installation in gnaden bewenden lassen, also haben wir auch
+                        an dem vorgangenen vergleich khein bedenckhen, allein weilen derselbe an
+                        ewern orth wed<ex>er</ex> und<ex>er</ex>schriben noch verpetschiert ist habt
+                        ihr denselben wid<ex>er</ex> zu rukh zuempfachen <unclear resp="#VD"
+                            reason="damage">und</unclear> ihr deme wie von dem pfarrer zu Werffen
+                        beschehen ewern namen und petschafft für- stellet und mit nachsten
+                            wid<ex>er</ex> alhero überschicket. Sein ewch beneben mit guettem
+                        genaigt.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1620-06-16">16. maii a<ex>nno</ex> 16<supplied
+                                    resp="#VD">2</supplied>9</date></dateline>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"
+                            /></unclear>had v<ex>on</ex> Bellmond <unclear resp="#VD" reason="faded"
+                                ><gap unit="char" quantity="1"/>h<gap unit="char" quantity="4"
+                            /></unclear></closer>
+                </div>
+                <pb xml:id="d70" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

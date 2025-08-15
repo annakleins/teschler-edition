@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Tod eines Säuglings im Bett der Mutter, 16. September 16?7</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate notBefore="1687-09-16" notAfter="1697-09-16">16. September 16?7</docDate>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_MEGvS">Maximilian Ernst von
+                        Scherffenberg</persName>
+                    <persName ref="../lists/personen.xml#p_JB">Johan Buck</persName>
+                    <persName ref="../lists/personen.xml#p_WK">Wolfgang Kerschpaumer</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1698-12-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d1" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg <supplied resp="#VD" reason="damage">16. IX.</supplied>
+                            1<unclear resp="#VD" reason="damage">6<gap unit="char" quantity="1"
+                            />7</unclear></ab>
+                    <ab resp="#VI1">p<unclear resp="#VD" reason="damage"><gap unit="char"
+                                quantity="3"/></unclear> c<unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="8"/></unclear> oppressione<ex>m</ex>
+                        infantis</ab>
+                </div>
+                <div>
+                    <opener><salute>De<supplied resp="#VD" reason="damage">m</supplied>
+                            <persName ref="../lists/personen.xml#p_OC">würdigen und gelehrten
+                                    <supplied resp="#VD" reason="damage">un</supplied>s<supplied
+                                    resp="#VD" reason="damage">erm</supplied> b<supplied resp="#VD"
+                                    reason="damage">e</supplied>s<supplied resp="#VD"
+                                    reason="damage">o</supplied>nders lieben <supplied resp="#VD"
+                                    reason="damage">O</supplied>ßwalden Caspar <roleName>pfarrern zu
+                                        <orgName ref="../lists/org.xml#org_PfH"
+                                    >Hauß</orgName></roleName></persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex> consistorii zu
+                                    den<ex>e</ex>n geistlichen sachen v<ex>er</ex>ordnete prae-
+                                sident, director, canzler und rhate etc.</orgName></byline></opener>
+                    <p>Unser fr<ex>eun</ex>t<ex>lichster</ex> grues zuvor <rs
+                            ref="../lists/personen.xml#p_OC">würdig<ex>er</ex> und gelehr- ter
+                            besonders lieber</rs>. Demnach wür auß eurem unterm <date>6. diß
+                            alhero</date> erstatten bericht ersechen, d<ex>aß</ex> in d<ex>er</ex>
+                        <placeName ref="../lists/orte.xml#o_Haus">hochfürstl<ex>ichen</ex>
+                                salzburg<ex>ischen</ex> hofmarkh zu Hauß</placeName>
+                        <persName ref="../lists/personen.xml#p_Schmdt">die Schmidtin</persName> ihr
+                        khleines und nur 19 wochen altes khindt den 5. diß bey der nacht zu sich in
+                        daß beth genom<ex>m</ex>en, und zu mor- gens noch in der nacht todter in dem
+                        beth ge- fundten. Alß habt ihr gedachter <persName
+                            ref="../lists/personen.xml#p_Schmdt">Schmidtin</persName> zu einer
+                        hailsamben bueß von 2 biß 3 lb wax für euer pfarrkhürchen neben einem
+                            <supplied resp="#VD" reason="damage">ern</supplied>stlichen verweiss
+                        anzudictieren, auch euer pfarrgemainte, daß sye ihre khind kheineswegs <gap
+                            unit="char" quantity="10" reason="damage"/> daß beth propter
+                            pericu<supplied resp="#VD" reason="damage">lum o</supplied>ppressio-
+                            <supplied resp="#VD" reason="damage">nis </supplied><gap unit="char"
+                            quantity="7" reason="damage"/> sollen, auch daß die <gap unit="char"
+                            quantity="12" reason="damage"/><supplied resp="#VD" reason="damage">
+                            in</supplied>fan- <supplied resp="#VD" reason="damage">tis
+                            </supplied><gap unit="char" quantity="5" reason="damage"/>m in lectis
+                            detinend<gap unit="char" quantity="2" reason="damage"/><supplied
+                            resp="#VD" reason="damage"> oppr</supplied>imunt, <pb xml:id="d2" n="3"/>
+                        hierdurch casum cels<unclear resp="#VD"><gap unit="char" quantity="1"
+                            /></unclear>mo d<ex>omi</ex>no d<ex>omi</ex>no ordinario reservatum in
+                        curriern, ab offner canzl occasione evangelii ernstlich zuerm<unclear
+                            resp="#VD" reason="damage">ahnen</unclear>.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date notBefore="1687-09-16" notAfter="1697-09-16">16.
+                                    <ex>sepem</ex>bris <unclear resp="#VD" reason="damage">16<gap
+                                        unit="char" quantity="1"/></unclear>7</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_MEGvS"><supplied resp="#VD"
+                                reason="damage">Maximilian Ernst</supplied>
+                            <roleName>g<ex>raf</ex> v<ex>on</ex> Scherffenberg</roleName></persName>
+                        <persName ref="../lists/personen.xml#p_JB">Johann <supplied resp="#VD"
+                                reason="damage">Buck</supplied>
+                            <gap unit="char" quantity="4" reason="damage"/></persName>
+                        <persName ref="../lists/personen.xml#p_WK">Wolf<ex>gang</ex>
+                            Kerschpaumber</persName>
+                        <gap unit="char" quantity="5" reason="damage"/> m<ex>anu</ex>
+                        p<ex>ro</ex>pria</signed></closer>
+                    <pb n="4"/>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

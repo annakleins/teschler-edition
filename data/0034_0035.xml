@@ -67,14 +67,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d34"/>
+                <pb xml:id="d34" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
                         <date when="1642-09-25">25. IX. 1642</date></ab>
@@ -83,83 +83,92 @@
                         >1642</date></ab>
                 </div>
                 <div>
-                    <opener><salute>Dem <roleName ref="../lists/personen.xml#p_FbKSbg">hochwürdig
-                                wollgebornn edl gestreng, hochgelerth und bessten
-                                    hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex>
-                                    hochleb<ex>lichen</ex> herrn statthalter hofcannzler</roleName>
-                            unnd anndern hofräthen daselbsten unnzern genedig unnd hochgebiettundten
-                            herrn</salute></opener>
-                    <pb/>
-                    <p><persName ref="../lists/personen.xml#p_FbKSbg">Hochwürdig wollgebornn, edl
-                            gestreng, hochgelerth, und vesste, hochfürst<ex>licher</ex>
-                                salzburg<ex>ischer</ex> hoch- leb<ex>licher</ex> herrn statthalter,
-                            hof cannzler</persName> und andere hofräthe daselbsten, genedig
-                        hochgebiettundte herren.</p>
-                    <p>Zu schuldigister volziehung deroselben abganngnen genadigen bevelch, haben
-                        wur endts undterschriben <persName>Ludwigen Tesch- ler <roleName>burgern
-                                unnd riem<ex>m</ex>er</roleName> alhir zu <placeName
-                                ref="../lists/orte.xml#o_Haus">Hauß</placeName></persName>, neben
-                        demen in sachen mit verwenthen, umbstendtig exam<ex>m</ex>i- niert. Waß nun
-                        hieryber deren aussag und be- khandtnus ist, daß werdten <persName
-                            ref="../lists/personen.xml#p_FbKSbg">eur fürst<ex>liche</ex>
-                                g<ex>naden</ex> auch hochwür<ex>digliche</ex> g<ex>naden</ex> unnd
-                                h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex></persName>
-                        nachvolgundtermassen mit genaden vernem<ex>m</ex>en.</p>
-                    <p><persName ref="../lists/personen.xml#p_CW">Christian, <persName
-                                ref="../lists/personen.xml#p_MW">Martin Wolfens <roleName>burger
-                                    unnd schmidts</roleName></persName> daselbst eheleiblicher
-                            sohn,</persName> alters bey 15 jaren, bekhent daß gemelter <persName
-                            ref="../lists/personen.xml#p_LT">Teschler</persName> ine zu dreymallen
-                        angesprochen, und gebäten, er woll ime, wan er zu altar diennen werde, ain
-                        beischl, so in roten läder zusam<ex>m</ex>en genät warr, undter daß altar
-                        tuech hineinlägen, damit das h<ex>eilige</ex> määß opfer daryber geläsen
-                        werdte. Wälches er ime anfangs zwaymallen abgeschlagen, und sich dässen ver-
-                        widert, daß dritemall aber, in erwägung er ime vorge- sagt, daß in der
-                            <orgName ref="../lists/org.xml#org_KOh">khürchen zu Obernhauß</orgName>
-                        auch schon were daryber määß geläsen worden, hab er darzue verwilliget </p>
-                    <pb xml:id="d35"/>
-                    <p>vnnd sich dässen den <date when="1642-08-10">10. augusti</date>
-                        negstverschinen, als an ainem sontag, vnd vässt S<ex>ank</ex>t Lorenzz,
-                        vndterstanndten, nach verrichtung däs godtsdiennst, habe <persName
-                            ref="../lists/personen.xml#p_MPfH">der mäsner</persName> alda als er die
-                        liechter außgeläscht, und den altar zuegedäckht, solchen beischls
-                            wargenom<ex>m</ex>en, selbiges erhäbt, und <persName>herrn
-                            Martin</persName>, so den godtsdiennst verricht gehabt, gäben in der
-                        sacristey. Wie merbesagter Teschler selbiges von ime widerumben begerth, hab
-                        er ime, wie verstandten, an- gedeit, daß selbiges durch den mäsner seye
-                        gemelten <persName ref="../lists/personen.xml#p_HM">herrn Martin</persName>
-                        zuegestält worden, solte sich daselbsten darumben anmelden, wälches den
-                        beschechen, haben sonnsten däst- wägen von ime nichts empfanngen, allain daß
-                        er ime etwas von obst zugäben versprochen gehabt.</p>
-                    <p>Vorgemelter <persName ref="../lists/personen.xml#p_LT">Teschler</persName>,
-                        alters bey 24 jare, noch unver- heyreth, ist anfangs däs besagten <persName
-                            ref="../lists/personen.xml#p_CW">schmidts bueben</persName> ge- thannen
-                        aussag sovil bestendtig, daß er aber daß an- gezognes beischl, in der
-                            <orgName ref="../lists/org.xml#org_KOh">khürchen zu Obernhauß</orgName>
-                        auch solte haben undterlägen und daryber määß läsen lassen, thuet er
-                        widersprächen, gibt auch für, daß er solches vor zway jarn, von ainem
-                            <persName ref="../lists/personen.xml#p_AL">arzt zu <placeName
-                                ref="../lists/orte.xml#o_L">Linz</placeName></persName>, dässen
-                            nam<ex>m</ex>en ime nit bewust, bekhom<ex>m</ex>en hete, wälcher ime
-                        angedeit, das solche sachen wan ers bey ime trage, guet und gerecht weren,
-                        für hauen stächen, und schiessen, wurde auch sonsten in seinem handt- werch,
-                        handlungen, auch auf dem landt und raisen, guet glickh haben, vor besen
-                        khranckheiten, vnd allem <pb/> lassen, wen man dann über zwestundt
-                        zuegewart, biß sy erschinen, ungeacht dieselben woll bey Hauß ge- wäsen
-                        sein. Hieryber <persName ref="../lists/personen.xml#">eur
-                                fürst<ex>liche</ex> g<ex>naden</ex> auch hoch- wür<ex>digliche</ex>
-                                g<ex>naden</ex> vnnd
-                            h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex></persName> unnß underthenig
-                            geh<ex>orsami</ex>st anbevelchendt, </p>
-                    <closer>actum <dateline><placeName ref="../lists/orte.xml#o_Haus"
-                                >Hauß</placeName> den <date when="1642-09-25">25.
-                                <ex>septem</ex>bris a<ex>nno</ex> 1642</date></dateline>
-                        <signed><persName ref="../lists/personen.xml#p_AW">Eur fürst<ex>liche</ex>
+                    <div>
+                        <opener><salute>Dem <roleName ref="../lists/personen.xml#p_FbKSbg"
+                                    >hochwürdig wollgebornn edl gestreng, hochgelerth und bessten
+                                        hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex>
+                                        hochleb<ex>lichen</ex> herrn statthalter
+                                    hofcannzler</roleName> unnd anndern hofräthen daselbsten unnzern
+                                genedig unnd hochgebiettundten herrn</salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><salute><persName ref="../lists/personen.xml#p_FbKSbg">Hochwürdig wollgebornn,
+                                edl gestreng, hochgelerth, und vesste, hochfürst<ex>licher</ex>
+                                    salzburg<ex>ischer</ex> hoch- leb<ex>licher</ex> herrn
+                                statthalter, hof cannzler</persName> und andere hofräthe daselbsten,
+                            genedig hochgebiettundte herren.</salute></opener>
+                        <p>Zu schuldigister volziehung deroselben abganngnen genadigen bevelch,
+                            haben wur endts undterschriben <persName>Ludwigen Tesch- ler
+                                    <roleName>burgern unnd riem<ex>m</ex>er</roleName> alhir zu
+                                    <placeName ref="../lists/orte.xml#o_Haus"
+                                >Hauß</placeName></persName>, neben demen in sachen mit verwenthen,
+                            umbstendtig exam<ex>m</ex>i- niert. Waß nun hieryber deren aussag und
+                            be- khandtnus ist, daß werdten <persName
+                                ref="../lists/personen.xml#p_FbKSbg">eur fürst<ex>liche</ex>
                                     g<ex>naden</ex> auch hochwür<ex>digliche</ex> g<ex>naden</ex>
-                                unnd h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex> underthenig
-                                gehorsamiste Alberrht Widman</persName>
-                            p<ex>ro</ex>p<ex>ri</ex>a</signed>
-                    </closer>
+                                unnd h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex></persName>
+                            nachvolgundtermassen mit genaden vernem<ex>m</ex>en.</p>
+                        <p><persName ref="../lists/personen.xml#p_CW">Christian, <persName
+                                    ref="../lists/personen.xml#p_MW">Martin Wolfens <roleName>burger
+                                        unnd schmidts</roleName></persName> daselbst eheleiblicher
+                                sohn,</persName> alters bey 15 jaren, bekhent daß gemelter <persName
+                                ref="../lists/personen.xml#p_LT">Teschler</persName> ine zu
+                            dreymallen angesprochen, und gebäten, er woll ime, wan er zu altar
+                            diennen werde, ain beischl, so in roten läder zusam<ex>m</ex>en genät
+                            warr, undter daß altar tuech hineinlägen, damit das h<ex>eilige</ex>
+                            määß opfer daryber geläsen werdte. Wälches er ime anfangs zwaymallen
+                            abgeschlagen, und sich dässen ver- widert, daß dritemall aber, in
+                            erwägung er ime vorge- sagt, daß in der <orgName
+                                ref="../lists/org.xml#org_KOh">khürchen zu Obernhauß</orgName> auch
+                            schon were daryber määß geläsen worden, hab er darzue verwilliget </p>
+                        <pb xml:id="d35" n="3"/>
+                        <p>vnnd sich dässen den <date when="1642-08-10">10. augusti</date>
+                            negstverschinen, als an ainem sontag, vnd vässt S<ex>ank</ex>t Lorenzz,
+                            vndterstanndten, nach verrichtung däs godtsdiennst, habe <persName
+                                ref="../lists/personen.xml#p_MPfH">der mäsner</persName> alda als er
+                            die liechter außgeläscht, und den altar zuegedäckht, solchen beischls
+                                wargenom<ex>m</ex>en, selbiges erhäbt, und <persName>herrn
+                                Martin</persName>, so den godtsdiennst verricht gehabt, gäben in der
+                            sacristey. Wie merbesagter Teschler selbiges von ime widerumben begerth,
+                            hab er ime, wie verstandten, an- gedeit, daß selbiges durch den mäsner
+                            seye gemelten <persName ref="../lists/personen.xml#p_HM">herrn
+                                Martin</persName> zuegestält worden, solte sich daselbsten darumben
+                            anmelden, wälches den beschechen, haben sonnsten däst- wägen von ime
+                            nichts empfanngen, allain daß er ime etwas von obst zugäben versprochen
+                            gehabt.</p>
+                        <p>Vorgemelter <persName ref="../lists/personen.xml#p_LT"
+                                >Teschler</persName>, alters bey 24 jare, noch unver- heyreth, ist
+                            anfangs däs besagten <persName ref="../lists/personen.xml#p_CW">schmidts
+                                bueben</persName> ge- thannen aussag sovil bestendtig, daß er aber
+                            daß an- gezognes beischl, in der <orgName ref="../lists/org.xml#org_KOh"
+                                >khürchen zu Obernhauß</orgName> auch solte haben undterlägen und
+                            daryber määß läsen lassen, thuet er widersprächen, gibt auch für, daß er
+                            solches vor zway jarn, von ainem <persName
+                                ref="../lists/personen.xml#p_AL">arzt zu <placeName
+                                    ref="../lists/orte.xml#o_L">Linz</placeName></persName>, dässen
+                                nam<ex>m</ex>en ime nit bewust, bekhom<ex>m</ex>en hete, wälcher ime
+                            angedeit, das solche sachen wan ers bey ime trage, guet und gerecht
+                            weren, für hauen stächen, und schiessen, wurde auch sonsten in seinem
+                            handt- werch, handlungen, auch auf dem landt und raisen, guet glickh
+                            haben, vor besen khranckheiten, vnd allem <pb n="4"/> lassen, wen man dann
+                            über zwestundt zuegewart, biß sy erschinen, ungeacht dieselben woll bey
+                            Hauß ge- wäsen sein. Hieryber <persName ref="../lists/personen.xml#">eur
+                                    fürst<ex>liche</ex> g<ex>naden</ex> auch hoch-
+                                    wür<ex>digliche</ex> g<ex>naden</ex> vnnd
+                                    h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex></persName> unnß
+                            underthenig geh<ex>orsami</ex>st anbevelchendt, </p>
+                        <closer>actum <dateline><placeName ref="../lists/orte.xml#o_Haus"
+                                    >Hauß</placeName> den <date when="1642-09-25">25.
+                                        <ex>septem</ex>bris a<ex>nno</ex> 1642</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_AW">Eur
+                                        fürst<ex>liche</ex> g<ex>naden</ex> auch
+                                        hochwür<ex>digliche</ex> g<ex>naden</ex> unnd
+                                        h<ex>er</ex>r<ex>schaf</ex>t<ex>lich</ex> underthenig
+                                    gehorsamiste Alberrht Widman</persName>
+                                p<ex>ro</ex>p<ex>ri</ex>a</signed>
+                        </closer>
+                    </div>
                 </div>
             </div>
         </body>

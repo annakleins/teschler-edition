@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Verbot von Rekursen nach Salzburg, 7. Oktober 1689</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1689-10-07"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvS">Georg von Stubenberg</persName>
+                    <placeName ref="../lists/orte.xml#">Graz</placeName>
+                    <date when="1689-10-07"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#"><roleName>Amtsträger im Bereich
+                            Ennstal</roleName></persName>
+                    <placeName ref="../lists/orte.xml#o_ET">Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Patent"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d47" n="1"/>
+                <p>Ich <persName ref="../lists/personen.xml#p_GvS">Georg <roleName>herr von
+                            Stubenberg und landts haubtman</roleName></persName> alda etc. endtbiete
+                        all<ex>e</ex>n und jed<ex>e</ex>n h<ex>erren</ex> und landt
+                    leüth<ex>e</ex>n, auch geistlich<ex>e</ex>n, und nobilitierten, wie auch
+                        h<ex>erren</ex> stätt und märckht<ex>e</ex>n, insgemein aber jeder menig-
+                    elichen, so meiner ämbtlich<ex>e</ex>n jurisdiction bey gethan, und in
+                        <placeName ref="../lists/orte.xml#o_ET">viertl Enstall</placeName> wohnendt
+                    sein, den<ex>e</ex>n gegenwertiges offene patent für g<unclear resp="#VD"
+                        reason="illegible"><gap unit="char" quantity="3"/></unclear>ist<ex>e</ex>n,
+                        od<ex>er</ex> in andtern wegen kundtbahr gemacht wirdet, mein<ex>e</ex>n
+                    grues und guetwilligkheit anvor und gebe euch hiemit zuvernem<ex>me</ex>n, wie
+                        d<ex>as</ex> ein <orgName ref="../lists/org.xml#org_IOE"
+                            >hochlob<ex>liche</ex> i<ex>nner</ex> o<ex>esterreichische</ex>
+                            reg<ex>ierung</ex> und hoff- cam<ex>m</ex>er</orgName>
+                        g<ex>nä</ex>d<ex>ig</ex>ist vernomb<ex>e</ex>n hab<ex>e</ex>n,
+                        wasgestalt<ex>e</ex>n sich undterschidlich geist<ex>liche</ex> und welt-
+                    liche person<ex>e</ex>n, bevorderist in landtfürst<ex>lichen</ex> rheichsstätt-
+                    und märkht<ex>e</ex>n in ihre undterschidlich habendt<ex>e</ex>n
+                        angelegenheit<ex>e</ex>n, und stritsachen nacher <placeName
+                        ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> und also auser landts den
+                        verbotten<ex>e</ex>n recurs ohne einer <orgName
+                        ref="../lists/org.xml#org_IOE">hochlob<ex>lichen</ex> i<ex>nner</ex>
+                            o<ex>esterreichischen</ex> reg<ex>ierung</ex> und hoff
+                        cam<ex>m</ex>er</orgName> vor wiss<ex>e</ex>n nemb<ex>e</ex>n, und so gar
+                    bey selbign consistorio so wol in activis als passivis undtersteh<ex>e</ex>n,
+                        tett<ex>e</ex>n, wan nun aber ein solches (wie es ohne deme notarium ist)
+                    zuwidter das hochlob<ex>liche</ex> erzhaus von Österreich hochen privilegien,
+                    und der wissentlichen landtsfreyheiten de non evogando, wie auch den<ex>e</ex>n
+                    offtermallig von ihro <orgName ref="../lists/org.xml#org_IOE"
+                            >hochlob<ex>lichen</ex> i<ex>nner</ex> o<ex>esterreichischen</ex>
+                            reg<ex>ierung</ex> und hoff cam<ex>m</ex>er</orgName>
+                    ergangen<ex>e</ex>n g<ex>nä</ex>di<ex>gi</ex>st<ex>e</ex>n resolution, und
+                    publicierten generalien sub pana amissionis aller in landt habent<ex>e</ex>n
+                        benefici<ex>e</ex>n, und redituum kauffet, und dahero hechstens
+                        verbott<ex>e</ex>n ist. Alß vil in crafft der in sachen von einer <orgName
+                        ref="../lists/org.xml#org_IOE">hochlob<ex>lichen</ex> i<ex>nner</ex>
+                            o<ex>esterreichischen</ex> reg<ex>ierung</ex> und hoff cam<ex>m</ex>er
+                        etc.</orgName> sub dato <date when="1689-08-23">23. aug<ex>usti</ex></date>
+                    negsthin herabgelangt<ex>e</ex>n g<ex>nä</ex>di<ex>gi</ex>st<ex>e</ex>n
+                    verordnung, dan von landts haubt<ex>man</ex> weg<ex>e</ex>n, ich euch allen
+                    anfangs ernent<ex>e</ex>n, meiner ambtlich<ex>e</ex>n jurisdiction undter
+                        worff<ex>e</ex>n, hiemit alles gemessen<ex>e</ex>n ernsts auferlegt
+                        hab<ex>e</ex>n, das ihr euch bey erligneter geleg<ex>e</ex>nheit alles
+                        quocumq<ex>ue</ex> modo seu active seu passive außer landts bevorderist
+                    nacher <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                        nembent<ex>e</ex>n recurs genzlich enthalt<ex>e</ex>n, und bey
+                        erstgedacht<ex>e</ex>n <orgName ref="../lists/org.xml#org_KSbg"
+                            >salzburg<ex>ischen</ex> consistorio</orgName> euch wegen eurer in
+                        dis<ex>e</ex>m landt etwa entstehent<ex>e</ex>n stritig- kheit<ex>e</ex>n
+                    bey obangezognere straff in einige verantwortung aldorth ein- lass<ex>e</ex>n,
+                    sondern in ereignet<ex>e</ex>n fahl eur notturfft beye einer <orgName
+                        ref="../lists/org.xml#org_IOE">hochlob<ex>lichen</ex> i<ex>nner</ex>
+                            o<ex>esterreichischen</ex> reg<ex>ierung</ex> und hoff
+                        cam<ex>m</ex>er</orgName> unanstendig gehor<ex>samist</ex>
+                    anbring<ex>e</ex>n, und von dorth aus die g<ex>nä</ex>di<ex>gi</ex>ste
+                    verbscheidung od<ex>er</ex> verordnung erwart<ex>e</ex>n sollet, dan an deme
+                    beschicht hechsternent<ex>e</ex>n kay<ex>serlichen</ex> may<ex>estät</ex> etc.
+                    etc. allergnedigister will und mainung.</p>
+                <closer><dateline><placeName ref="../lists/orte.xml#o_Grz">Gräz</placeName>
+                            d<ex>e</ex>n <date when="1689-10-07">7. <unclear resp="#VD"
+                                >octo</unclear>br<ex>is</ex> 1689</date></dateline></closer>
+            </div>
+            <pb xml:id="d48" n="2"/>
+            <div>
+                <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Grz">Graz</placeName>, <date
+                        when="1689-10-07">7. X. 1689</date></ab>
+                <ab resp="#VI1">Nit nach Salzburg zu schreiben</ab>
+                <ab resp="#VI1">1689</ab>
+            </div>
+        </body>
+    </text>
+</TEI>

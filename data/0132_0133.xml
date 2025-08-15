@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Erlaubnis zum Tragen einer Perücke, 11. Juli 1695</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1695-07-11"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_WvS">Wolf Graf von
+                        Schrottenbach</persName>
+                    <persName ref="../lists/personen.xml#p_JHP">Johann Heinrich Pascha</persName>
+                    <persName ref="../lists/personen.xml#p_RS">Reinhard Soppidor</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1695-04-20"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d132" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 11. VII. 1695</ab>
+                    <ab resp="#VI1">praes<ex>entatum</ex> d<ex>ie</ex>
+                        <date when="1695-07-21">21. julii <ex>1</ex>695</date> paroque</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName>würdigen und gelehrten un- serm besonders lieben
+                                    m<ex>agistro</ex> Oswalden Caspar <roleName>pfarrern zu <orgName
+                                        ref="../lists/org.xml#org_PfH"
+                                >Haus</orgName></roleName></persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex> consistorii zu
+                                denen geistlichen sachen verordnete prae- sident, director, canzler
+                                und räthe</orgName>.</byline></opener>
+                    <p>Unsern fr<ex>eundlichsten</ex> grues zuvor <rs
+                            ref="../lists/personen.xml#p_OC">würdiger und gelehrter,
+                                besond<ex>er</ex>s lieber</rs>. Auf euer gethanes anlangen, und
+                        beygebrachte attestation des medici würdet hiemit verwilliget, daß ihr euch
+                        zu er- haltung eurer gesundheit einer geschmeidigen peruquen
+                            bedien<ex>e</ex>n möget.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1695-07-11">11. julii a<ex>nno</ex>
+                            1695</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_WvS">Wolffhgraff v<ex>on</ex>
+                                Schrottenbach <roleName>praes</roleName></persName>
+                            <persName ref="../lists/personen.xml#p_JHP">Johann Heinrich Pascha di
+                                    <roleName>director</roleName></persName>
+                            <persName ref="../lists/personen.xml#p_RS">Reinhard
+                            Soppidor</persName></signed></closer>
+                </div>
+                <pb xml:id="d133" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

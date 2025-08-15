@@ -67,14 +67,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d31"/>
+                <pb xml:id="d31" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                         <date when="1642-09-02">2. IX. 1642</date></ab>
@@ -83,44 +83,53 @@
                         >1642</date></ab>
                 </div>
                 <div>
-                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edel
-                                und hochge- lerten unserm besonders lieben raths- freundt Alberto
-                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> doctori
-                                und <roleName>pfarrherrn zu <orgName ref="../lists/org.xml#PfH"
-                                        >Hauß</orgName> etc.</roleName></persName></salute></opener>
-                    <pb/>
-                    <p>Des <orgName ref="../lists/org.xml#org_KSbg"
-                                >hochf<ex>ü</ex>r<ex>stlichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
-                            consistorii zu den geist<ex>lichen</ex> sachen wolverord- nete
-                            praesident und räthe etc.</orgName></p>
-                    <p>Unsern grueß und fr<ex>reundlichsten</ex> dienst zuvor <rs
-                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelerter
-                            besonders lieber raths freundt etc.</rs></p>
-                    <p>Demnach ihre hochf<ex>ü</ex>r<ex>stliche</ex> g<ex>naden</ex>
-                        <rs ref="../lists/personen.xml#p_PL">unser gnedigister fürst und herr
-                            etc.</rs> auf den von euch uberschribnen ca- sum den <persName
-                            ref="../lists/personen.xml#p_LT">Ludwigen Taschler
-                                <roleName>riemern</roleName> zu <placeName
-                                ref="../lists/orte.xml#o_Haus">Hauß</placeName></persName> über dise
-                        sachen ernstlich besprochen und in- quirirn zulassen, sich
-                            g<ex>nä</ex>di<ex>gi</ex>st resolvirt solche commis- sion auch neben
-                        euch den <persName ref="../lists/personen.xml#p_StadtrRdst">stattrichter zu
-                            Radt- statt</persName> anbevelchen lassen, also wisset ihr euch mit ihme
-                        gedachtem <persName ref="../lists/personen.xml#p_StadtrRdst"
-                            >stattrichter</persName> eines gewissen tags zuvergleichen, daß examen
-                        gesambter handt ( be- vorab zu waß ende er <persName
-                            ref="../lists/personen.xml#p_LT">Taschler</persName> solches gethan, und
-                        von weme er es erlehrnet) vorgenom<ex>m</ex>en und eur<ex>e</ex>n gesambten
-                        bericht darüber zuerstatten, hierfüran beschicht hechstgedacht ihrer
-                            hochf<ex>ü</ex>r<ex>stlichen</ex> g<ex>naden</ex>
-                            g<ex>nä</ex>di<ex>gi</ex>ster willen. Und wir sein euch beneben mit
-                            fr<ex>eundlichem</ex> guettem willen wolbeygethan.</p>
-                    <closer><dateline><placeName ref="../lists/orte.xml#Sbg">Salzburg</placeName>
-                            den <date when="1642-09-02">2. <ex>septem</ex>bris
-                            1642</date></dateline>
-                        <persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu <placeName
-                                ref="../lists/orte.xml#o_CS">Khimsee</placeName></persName></closer>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen
+                                    edel und hochge- lerten unserm besonders lieben raths- freundt
+                                    Alberto Widman s<ex>ancti</ex>s<ex>simae</ex>
+                                        theo<ex>logiae</ex> doctori und <roleName>pfarrherrn zu
+                                            <orgName ref="../lists/org.xml#PfH">Hauß</orgName>
+                                        etc.</roleName></persName></salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den
+                                    geist<ex>lichen</ex> sachen wolverord- nete praesident und räthe
+                                etc.</orgName></byline></opener>
+                        <p>Unsern grueß und fr<ex>reundlichsten</ex> dienst zuvor <rs
+                                ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelerter
+                                besonders lieber raths freundt etc.</rs></p>
+                        <p>Demnach ihre hochf<ex>ü</ex>r<ex>stliche</ex> g<ex>naden</ex>
+                            <rs ref="../lists/personen.xml#p_PL">unser gnedigister fürst und herr
+                                etc.</rs> auf den von euch uberschribnen ca- sum den <persName
+                                ref="../lists/personen.xml#p_LT">Ludwigen Taschler
+                                    <roleName>riemern</roleName> zu <placeName
+                                    ref="../lists/orte.xml#o_Haus">Hauß</placeName></persName> über
+                            dise sachen ernstlich besprochen und in- quirirn zulassen, sich
+                                g<ex>nä</ex>di<ex>gi</ex>st resolvirt solche commis- sion auch neben
+                            euch den <persName ref="../lists/personen.xml#p_StadtrRdst">stattrichter
+                                zu Radt- statt</persName> anbevelchen lassen, also wisset ihr euch
+                            mit ihme gedachtem <persName ref="../lists/personen.xml#p_StadtrRdst"
+                                >stattrichter</persName> eines gewissen tags zuvergleichen, daß
+                            examen gesambter handt ( be- vorab zu waß ende er <persName
+                                ref="../lists/personen.xml#p_LT">Taschler</persName> solches gethan,
+                            und von weme er es erlehrnet) vorgenom<ex>m</ex>en und eur<ex>e</ex>n
+                            gesambten bericht darüber zuerstatten, hierfüran beschicht hechstgedacht
+                            ihrer hochf<ex>ü</ex>r<ex>stlichen</ex> g<ex>naden</ex>
+                                g<ex>nä</ex>di<ex>gi</ex>ster willen. Und wir sein euch beneben mit
+                                fr<ex>eundlichem</ex> guettem willen wolbeygethan.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#Sbg"
+                                    >Salzburg</placeName> den <date when="1642-09-02">2.
+                                        <ex>septem</ex>bris 1642</date></dateline>
+                            <persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu
+                                    <placeName ref="../lists/orte.xml#o_CS"
+                                >Khimsee</placeName></persName></closer>
+                    </div>
                 </div>
+                <pb n="3"/>
+                <pb n="4"/>
             </div>
         </body>
     </text>

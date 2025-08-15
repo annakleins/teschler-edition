@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Mobilmachungsanweisungen aufgrund der Feindesgefahr, 25. Februar 1704</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1704-02-25"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvT"><roleName><unclear resp="#VD"><gap
+                                    unit="char" quantity="2"/></unclear>Graf von
+                            Trautmanstorff</roleName></persName>
+                    <placeName ref="../lists/orte.xml#o_TF">Trautenfels</placeName>
+                    <date when="1704-02-25"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_Oefk">Öffentlichkeit</orgName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Patent"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d83" n="1"/>
+                <div>
+                    <p>Von tragent bevolmechtigter <rs>commission von einer löb<ex>lichen</ex>
+                                laa<unclear resp="#VD"><gap unit="char" quantity="1"/></unclear> des
+                            härzogthumb Steyer</rs> wegen zur landts defension in viertl <placeName
+                            ref="../lists/orte.xml#o_ET">Enns</placeName> und <placeName
+                            ref="../lists/orte.xml#o_PT">Paldtenthall</placeName> würdet allen und
+                        jeden hiemit angedeut, wie d<ex>as</ex> zu erhaltung besserer ordnung vor
+                        nothwendig und gueth gehalten word<ex>en</ex> seye die versamblung des zum
+                        waffen tauglichen landt volckh in <placeName ref="../lists/orte.xml#o_ET"
+                            >Enns</placeName> und <placeName ref="../lists/orte.xml#o_PT"
+                            >Paldtenthall</placeName> nach denen in beeden viertlen gelegenen
+                        pfarren die pfarr- menge aber in viertl ein und auszuthaillen, werden
+                        demnach alle sambentlich zu disser pfarr gehörrige unterthan<ex>n</ex>en
+                            unt<ex>er</ex> was herr- schafft sye auch sein mögen, es sein söhn,
+                        knecht, oder inwohner, nachtruckh<ex>lich</ex> und mit all<ex>e</ex>m ernst
+                        ermahnet, d<ex>aß</ex> sye denen in bemelter pfarr ernent<ex>e</ex>n viertl
+                        mänern und rottleuthen (zu welchen sye in crafft ihnen behändtigten patents
+                        verordnet worden) allen schuldigen gehorsamb, es seye sowohl die leuth
+                            zubeschreib<ex>e</ex>n, als zur exercierung in waffen und zur landts
+                        defension an die päss aufzuführen bey unaus bleiblich<ex>er</ex> grosser und
+                        scharffer straff laisten sollen.</p>
+                    <p>Würdet auch hiemit zur nachricht khundt und zu wissen gemacht, d<ex>aß</ex>
+                        in beeden viertlen <placeName ref="../lists/orte.xml#o_ET">Enns</placeName>
+                        und <placeName ref="../lists/orte.xml#o_PT">Paldtenthall</placeName> (sobalt
+                        als es die zeit und d<ex>as</ex> wätter zuelassen würdt) an- unterschidlich
+                        erhöchten orthen (so nachmalls <pb xml:id="d84" n="2"/> schau werden nambchafft
+                        gemacht) etliche kreuth oder wacht feuer aufgerichtet, auch angeordnet
+                        werden, d<ex>aß</ex> bey nechst antringend<ex>er</ex> eysserist<ex>er</ex>
+                        feindts gefahr, vor welichen uns gott jederzeit be- hietten wolle, bemelte
+                        kreuth oder wacht feuer angezint in denen pfarren die glockhen zum sturmb
+                        angeschlagen warauf dan alle und jede zum waffen taugliche manschafft also
+                        gleich ohne ainzicher ver- saumbnus zu denen heussern ihrer nechst
+                        angelegenen viertl mänern und rothleuth<ex>e</ex>n oder wo sonsten der sambl
+                        plaz würdt bestimbt werden mit ihren gewehr sich begeben und mit allen
+                        gehorsamb und guetwilligkheit dorthin anführen lassen solle wohin es die
+                        noth zu beschüzung des landts erhäschen und erfordert würdt.</p>
+                    <p>Es ist aber woll zu merckhen, d<ex>aß</ex> disse zaich<ex>e</ex>n mit
+                        anzindung der kreutt oder wachtfeuer und anschlagung der glockhen nur die
+                        hechst und nechste feindts gefahr bedeuten als in welichen fahl allein die
+                        völlige und gesambte manschafft zusamben kom<ex>m</ex>en mues, weillen aber
+                        disse nicht allzeit vonnöthen, auch ausser der gresten und
+                            würckh<ex>lichen</ex> feindts gefahr nur mehrere un- ordnung und
+                        verwiihrung verursachen <pb xml:id="d85" n="3"/> thette, ingleichen zu
+                        beobwachtung der päss und bey anderen vorfallend<ex>en</ex> begebenheiten
+                        die ablessung der manschafft nothwendig er- fordert würdt.</p>
+                    <p>Als ist an alle und jede die fehrere gemessene verordnung, d<ex>aß</ex> auf
+                        begehren und ansagen der bestellten viertl mäner und rothleuthe die selbn
+                        entweder viertl weis od<ex>er</ex> in solch<ex>er</ex> anzahl an orth und
+                        ende erscheinen wie vill und wohin sye von gleich bemelten viertl mänern und
+                        rottleuthen machten erfordert werden.</p>
+                    <p>Es ist fehrners einen jeden laid<ex>er</ex> bekandt mit was vor tyraney und
+                            grim<ex>m</ex>iger wutte der blueth dürstich und herschsichtige feindt
+                        (sofehrn der selbe in ein landt ein- tringet und einbricht) d<ex>as</ex>
+                        selbe mit aller handt graussambkheit verheere und verderbe mit mordtthatten
+                        und plünd<ex>er</ex>ung alles ver- wüeste mit feuer und schwerdt alles
+                        zerstöre und in erbärmbliches ellendt und jam<ex>m</ex>er stürze. Weliches
+                        graussambe unglückh von dissen wehrtesten vatt<ex>er</ex>landt abzu- treiben
+                        und abzuwendten, nichts vor- träg<ex>licher</ex> und nüzlicher befundten
+                        würdt als mit vereinigten cräfften (wie es ein jeder vor gott, und in seinen
+                        gewissen gegen <rs ref="">unsern allergnedigst<ex>e</ex>n herrn und
+                            kaysser</rs> auch seinen lieben <pb xml:id="d86" n="4"/> vatterlandt höchst
+                        schuldig und verpflicht ist) allen feindt<ex>lichen</ex> unternembungen und
+                        angrüffen mit darstreckhung gueth und blueths möglist und ganz willigst sich
+                            zuwid<ex>er</ex>sezen.</p>
+                    <p>Würdet demnach ein jeder seine schuldigiste pflicht und threu, mit welchen er
+                        unserm <rs ref="">all<ex>er</ex>g<ex>ne</ex>di<ex>gi</ex>sten landtsfürsten
+                            und herrn herrn</rs>, auch den <rs ref="">milterichisten und aller-
+                            durchlauchtigen haus von Össterreich</rs> ver- bündten ist, gleichwie es
+                        däto beschechen also auch hinführo wohlzubeobwachten wissen, in allen
+                            vorfallend<ex>en</ex> begebenheit<ex>e</ex>n zu erhaltung disses landts
+                        seines hauss und hoffs völligen vermögen, auch weib und khindt, alles
+                            d<ex>as</ex> jenige thuen und volziechen, was ein<ex>e</ex>m threuesten
+                        vassallen anständtig und gebühren will auch disse und hinführo zu beschüzung
+                        des vatterlandts veranstalte ver- ordnung<ex>en</ex> genauist vollziechen
+                        und denen selben gehorsamben, ingleichen denen officieren und soldaten
+                        (weliche in ein und jede pfarr aus gethaillt word<ex>en</ex>) umb die sich
+                        aldorten befindtente man- schafft in waffen zu exercieren, allen ge-
+                        bührend<ex>en</ex> gehorsamb bezeug<ex>en</ex> und sich <pb xml:id="d87" n="5"
+                        /> willig ablehrnen lassen gleichwie nun der widerspenstiche und
+                        ungehorsambe die schörffe der straff unfehlbahr werdt zu empfind<ex>en</ex>
+                        haben, also heruntgeg<ex>en</ex> alle und jede threu- este landts vassallen
+                        mit bezeugenden gehorsamb und freywilligkheit in voll- ziechung disser und
+                        anderer zue landts defension nothwendige verordnungen ihre unverenderliche
+                        threu zu bezeugen bestens werd<ex>en</ex> angeleg<ex>en</ex> sein
+                        lassen.</p>
+                    <closer>Geben zu <dateline><placeName ref="../lists/orte.xml#o_TF"
+                                >Trauttenfelss</placeName> den <date when="1704-02-25">25.
+                                    febr<ex>uari</ex> 1704</date></dateline>. <signed>Der <rs ref=""
+                                    >röm<ex>ischen</ex> khay<ex>serlichen</ex> may<ex>estät</ex>
+                                würckhlicher i<ex>nner</ex> ö<ex>sterreichischer</ex> hoff kriegs
+                                rath, und einer löb<ex>lichen</ex> laa<unclear resp="#VD"><gap
+                                        unit="char" quantity="1"/></unclear> des herzogthumbs Steyer
+                                etc.</rs>
+                            <persName ref="../lists/personen.xml#p_GvT">Zur landts defension
+                                bevollmechtigter <roleName>commissarius in viertl Enns unnd
+                                    Paldtenthall</roleName>
+                                <unclear resp="#VD"><gap unit="char" quantity="2"/></unclear> graff
+                                von Trautmanstorff</persName></signed></closer>
+                </div>
+                <pb xml:id="d88" n="6"/>
+                <div>
+                    <ab resp="#VI2">Trautenfels, 25. II. 1704</ab>
+                    <ab resp="#VI1">a<ex>nno</ex> 1704 Lands defension</ab>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

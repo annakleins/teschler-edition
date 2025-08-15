@@ -5,7 +5,8 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="de">Vernehmungsprotokoll in Sachen Aberglaube (superstitio), 1642</title>
+                <title xml:lang="de">Vernehmungsprotokoll in Sachen Aberglaube (superstitio),
+                    1642</title>
                 <respStmt>
                     <resp>Transkription und Identifizierung der beteiligten Hände</resp>
                     <persName xml:id="VD">Veronika Drescher</persName>
@@ -55,14 +56,14 @@
         </encodingDesc>
         <profileDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d11"/>
+                <pb xml:id="d11" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>
                         <date when="1642">1642</date></ab>
@@ -74,7 +75,7 @@
                                 >Hauß</placeName></roleName></persName></ab>
                     <ab resp="#VI1">In puncto superstitionis <date when="1642">1642</date></ab>
                 </div>
-                <pb/>
+                <pb n="2"/>
                 <div>
                     <p>
                         <del><gap unit="line" quantity="7"/></del>
@@ -110,7 +111,7 @@
                         daselbsten da<unclear resp="#VD" reason="damage">ru</unclear>mb<ex>e</ex>n
                         melden, <unclear resp="#VD" reason="faded">welc</unclear>hes dan
                         beschechen.</p>
-                    <pb xml:id="d12"/>
+                    <pb xml:id="d12" n="3"/>
                     <p>Habe sonnsten destwegen von ime nichts <unclear resp="#VD" reason="faded"
                             >em-</unclear>
                         <supplied resp="#VD" reason="faded">pf</supplied>ang<ex>e</ex>n allein daß
@@ -149,6 +150,7 @@
                         daraufvolgenten sontag, wan der godtsdienst <unclear resp="#VD"
                             reason="damage"><gap unit="word" quantity="3"/></unclear></p>
                 </div>
+                <pb n="4"/>
             </div>
         </body>
     </text>

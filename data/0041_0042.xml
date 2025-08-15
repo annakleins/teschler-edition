@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Patent zum Verbot von Alkoholerzeugung aus Getreide wegen
+                    Hungersgefahr, 11. Dezember 1698</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1698-12-11"/>
+                            <filiation type="apograph">Abschrift eines Patents</filiation>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvS">Georg von Stubenberg</persName>
+                    <persName ref="../lists/personen.xml#p_MB">Michaell Bayr</persName>
+                    <placeName ref="../lists/orte.xml#o_Grz">Graz</placeName>
+                    <date when="1698-12-11"/>
+                </correspAction>
+                <correspAction type="received">
+                    <orgName ref="../lists/org.xml#org_Oefk">Öffentlichkeit</orgName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Patent"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d41" n="1"/>
+                <div>
+                    <ab resp="#VI2">Graz, 11. XII. 1698</ab>
+                    <ab resp="#VI1">1698</ab>
+                </div>
+                <div>
+                    <div>
+                        <p>Patent abschrüfft wäegen abställung der</p>
+                        <p>pier und prandtwein heüsser</p>
+                        <p>auch traidt verpodt betr<ex>effend</ex></p>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <p>Ich <persName ref="../lists/personen.xml#p_GvS">Georg herr von Stubenperg
+                                auf Khapfen- berg, herr zu Guettenberg, Stubägg, Muehrägg, und
+                                Frauenburg, Schälläburg, Sichten, und Sch<unclear resp="#VD"
+                                    reason="illegible"><gap unit="char" quantity="3"
+                                /></unclear>rrenberg, obrister ärbschenkh in Steyer der
+                                    röm<ex>ischen</ex> khay<ex>serlichen</ex> may<ex>estät</ex> etc.
+                                würkhlich gehaimber rath, cam<ex>m</ex>erer, und landtshaubtman
+                                alda</persName> entbüette <rs ref="../lists/org.xml#org_Oefk">allen
+                                und jeden meiner ambt<ex>lichen</ex> jurissdiction underworffenen
+                                und in <placeName ref="../lists/orte.xml#o_ET">viertl
+                                    Enßthall</placeName> ligenten herrschafften herrn stätt und
+                                märkhten</rs> denen dises mein gägenwertige offene patent
+                            fürgewässen oder in anderwägen khuntbahr gemacht wierdet meinen grueß
+                            und guetwälligkheit anvor und gäbe eüch mit hier zuvernem<ex>m</ex>ben
+                            demnach ein allgemeine theüerung des vorräthigen getraidts nicht allein
+                            in denen um<ex>m</ex>bligenten sondern auch in ihro röm<ex>ischer</ex>
+                                khay<ex>serlicher</ex> may<ex>estät</ex> etc. selbst aigenen landten
+                            je mehr und mehr sich verspühren lasset, dann hero ein <orgName
+                                ref="../lists/org.xml#org_IOE">hochlöb<ex>liche</ex> i<ex>nner</ex>
+                                    ö<ex>sterreichische</ex> regierung und hoff cam<ex>m</ex>er
+                                etc.</orgName> zu abwendtung aller etwa besorgenten noth sich dahir
+                            gnedigist entschlossen <supplied resp="#VD">pri</supplied>mo
+                                d<ex>as</ex> khein getraidt, es seye in waiz<ex>en</ex>, khorn
+                            habern gersten und sonsten allen anderen sorthen ausser landts
+                            niergendts hin, biß auf fehrner gnedigiste ver- ordnung, abgefiehrt oder
+                            außizufirchen gestattet dan pro <supplied resp="#VD">secun</supplied>do
+                            in denen stätt und märkhten woselbst vorhin alte preuheüsser gewässt,
+                            nicht mehr, alß in einem gepreüet oder d<ex>as</ex> pier ge- schenkhet,
+                            auf dem landt aber, alle preuheüsser zu forderist die neü aufgebrachte
+                            genzlichen eingestölt wie nicht weniger <pb n="3"/> Pro <ex>ter</ex>tio auß
+                            dem getraidt, alß waiz<ex>en</ex> und khorn kheines wägs der prandtwein
+                            gebrennet, sondern zuerhaltung des mehrern liebes brots inmitls
+                            genzlichen eingestölt werden solle. Alß wüll in crafft <orgName
+                                ref="../lists/org.xml#org_IOE">herabgegäbener hochlöb<ex>licher</ex>
+                                    i<ex>nner</ex> ö<ex>sterreichischer</ex> regierung, und hoff
+                                    cam<ex>m</ex>er etc.</orgName> verordnung, de dato <date
+                                when="1698-11-29">29. novem<ex>m</ex>b<ex>ris</ex> jüngst-
+                                hin</date> ich von landtshaubtmanschafft wägen, allen anfangs er-
+                            nenten herrschafften, herrn stött und märkhten mithin ernstlich
+                            anbefolchen haben daß, ihr in ein und andern dises mandatu<ex>m</ex>
+                            nicht allein coniuncto modo loto et dempora alsobalten publiciern
+                            sondern in albäg also gewüss dem<ex>m</ex>e gehorsa<ex>misten</ex>
+                            nachläben alß in widrigen wider die verprächer mit gezim- enter
+                            bestraffung, verfahrn. Und daß durchfiehrente getraidt in contrabandt
+                            gezogen, dem demanicanten aber darvon ein dritl gleich außgefolgt werden
+                            solle, dan an dem<ex>m</ex>e beschicht <rs>höchst ernenter
+                                    röm<ex>ischer</ex> khay<ex>serlichen</ex> may<ex>estät</ex>
+                                etc.</rs> allergnedigister wüll und mainung,</p>
+                        <closer>
+                            <dateline><placeName ref="../lists/orte.xml#o_Grz">Gräz</placeName> den
+                                    <date when="1698-12-11">11. decem<ex>m</ex>ber an<ex>nno</ex>
+                                    1698</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_MB">Michäell
+                                    Bayr</persName> l<ex>oco</ex>
+                            s<ex>igillum</ex></signed></closer>
+                    </div>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

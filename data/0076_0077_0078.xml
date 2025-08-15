@@ -2,54 +2,177 @@
 <?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-   <teiHeader>
-      <fileDesc>
-         <titleStmt>
-            <title xml:lang="de"></title>
-            <respStmt>
-               <resp>Transkription und Identifizierung der beteiligten Hände</resp>
-               <persName xml:id="VD">Veronika Drescher</persName>
-            </respStmt>
-            <respStmt>
-               <resp>TEI-Kodierung</resp>
-               <persName xml:id="AK">Anna Kleinsasser</persName>
-            </respStmt>
-         </titleStmt>
-         <publicationStmt>
-            <p>Publication Information</p>
-         </publicationStmt>
-         <sourceDesc>
-            <msDesc>
-               <msIdentifier>
-                  <repository>Katholisch-Theologische Fakultät der Universität Graz</repository>
-                  <collection>Teschler-Konvolut</collection>
-               </msIdentifier>
-               <msContents>
-                  <msItem>
-                     <docDate/>
-                  </msItem>
-               </msContents>
-            </msDesc>
-         </sourceDesc>
-      </fileDesc>
-      <encodingDesc>
-         <editorialDecl>
-            <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
-               Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt. Die
-               Editionsentscheidungen werden in der <ref target="../odd/teschler.odd">zugehörigen
-                  ODD</ref> dokumentiert und argumentiert.</p>
-         </editorialDecl>
-      </encodingDesc>
-      <profileDesc>
-         <correspDesc>
-            <p></p>
-         </correspDesc>
-      </profileDesc>
-   </teiHeader>
-  <text>
-      <body>
-         <pb/>
-         <div></div>
-      </body>
-  </text>
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">(Ehe?)dispensansuchen Andre Zanleutner, 24. April 1618</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1618-04-24"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_WWvS">Wolff Wilhelm von
+                        Schrottenberg</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1618-04-24"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JZ">Jodocus Zeller</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d76" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 24. IV. 1618</ab>
+                    <ab resp="#VI1">1618</ab>
+                    <ab resp="#VI1"><unclear resp="#VD" reason="damage">Andree Zenleüthner <gap
+                                unit="char" quantity="3"/></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="word" quantity="2"
+                            /></unclear> betr<ex>effend</ex></ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_JZ">ehrwurdigen und
+                                hochgelerten unserm besonders lieben Jodocos Zeller der
+                                    heill<ex>igen</ex> schrifft doctorn anwalden zu Schladming und
+                                pfarr- herrn zu Hauß</persName>.</salute>
+                        <unclear resp="#VD" reason="damage"><gap unit="char" quantity="5"
+                            /></unclear> den <date>29. maii</date>
+                        <persName ref="../lists/personen.xml#AZ">Zenleuter</persName>
+                            betreff<ex>end</ex>
+                        <unclear resp="#VD" reason="damage"><gap unit="word" quantity="4"
+                            /></unclear></opener>
+                    <pb n="2"/>
+                    <opener><byline><supplied resp="#VD" reason="damage">Dem
+                                hoc</supplied>hf<supplied resp="#VD" reason="damage"
+                                >ü</supplied>r<supplied resp="#VD" reason="damage"
+                                >stlichen</supplied> s<supplied resp="#VD" reason="damage"
+                                >alz</supplied>b<supplied resp="#VD" reason="damage"
+                                >urgischen</supplied> cons<supplied resp="#VD" reason="damage"
+                                >istorii zu den geistlichen</supplied> sachen veror<supplied
+                                resp="#VD" reason="damage">dn</supplied>ete praes<supplied
+                                resp="#VD" reason="damage">ident</supplied> und
+                        räthe.</byline></opener>
+                    <p>Unsern grues zuvor <rs ref="../lists/personen.xml#p_JZ">ehrwürdiger hoch-
+                            gelerter besonders lieber</rs>. Was an ihr hoch- f<supplied resp="#VD"
+                            reason="damage">ü</supplied>r<supplied resp="#VD" reason="damage"
+                            >stlichen</supplied> g<supplied resp="#VD" reason="damage"
+                            >naden</supplied> unsern g<supplied resp="#VD" reason="damage"
+                            >näd</supplied>i<supplied resp="#VD" reason="damage">gi</supplied>sten
+                        fürsten und herrn etc. <persName ref="../lists/personen.xml#AZ">Andre
+                            Zanleütner</persName>, der zeit in diensten im Sebeggthall <orgName
+                            ref="../lists/org.xml#org_PfH">Hauser pfarr</orgName> umb
+                            g<ex>näd</ex>i<ex>gi</ex>ste dispensation undterthe- nigist supplicando
+                        gelangen lassen ha<unclear resp="#VD" reason="faded">bt i</unclear>hr auß
+                        hiebeygefüegten originaleinschluß mit meh- reren zuersehen, werdet demnach
+                        die in- teressirende personen sambt andern hierzue nottwendigen gezeugen für
+                        euch ordenlich erfordern, solche etiam medio iuramento corpo- rali ob sie
+                        der rechten wahren catholischen reli- <unclear resp="#VD" reason="faded"
+                            >gion a</unclear>uch also unvermogent d<ex>aß</ex> sie ihr nah-
+                            r<unclear resp="#VD" reason="faded">un</unclear>g <ex>m</ex>it
+                        handtarbait zugewinnen und derenthalben bey dem pabst<ex>lichen</ex> stuel
+                        umb er- langung solcher dispensation <ex>n</ex>it einkhomen mogen
+                        gleichsfals in was grada der bluets- freundt od<ex>er</ex> schwagerschafft
+                        gegen einander verwohnt, ob sie beede wissent od<ex>er</ex> unwis- sent
+                        solcher sippschafft im beysein ehrlicher leüth die ehrliche verpflichtung
+                        versprochen, zu- vor od<ex>er</ex> hernach fleischlichen ver<ex>mi</ex>scht
+                        dar- <addSpan spanTo="#a01" place="margin"/>supplicantes voca<ex>n</ex>di
+                            a<unclear resp="#VD" reason="illegible"><gap unit="char" quantity="2"
+                            /></unclear>ii etia<ex>m</ex> testes examina<ex>n</ex>di
+                            iurame<ex>n</ex>to utru<ex>m</ex> sint catholici nam posint suis fa-
+                            cultatib<ex>us</ex> adire s<supplied resp="#VD" reason="damage"
+                            >an</supplied>c<supplied resp="#VD" reason="damage">tiss</supplied> i-
+                            mu<ex>m</ex> pontificem in quo gradu utru<ex>m</ex>
+                        <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="8"
+                            /></unclear> fue rint defecerint utru<ex>m</ex>
+                        <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="4"
+                            /></unclear> alia <unclear resp="#VD" reason="illegible"><gap
+                                unit="char" quantity="12"/></unclear> celebravit et postea
+                        carnaliter se <unclear resp="#VD" reason="faded"><gap unit="char"
+                                quantity="6"/></unclear>
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"/></unclear>
+                            rint<anchor xml:id="a01"/>
+                        <pb xml:id="d78" n="3"/>
+                        <unclear resp="#VD" reason="damage">vurig</unclear> den bew<unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="5"
+                            /></unclear>te<unclear resp="#VD" reason="damage"><gap unit="line"
+                                quantity="1"/></unclear> h<unclear resp="#VD" reason="damage"><gap
+                                unit="char" quantity="3"/></unclear>ger<unclear resp="#VD"
+                            reason="damage"><gap unit="line" quantity="1"/></unclear> lichen
+                        ursachen und m<unclear resp="#VD" reason="damage"><gap unit="line"
+                                quantity="1"/></unclear> rath also starckh so<unclear resp="#VD"
+                            reason="damage">lli<gap unit="line" quantity="1"/>rgien ordent</unclear>
+                        lich und umbstendigelich examini<ex>rt</ex> und unß die aussag verwa<unclear
+                            resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear> mit
+                        erstem alhero zue khomen zulassen. Interim aber bis zu außgang der sachen
+                        die cohabitation solcher interessiren- den personen im wenigisten nit
+                        gestatten. Ver- bleiben benebens euch mit gueten willen jed<ex>er</ex> zeit
+                        woll beygethan. <add place="margin"><unclear resp="#VD" reason="damage"><gap
+                                    unit="word" quantity="4"/></unclear>
+                            <unclear resp="#VD" reason="damage"><gap unit="char" quantity="5"/>
+                                intent</unclear> ne cohabitant</add></p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1618-04-24">24. apri- lis a<ex>nno</ex>
+                            1618</date></dateline>. <signed><persName
+                                ref="../lists/personen.xml#p_WWvS">Wolff Wilhelmb von
+                                Schrottenberg</persName></signed></closer>
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
 </TEI>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Dienstliche Anweisung zur Kleidung der Kleriker, 16. Februar 1705</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1705-02-16"/>
+                            <filiation type="apograph">Abschrift einer Weisung des Salzburger Konsistoriums an den Prälaten von Admont</filiation>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_MEGvS">Maximilian Ernst Graf von
+                        Scherffenberg</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1705-02-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_PvA">Prälat von Admont</persName>
+                </correspAction>
+                <correspContext>
+                    <ref type="enclosedBy" target="0093_0094.xml">Begleitschreiben zu einer Fahndungsliste</ref>
+                </correspContext>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d95" n="1"/>
+                <div>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex> consistorii zu
+                                denen geistlichen sachen verordnete praesident, director, canzler
+                                und rhäte etc.</orgName></byline></opener>
+                    <p>Unser fr<ex>eundlichster</ex> willig dienst und grueß zuvor <rs
+                            ref="../lists/personen.xml#p_PvA">hocherwürdiger in gott besonders
+                            lieber herr und freundt</rs>. Demnach alda zum öfftern
+                        vorkhom<ex>m</ex>en, d<ex>aß</ex> sowohl in der haubtstatt alhier alß auch
+                        auf dem landt der clerus in so kurzen rökhen, und mäntlen, mit taschen und
+                        weiten ermlen in denen rökhen aufziehen, d<ex>aß</ex> sye der klaydung hal-
+                        ber von denen weltlichen nit wohl discerniert werden mögen, hierdurch aber
+                        die dem priesterlichen standt gebührendte ehr und veneration nit wenig
+                        geschmö- lert werde, alß ist sub poenii iurii et arbitrariis unser
+                        ernstliche verordnung hiemit, d<ex>aß</ex> sye zu mehrerem respect ihres
+                        standts sich fürohin der gebührenden lengern khlaidung ohne taschen und
+                        weiten ermlen iuxta s<ex>ancto</ex>s can<ex>on</ex>es gebrauch<ex>en</ex>
+                        sollen.</p>
+                    <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1705-02-16">16. febr<ex>uaris</ex>
+                            1705</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_MEGvS">M<ex>aximilian</ex>
+                                    E<ex>rnst</ex> g<ex>raf</ex> v<ex>on</ex>
+                                Scherffenberg</persName>
+                            <persName ref="../lists/personen.xml#p_FD">Franz Dreer
+                                    <roleName>director</roleName></persName>
+                            <persName ref="../lists/personen.xml#p_JB">Johann Bukh
+                                    <roleName>canzler</roleName></persName></signed></closer>
+                </div>
+                <div>
+                    <p>An h<ex>errn</ex> praelath<ex>e</ex>n zu Admont</p>
+                </div>
+                <pb xml:id="d96" n="2"/>
+            </div>
+        </body>
+    </text>
+</TEI>

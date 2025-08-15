@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Empfänger ohrfeigt Marktrichter, 6. September 1688</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>unveröffentlicht</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1688-09-06"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JT">J Teübl</persName>
+                    <persName ref="../lists/personen.xml#p_JHP">Johann Heinrich Pascha</persName>
+                    <persName ref="../lists/personen.xml#p_JMT">Johan Michallen Tu<unclear
+                            resp="#VD" reason="illegible"><gap unit="char" quantity="4"
+                        /></unclear>d</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1688-09-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_OC">Oßwald Caspar</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d3" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 6. IX. 1688</ab>
+                    <ab resp="#VI1">praes<ex>entatum</ex> d<ex>ie</ex>
+                        <date when="1688-09-19">19. <ex>septem</ex>b<ex>ris</ex> 1688</date></ab>
+                    <ab resp="#VI1">ratione percusionis Judicis</ab>
+                </div>
+                <div>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_OC">würdigen und
+                                    gelehrten unserm besonders lieben Oßwalden Caspar
+                                        <roleName>pfarre<ex>rn</ex> zu
+                                <orgName ref="../lists/org.xml#org_PfH">Hauß</orgName></roleName></persName>.</salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                        >hochfürstl<ex>ichen</ex> salzburg<ex>ischen</ex>
+                                    consistorii zu denen geistlichen sachen v<ex>er</ex>ordnete
+                                    prae- sident, director, canzler und
+                            räthe</orgName>.</byline></opener>
+                        <p>Unser fr<ex>eun</ex>t<ex>lichster</ex> grues zuvor <rs
+                                ref="../lists/personen.xml#p_OC">würdig<ex>er</ex> und gelehrter
+                                besonders lieber</rs>. Demnach wür auß euerer über des
+                                hochfürstl<ex>ichen</ex> pflegers zu <placeName
+                                ref="../lists/orte.xml#o_Haus">Hauß</placeName> wid<ex>er</ex> bey
+                                d<ex>er</ex> auch <rs ref="../lists/org.xml#org_">hoch-
+                                    fürst<ex>lichen</ex> hoff-cam<ex>m</ex>er</rs> alhie wegen
+                                vorgegb<unclear resp="#VD" reason="faded">ene</unclear>r ein-
+                                greiff<ex>un</ex>g in dessen <unclear resp="#VD">pflegghts</unclear>
+                            iurisdiction <unclear resp="#VD" reason="faded">e</unclear>ingeraicht
+                            und euch com<ex>m</ex>unicierte beschwerden alhero einge<unclear
+                                resp="#VD" reason="faded">san</unclear>dt<ex>e</ex>n v<unclear
+                                resp="#VD" reason="faded">er</unclear>antworthung ersechen, daß ihr
+                            dem <persName ref="../lists/personen.xml#p_ML"><roleName>markht-richter
+                                    zu gedachten Hauß</roleName> Mathiasen Letmayr</persName> eine
+                                maultasch<ex>en</ex> zuegefiegt, solches euch aber alß einem
+                            priester und seelsorger kheinesweegs gebühret, ungeacht selbiger dem
+                            vorgeben nach euer pfarrwidumbs unterthan ist, alß würdet euch solch
+                            euer hierinfahls geb<unclear resp="#VD" reason="damage"
+                            >rau</unclear>chte hizig- und <unclear resp="#VD" reason="faded"
+                                >un</unclear>beschaidenhaith mit deme hie- mit ernstlichen v<unclear
+                                resp="#VD" reason="faded">er</unclear>wis<unclear resp="#VD"
+                                reason="faded"><gap unit="char" quantity="4"/></unclear> daß ihr
+                            euch dergleichen gewalthätigkheiten <unclear resp="#VD"
+                                >hinfüran</unclear> genzlichen enthalt<ex>e</ex>n, <pb xml:id="d4" n="3"/>
+                            und euch eines mehrern glimpffs gebrauchen sollet, der ybrigen
+                                punct<ex>e</ex>n halber aber ihr die weitere resolution
+                                zuerwarth<ex>e</ex>n habt.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                    >Salzburg</placeName> den <date when="1688-09-06">6.
+                                        <ex>septem</ex>br<ex>is</ex>
+                                    <ex>1</ex>688</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_JT">J<unclear resp="#VD"
+                                        reason="damage"><gap unit="char" quantity="5"/></unclear>
+                                        Teübl<unclear resp="#VD" reason="damage"><gap unit="char"
+                                            quantity="3"/></unclear></persName>
+                                <unclear resp="#VD" reason="damage"><gap unit="char" quantity="6"
+                                    /></unclear>
+                                <persName ref="../lists/personen.xml#p_JHP">Johann Heinrich Pascha
+                                        <roleName>director</roleName></persName>
+                                <persName ref="../lists/personen.xml#p_JMT">Johan Michall<ex>e</ex>n
+                                        Tu<unclear resp="#VD" reason="illegible"><gap unit="char"
+                                            quantity="4"/></unclear>d
+                                    <roleName>canzler</roleName></persName></signed></closer>
+                        <pb n="4"/>
+                    </div>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

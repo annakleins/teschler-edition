@@ -68,14 +68,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#weisung"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d67"/>
+                <pb xml:id="d67" n="1"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                         <date when="1645-10-15">15. X. 1645</date></ab>
@@ -85,17 +85,20 @@
                         parochio <date when="1645">1645</date></ab>
                 </div>
                 <div>
-                    <opener><salute>Dem <persName>ehrwürdig, edel und hochge- lerten unserm
-                                besonders lieben raths- freundt Alberto Widman
-                                    s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
-                                    d<ex>octori</ex> und <roleName>pfarrherrn zu <orgName
-                                        ref="../lists/org.xml#org_PfH"
-                                >Hauß</orgName></roleName></persName></salute></opener>
-                    <pb/>
-                    <p>Des <orgName ref="../lists/org.xml#org_KSbg"
+                    <div>
+                        <opener><salute>Dem <persName>ehrwürdig, edel und hochge- lerten unserm
+                                    besonders lieben raths- freundt Alberto Widman
+                                        s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                        d<ex>octori</ex> und <roleName>pfarrherrn zu <orgName
+                                            ref="../lists/org.xml#org_PfH"
+                                    >Hauß</orgName></roleName></persName></salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
                                 >hochf<ex>ü</ex>r<ex>stlichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
                             consistorii zu den geist<ex>lichen</ex> sachen verordnete praesident,
-                            und räthe etc.</orgName></p>
+                            und räthe etc.</orgName></byline></opener>
                     <p>Unsern grueß und fr<ex>undlichsten</ex> dienst zuvor <rs
                             ref="../lists/personen.xml#p_AW">ehr- würdig edl und hochgelerter
                             besonders lieber rathsfreundt</rs>. Waß an unß ihr umb einen
@@ -111,7 +114,10 @@
                             den <date when="1645-10-17">17. <ex>octo</ex>bris 1645</date>
                             <persName ref="../lists/personen.xml#p_CS">Christophorus <unclear
                                     resp="#VD">Schrepf</unclear></persName></signed></closer>
+                    </div>
                 </div>
+                <pb n="3"/>
+                <pb n="4"/>
             </div>
         </body>
     </text>

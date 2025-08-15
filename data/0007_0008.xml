@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Fahndungsliste, 1714</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1714"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d8" n="1"/>
+                <div>
+                    <ab resp="#VI1">A Nomina quorundam clericorum vagabundorum ob scandalosam
+                            vita<ex>m</ex> incarceratoru<ex>m</ex> a<ex>nno</ex> 1714</ab>
+                </div>
+                <pb n="2"/>
+                <div>
+                    <p>Nomina ex complurium Viennae in carcerib<ex>us</ex> episco- palib<ex>us</ex>
+                        arrestatorum scandalosorum sacerdotum confessione desumpta. Quorum non nulli
+                        ex congre- gatione Lyrae, ut vocant, per varias Germaniae pro- vincias,
+                        falsis instructi formatis et patentib<ex>us</ex> in cedere, diversorum
+                        ordinum et religiosorum habit<ex>us</ex> assum<ex>m</ex>ere stipem et
+                        eleemosynam fictis sub praetex- tib<ex>us</ex> colligere, variisq<ex>ue</ex>
+                            criminib<ex>us</ex> dioceses com<ex>m</ex>aculare solent.</p>
+                    <p>Caspar<ex>us</ex> de Sanctis, cum falsis testimoniis ut canonic<ex>us</ex>
+                        regularis.</p>
+                    <p>Carol<ex>us</ex> Corrnachia Neapolitan<ex>us</ex> ut Cisterciensis.</p>
+                    <p>Paregini Neapolitan<ex>us</ex>.</p>
+                    <p>Leonard<ex>us</ex> orbo, Joannes Baptista Metardi, Francisc<ex>us</ex>
+                        Ragosco Neapolitani, iam ultra 20 annos peragantur provincias germanicas et
+                        sunt authores congregationis Lyrae.</p>
+                    <p>Domin<ex>us</ex> Salerno, ex calabria niger facie.</p>
+                    <p>Caspar<ex>us</ex> Praitae, curavit imprimi dimissorias variarum
+                        dioecesum.</p>
+                    <p>Antoni<ex>us</ex> Valeressa Venet<ex>us</ex>, ob varia crimini ad inquisi-
+                        tionem hic Viennae in consistorio tract<ex>us</ex>, et diaecesi per
+                        sententiam relegat<ex>us</ex>.</p>
+                    <p>Felix Cherubini a Lam<ex>m</ex>a, incedit ut Caelestin<ex>us</ex>, qui cum
+                        aliis multis singulis quatuor mensib<ex>us</ex> habit<ex>us</ex> et
+                        dimissorias sive patentes mutat.</p>
+                    <p>Antoni<ex>us</ex> Ebreo diacon<ex>us</ex>, ut parricida plurium te- stimoniis
+                        ad officium delat<ex>us</ex>, auffugit, parvae staturae <pb xml:id="d7" n="3"/>
+                        non pinguis, habet bacculum cum globo argenteo.</p>
+                    <p>Dominic<ex>us</ex> Dell.</p>
+                    <p>Carol<ex>us</ex> de Prati Luxenburgensis.</p>
+                    <p>Caspar<ex>us</ex> Neapolitan<ex>us</ex>, simpliciter dict<ex>us</ex>, curacit
+                        vario- rum episcoporum testimonia imprimi, habet pulchros capillos.</p>
+                    <p>Paul<ex>us</ex> Antoni<ex>us</ex> de Francis, qui se dicit et scribit Me-
+                        litensem parvae staturae, aetatis mediae, falsis testi- moniis
+                            munit<ex>us</ex>, qui de gravissimis scelerib<ex>us</ex> ad consisto-
+                        rium accusat<ex>us</ex> arrestationem fuga praevenit.</p>
+                    <p>Francisc<ex>us</ex> Ledarich, Ragusin<ex>us</ex>.</p>
+                    <p>Hieronym<ex>us</ex> Alffani, Sicul<ex>us</ex> aetatis circirer 70 ex diaecesi
+                        Viennensi relegat<ex>us</ex>.</p>
+                    <p>Antoni<ex>us</ex> Comparion, Pedemontan<ex>us</ex> facit litteras et
+                        testimoniales pro multis.</p>
+                    <p>Petr<ex>us</ex> Minutill<ex>us</ex>, alias dicitur Bevilaqua, quia non bibit
+                        vinum, de variis criminib<ex>us</ex> suspect<ex>us</ex>, inquisitionem
+                        respectu sui instituendam fuga praevenit.</p>
+                    <p>F<ex>rater</ex> Jacomo Sicul<ex>us</ex>, incidit modo ut
+                            franciscan<ex>us</ex>, modo ut ordinis S<ex>anc</ex>ti Pauli primi
+                        eremitae.</p>
+                    <p>Joannes Baptista Brandola.</p>
+                    <p>Jacob<ex>us</ex> Gazzara Sicul<ex>us</ex>, ut eremita.</p>
+                    <p>Marc<ex>us</ex> Antoni<ex>us</ex> Avioni, alias Cimini, ob varia crimi- na
+                        Vienna relegat<ex>us</ex>.</p>
+                    <p>Antoni<ex>us</ex> Bradellis, ut suspens<ex>us</ex> per sententiam consisto-
+                        rialem declarat<ex>us</ex> et relega<ex>tus</ex> est.</p>
+                    <pb n="4"/>
+                    <p>Marc<ex>us</ex> Valentini, qui pro multis ex mentionata Lyrae congregatione
+                        testimoniales scripsit et fecit, nam poli- tiorem carracterem habet post
+                        plurium mensium perpessos carceres sententialiter praestito juramento de non
+                        redeundo, relegat<ex>us</ex> fuit, anno 1711 die 16. <ex>novem</ex>bris</p>
+                    <p>Carol<ex>us</ex> Philippi, diaecesis Leodiensis</p>
+                    <p>Illi, qui e dicta Lyrae congregatione sunt, se modo depu- tatos ab ecclesia
+                            S<ex>ancti</ex> Antonii de Padua, modo a domo lauretana, modo se
+                        parochos expulsos esse aiunt, iam exules se ob destructum a terra motu mo-
+                        nasterium monachos, iam ut eremitas S<ex>ancti</ex> Pauli, S<ex>ancti</ex>
+                        Antonii, iam ut religiosos ordinis Carmelitarum, iam Franciscanos se
+                        fingunt.</p>
+                    <p>P<ex>ater</ex> Abraham a sancto felice ordinis discalceatoru<ex>m</ex>
+                            S<ex>ancti</ex> Augustini qui cum sociis ante non nullos suum
+                            p<ex>atrem</ex> Priorem in monasterio in Calabria sito occidisse
+                        dicebatur, hinc exul hic Viennae in vestib<ex>us</ex> seacula- ribus cum
+                        palio caruleo et gladiat<ex>us</ex> incedere vide- batur apprehendi tamen
+                        non poterat.</p>
+                    <p>Nicola<ex>us</ex> felicitas pinguis ob varia delicta incar- cerat<ex>us</ex>
+                        et ex illa, sicut et Passaviensi relegat<ex>us</ex>.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

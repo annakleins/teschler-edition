@@ -66,14 +66,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bittschrift"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bittschrift"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d23"/>
+                <pb xml:id="d23" n="1"/>
                 <opener><salute><rs><unclear resp="#VD" reason="faded"
                                 >Hochwür</unclear>digist<ex>er</ex> fürst genedigist<ex>er</ex> her
                                 <unclear resp="#VD" reason="faded"><gap unit="char" quantity="3"
@@ -169,7 +169,7 @@
                             quantity="3"/></unclear> asbu <unclear resp="#VD" reason="illegible"
                             ><gap unit="char" quantity="6"/></unclear>) über unsre pueb<ex>e</ex>n
                         gescholt<ex>e</ex>n und mich bezichtiget, als hete ich vor ainer zeit
-                        ander<ex>e</ex>n well<ex>e</ex>n <pb xml:id="d24"/> helf<ex>e</ex>n in ainer
+                    ander<ex>e</ex>n well<ex>e</ex>n <pb xml:id="d24" n="2"/> helf<ex>e</ex>n in ainer
                     alben ain schloß von d<ex>er</ex> thur schlag<ex>e</ex>n.</p>
                 <p>Wan d<ex>er</ex>
                     <rs ref="../lists/personen.xml#p_AW">h<ex>err</ex> pforer</rs> solliches an mich

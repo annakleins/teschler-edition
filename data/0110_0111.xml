@@ -69,14 +69,14 @@
                 </correspAction>
             </correspDesc>
             <textClass>
-                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#bericht"/>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Bericht"/>
             </textClass>
         </profileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <pb xml:id="d110"/>
+                <pb xml:id="d110" n="1"/>
                 <p>ps</p>
                 <p><persName ref="../lists/personen.xml#p_LT">Ludwig Taschler <roleName>riemer
                             alhie</roleName></persName> ist weg<ex>en</ex> seines verbrechens von
@@ -164,7 +164,7 @@
                         resp="#VD" reason="faded"><gap unit="char" quantity="2"/>
                         <gap unit="char" quantity="5"/></unclear>b <unclear resp="#VD"
                         reason="faded">ander</unclear>.</p>
-                <pb xml:id="d111"/>
+                <pb xml:id="d111" n="2"/>
                 <div>
                     <ab resp="#VI2"><placeName ref="../lists/orte.xml#o_Haus">Haus</placeName>,
                             <date when="1642-01-04">4. I. 1642</date></ab>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Nutzungsvereinbarung betr. der Alpe in Neidegg in Preinegg, 19. Juni 1646</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1646-06-19"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <particDesc>
+                <p>Vertragliche Vereinbarung zwischen <persName ref="../lists/personen.xml#p_AW"
+                        >Albert Widman</persName>, <persName ref="../lists/personen.xml#p_CSt"> und
+                            <persName ref="../lists/personen.xml#p_HaMo"/>Hanns
+                    Moser</persName>.</p>
+            </particDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Vertrag"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d102" n="1"/>
+                <div>
+                    <p>Den <date when="1646-06-19">19. junii des 1646. jahr</date> etc. haben sich
+                        die strickhischen gerhaben, <persName ref="../lists/personen.xml#p_CSt"
+                            >Christan Stärchl</persName> am Starchl lechen, und <persName
+                            ref="../lists/personen.xml#p_HaMo">Hanns Moser</persName> am Khössler
+                        guett am Fastenperg, auf begehrn und starckhes anhalten derer hochwüerdten
+                        und gnaden, <persName ref="../lists/personen.xml#p_AW">herrn doctor Albertn
+                            Widmans, <roleName>pfahr und khürchherrn zu Haus und Schläd-
+                                ming</roleName> etc.</persName> erbodten, und ime in namben derer
+                        princi- pälles sovil erkh<unclear resp="#VD" reason="faded">l</unclear>ärt
+                        und zuegef<unclear resp="#VD" reason="faded">ü</unclear>gt, das gemelt- er
+                            <rs ref="../lists/personen.xml#p_AW">herr pfahrer zue pfarhoff auf
+                            Haus</rs>, wie vor alter sein notturfft in dieser bemelten <placeName
+                            ref="../lists/orte.xml#o_NiP">almb Neidegg im Preinegg</placeName> etc.
+                        wie vorhero beschechen, un- geirrter und unperturbierter haben sollen, und
+                        ohne sein vorwissen khainer macht haben, aufzu- kheren, oder aufzutreiben,
+                        vill weniger haimb- licher weiß abzuägen, zu deme solle er noch das halbe
+                        wißl darzue zugebrauchen haben, im fahl ain grobes schne oder regen wäter
+                        einfallen solle, das er zu seinem vich auch khan ain fuetter haben, so
+                        wollen auch i<supplied resp="#VD" reason="damage">m ob</supplied>ern und
+                        undtern schermb der undterstöllung. <supplied resp="#VD" reason="damage"
+                            >W</supplied>os aber an füetterey überig verbleiben thuet <supplied
+                            resp="#VD" reason="damage">w</supplied>enig oder vill, das solle dem
+                        ordentlichen besüzer und aigenthumber der <placeName
+                            ref="../lists/orte.xml#o_NiP">almb Neidägg</placeName> verbleiben,
+                        dasselbige aintwed<ex>er</ex>s aufzufüettern oder werkh zu füehren. Im
+                        überigen solle es wie vor alters im fridt- und ainigkhait gegen dem
+                        gebürlichen albzünß wie vorhero beschehen gehalten werdten, welches auch die
+                        wittib als jezige besüzerin der almb Neidägg, mit mundt und handt, zuegesagt
+                        und versprochen hat. Actum ut supra.</p>
+                </div>
+                <pb xml:id="d103" n="2"/>
+                <div>
+                    <ab resp="#VI2"><date when="1946-06-19">19. VI. 1646</date></ab>
+                    <ab resp="#VI1">1646</ab>
+                    <ab resp="">Extract Aus der <persName ref="../lists/personen.xml#p_HZ">herrn
+                                Zach<unclear resp="#VD" reason="faded"><gap unit="char" quantity="4"
+                                /></unclear></persName> prothocoll zu <placeName
+                            ref="../lists/orte.xml#o_Schl">S<unclear resp="#VD" reason="faded"
+                                >ch</unclear>läd<unclear resp="#VD" reason="faded"
+                            >ming</unclear></placeName> ainer abhandlung we<unclear resp="#VD"
+                            reason="faded">gen</unclear> der Str<unclear resp="#VD" reason="faded"
+                            >ick</unclear>h almb bet<unclear resp="#VD" reason="faded"
+                            >reffend</unclear>
+                        <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"
+                            /></unclear>
+                        <placeName ref="../lists/orte.xml#o_NiP">Naidegg</placeName></ab>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

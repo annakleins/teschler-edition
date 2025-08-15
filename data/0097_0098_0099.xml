@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weisung, das Kloster Rottenmann zu visitieren inkl. Delegation, 4. Februar 1647</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1647-02-04"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_GvTuH">Guidobald <roleName>Graf von
+                            Thun</roleName></persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1647-02-04"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                    <date when="1647-03-07"/>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d97" n="1"/>
+                <div>
+                    <ab resp="#VI1"><placeName ref="../lists/orte.xml#o_Sbg"
+                            >Salzburg</placeName>,<date when="1647-02-04"> 4. II. 1647</date></ab>
+                    <ab resp="#VI1">accepi <date when="1647-03-07">7. martii 1647</date> Concernit
+                            visita<ex>tion</ex>e<ex>m</ex> in temporalib<ex>us</ex>
+                        <orgName ref="../lists/org.xml#org_KlRo">monasterii in Rottenman</orgName>
+                        etc.</ab>
+                    <ab resp="#VI1"><date when="1647">1647</date></ab>
+                </div>
+                <div>
+                    <div>
+                        <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl
+                                    und hochgelehrten un- serm besonders lieben rahtsfreundt Al-
+                                    berto Widmann s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    doctori und <roleName>pfarrherrn zue
+                                Hauß</roleName></persName></salute></opener>
+                    </div>
+                    <pb n="2"/>
+                    <div>
+                        <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                        >hochfürst<ex>lichen</ex> salzb<ex>urgischen</ex>
+                                    consistorii zu denen geist<ex>lichen</ex> sachen verordnete
+                                    praesident und rähten etc.</orgName></byline></opener>
+                        <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <persName
+                                ref="../lists/personen.xml#p_AW">ehrwurdig edl und hochgelehrter,
+                                besonders lieber rahtsfreundt.</persName> Demnach in jungst von
+                            hieauß beym <orgName ref="../lists/org.xml#org_KlRo">closter
+                                Rotenman</orgName> vorkhert<ex>en</ex> visitation, der <rs
+                                ref="../lists/personen.xml#p_PzR">probst</rs> in temporalibus
+                            visitirn zu lassen sich gewideret, also haben ihre
+                                hochfürst<ex>lichen</ex> g<ex>naden</ex> unser g<ex>nädig</ex>ister
+                            fürst und herr alhir etc. etc. auf unsre deroselben hierüber be-
+                            schechne und<ex>er</ex>thenigiste relation g<ex>nädig</ex>ist bevolchen,
+                                d<ex>aß</ex> ihr in selbem closter von neuem ain temporal visitation
+                                vornem<ex>m</ex>en, und im fahl der <rs
+                                ref="../lists/personen.xml#p_PzR">probst</rs> wid<ex>er</ex> bessers
+                            verhoffen noch nit ein- willig<ex>en</ex> wolte, denselben per censuras
+                            darzue compellirn, und die execution umbstendtlich berichten sollet, so
+                            wür euch zur nachricht, und damit ihr solch seiner
+                                hochfürst<ex>lichen</ex> g<ex>naden</ex> g<ex>nädig</ex>isten
+                            intention aufs böldist nachkhomen möget, hie- mit bedeiten, und in
+                            höchsternant ihrer hochfürst<ex>lichen</ex> g<ex>naden</ex> namen eüch
+                            hierzue, in crafft dies volligen gwalt geben haben wöllen. Verbleiben
+                            eüch annebens mit fr<ex>eundlichstem</ex> guetem willen
+                            wolbeygethan.</p>
+                        <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                    >Salzb<ex>urg</ex></placeName> den <date when="1647-02-04">4.
+                                        febr<ex>uari</ex> 1647</date></dateline>
+                            <signed><persName ref="../lists/personen.xml#p_GvTuH">G<unclear
+                                        resp="#VD" reason="faded">uido</unclear>baldt Graff <unclear
+                                        resp="#VD" reason="faded">von
+                                Thun</unclear></persName></signed></closer>
+                    </div>
+                </div>
+                <pb xml:id="d99" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>
