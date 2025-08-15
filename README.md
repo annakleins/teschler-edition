@@ -23,7 +23,7 @@ Die ODD-Datei und die Listen-Dateien (Orte, Personen, Organisationen) sowie die 
   - `data.sch`: enthält Schematron-Regeln für die kodierten Schriftstücke in `data/`.
   - `lists.sch`: enthält Schematron-Regeln für die ENtitätslisten in `lists/`.
 - `wp/` enthält für das geplante User Interface:
-  - `img/`: Digitalisate der Handschriften als png-Dateien
+  - `img/`: Digitalisate der Handschriften als png-Dateien (hier zwei Bilder zu Präsentationszwecken enthalten)
   - `output-html/`: Auswahl an durch XSLT generierte HTML-Seiten für eine statische Präsentation
   - `teschler.css`: Stylesheet
   
