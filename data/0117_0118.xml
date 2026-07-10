@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Übermittlung eines päpstlichen Dokumentes zu einem besonderem
+                    Anlass ("Jubiläum"?), 1. Mai 1639</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1639-05-01"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christoph Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1639-05-01"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d117" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 1. V. 1639</ab>
+                    <ab resp="#VI1">Jubilaeu<ex>m</ex> 1639</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edl
+                                und hochgelehrten unserm besonders lieben rathsfreündt Alberto
+                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    d<ex>octo</ex>ri und pfarherrn zue
+                        Hauß</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>liche</ex> salzb<ex>u</ex>rg<ex>ische</ex>
+                                consistorii zu denen geist<ex>lichen</ex> sachen verord- nete
+                                praesident und rathe etc.</orgName></byline></opener>
+                    <p>Unsern grues und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehr- wurdiger edl und hochgelehrter
+                            beson- ders lieber rathsfreundt etc.</rs></p>
+                    <p>Hirbey empfahrt ihr ain sumarischen <rs ref="">extract</rs> des von der <rs
+                            ref="../lists/personen.xml#p_UVIII">yezt regirnnden päpst<ex>lichen</ex>
+                                hey<ex>ligkeit</ex> unserm aller gnedigisten herrn</rs> in
+                        neulichkhait erthailten, und alhero geschikhten algemainen jubilei mit disem
+                        genessenen bevelch das ihr eur seelsorg anverthrauten undter- thanen solchen
+                            theur<ex>e</ex>n und werthen gnadenschaz mit mehrem verkhündet auch die
+                        verfiegung thüet das sy sich dessen uf vorherobestimbte zeit vähig und
+                        thailhafftig machen.</p>
+                    <closer>Und wür sein euch darbey mit fr<ex>eundlichem</ex> guetem willen
+                        genaigt. <dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                >Salzburg</placeName> den <date when="1638-05-01">1. maii
+                                    a<ex>nno</ex> 1639</date></dateline>
+                        <persName ref="../lists/personen.xml#p_CS">Christophorus Schrepf<unclear
+                                resp="#VD"><gap unit="char" quantity="3"
+                        /></unclear></persName></closer>
+                </div>
+                <pb xml:id="d118" n="3"/>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Verlassenschaft nach Rupert Molitoris: Vorwurf der Veruntreuung
+                    gegen W. Schubhardt, 9. Juli 1635</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1635-07-09"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_hvB"><unclear resp="#VD"><gap unit="char"
+                                quantity="4"/></unclear>had von Bellmond</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1635-07-09"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target=""/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d104" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 9. VII. 1635</ab>
+                    <ab resp="#VI1">Verlassenschafft h<ex>errn</ex> Ruep<ex>ert</ex> Molitoris
+                        dechandt zu Werf<ex>e</ex>n 1635</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edel
+                                und hochgelerten unserm besonders lieben rathsfreund Alberto Widman
+                                der hey<ex>ligen</ex> schrifft doctorn und pfarrherrn zue Hauß
+                                etc.</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den geistlichen
+                                sachen verord- nete praesident und räthe
+                        etc.</orgName></byline></opener>
+                    <p>Unsern grueß und freundtlich dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwür- dig edl und hochgelehrter
+                            besonders lieber rathsfreundt</rs>. Waß an unß ihr wegen beeden
+                        verlassenschafft deß abgeleibten <rs ref="../lists/personen.xml#p_RM"
+                            >dechant und pfarrhern zue <placeName ref="../lists/orte.xml#o_Werfen"
+                                >Werffen</placeName>
+                            <persName>Ruperti Molitoris</persName></rs> dan seines gewesten
+                        Cooperatorn <persName ref="../lists/personen.xml#p_Wi">Wolfgangi <unclear
+                                resp="#VD"><gap unit="char" quantity="2"
+                            /></unclear>ichers</persName> mit mehrern berichtlich angefuegt, haben
+                        wir auß <rs ref="">eur<ex>e</ex>n bericht und beylagen</rs> in
+                            gnad<ex>en</ex> umbstendigklich vernom<ex>m</ex>en, so dan sich
+                            und<ex>er</ex> andern sovil befündet, daß der geweste <rs
+                            ref="../lists/personen.xml#p_WS">cooperator alda Wolfgangns
+                            Schubhardt</rs> alß obe derselbe thails parschafft und and<ex>er</ex>s
+                        zeit vorgangner infections auß d<ex>er</ex> verlassenschafft ihme
+                        appropriiert, und von demen amonirt habe, bey d<ex>er</ex> gemain alda etwas
+                        hoch be- schraidt, und nit geringer indicia wid<ex>er</ex> ihme verhanden,
+                        alß welln wir vorige unsere commission hiemit nochmalen erstreckht, und euch
+                        in gnaden aufgetragen haben, daß ihr ihne ermelten <persName
+                            ref="../lists/personen.xml#p_WS">Schubhardt</persName> auf einen
+                        gewissen tag vor euch erfordert, alß dan uber die wid<ex>er</ex> ihne
+                            einkhom<ex>m</ex>ene indicia und andres so euch diser sachen halber be-
+                        wusst, ernstlich, auch sub fide sacerdota- li vel iuramento examiniret, und
+                            zuemal<ex>e</ex>n <pb xml:id="d105" n="3"/> er selbsten nit in abredt,
+                        daß er auß dem tisch in der obern stuben 65fl an gelt zue sich
+                            genom<ex>m</ex>en, ihme die würckliche erstattung derselben alsobalden
+                        auferladet, und solche in die andern verlassenschafft deß <rs
+                            ref="../lists/personen.xml#p_RM">dechant<ex>e</ex>n</rs> ein werffet, in
+                        mitelst aber ihne mit seinen gesuechten praetensionen zur gedult weiset.
+                        Sovil dan hingegen deß <rs ref="">yezigen dechanten</rs> gesezte
+                        praetensiones be- langt, lassen wie in gnad<ex>e</ex>n geschechen,
+                            d<ex>aß</ex> die jenige 13fl der vorhin gewesten köchin od<ex>er</ex>
+                        dienstmagt passiert, hinentgegen aber die 5fl vor ihne <rs
+                            ref="../lists/personen.xml#p_WS">gewesten vicario Wolffgang<ex>e</ex>n
+                            Schubhart</rs> so durch ihne <rs ref="">yezigen dechanten</rs> geraicht
+                        worden außgesezt, wie nit we- niger wegen d<ex>er</ex> jenigen 30fl so er
+                            weg<ex>e</ex>n paw- stöll und location deß <rs ref="">guets
+                            Seelperg</rs> bey der verlassenschafft zusuechen vermaint, laut eurs
+                        brichts und guetachtens zu ruckh gewis<ex>e</ex>n werde, und obwolen ihr nit
+                        vermaint d<ex>aß</ex> ihme <rs>yezigen dechant</rs> wegen d<ex>er</ex>
+                        jenigen expens und außgaben, so in expurgierung deß <rs ref="">dechants
+                            hof</rs> und and<ex>er</ex> weits erloffen, davon in <rs ref="">eurn
+                            bericht</rs> l<ex>oco</ex> c<ex>itato</ex> sub n<ex>ummero</ex> 3
+                        meldung beschicht, ein satisfaction ge- schechen solte, zuemal<ex>e</ex>n
+                        wir aber befünden, daß solche uncosten thails auch zu guettem d<ex>er</ex>
+                        ver- lassenschafft angewendt worden wellen wir hiemit in g<ex>naden</ex>
+                        verstattet haben, daß die helffte solch seiner praetensionen ihme dechanten
+                            <pb n="4"/> erfolgt werde. Damit aber die creditores ihrer ansprachen
+                        einmal contentirt und mit angeregten verlassenschafft ein richtigkheit
+                        gemacht werde, werdet ihr euch uneinstellig nach <rs
+                            ref="../lists/orte.xml#o_Werfen">Werffen</rs> begeben, und auf er-
+                            ford<ex>er</ex>ung d<ex>er</ex> creditorn daß verhandene getraidt
+                            alsobald<ex>e</ex>n, die noch übrige verlassenschafft aber mobilia und
+                            and<ex>er</ex>es (ausser der büecher, so von hiesigen buechführer uf
+                        200fl gewürdiget, und von den <rs ref="../lists/personen.xml#p_KzR">pp
+                            capucinis zue Radtstatt</rs> umb die pare bezahlung begert werden also
+                        damit noch ein kleine zeit in zuhalten) mit nechten alß es möglich zu gelt
+                        machen und sy creditores alß- dan ihrer billichmessigen auforderungen
+                        enrichten od<ex>er</ex> in mangl der parschafft die mobilia loco solutionis
+                        erfolgen, nit weniger auch <rs ref="../lists/personen.xml#p_RM">dem
+                            verstorbnen dechant</rs> seel<ex>ig</ex> einen anniversariu<ex>m</ex>
+                        gegen 100fl capital ( so ihr in- hendig zuhalten) alda stifften und den
+                            ub<ex>er</ex>rest alßdan unß alhero zukhom<ex>m</ex>en lassen, hingegen
+                        auch wegen der je- nigen zöhrungs uncosten, und andern, so über ihne
+                            <persName ref="../lists/personen.xml#p_WS">Schub- hardt</persName> und
+                        den <rs ref="../lists/personen.xml#p_TS">hernach gefolgten cooperatorn alda
+                            Thobian Schirmer</rs> erloffen, wie auch weg<ex>en</ex> deß rati
+                        temporis, welches wir zwar nach euren guetachten bey den 150fl
+                            angschlag<ex>en</ex> verbleiben lassen darein ermelte uncosten
+                            werd<ex>e</ex>n müessen bezalt werden unser weiter verordnung erwartten,
+                        was dan auch leztlichen die verlassenschafft deß <rs
+                            ref="../lists/personen.xml#p_Wi">verstorbnen coopera- torn
+                                <persName>Wolfgangi <ex>..</ex>ichers</persName></rs> belangt,
+                        zuemalen sich befündet d<ex>aß</ex> die schulden auf 152fl daß
+                            vermög<ex>en</ex> aber ausser denen mobilien 292fl 21kr sich erstreckhe,
+                        ist im gleichen unser g<ex>naden</ex> bevelch, d<ex>aß</ex> ihr hiervon die
+                        verhandene creditores abrichtet und waß noch übrig, weß alh<ex>er</ex>o zum
+                        officio, seinen nechst befreundten anzuhendigen ub<ex>er</ex>sendet, auch
+                        dieser eur execution halb<ex>er</ex>
+                        <rs ref="">eurn bericht und verschlossen deposition</rs> obermelten
+                            <persName ref="../lists/personen.xml#p_WS">Wolfgang Schub-
+                            harts</persName> mit nechsten erfolgen lasset.</p>
+                    <closer>Und wir verbleiben euch
+                        beynebens mit fr<ex>eundlichstem</ex> guettem willen wolbeygethan.
+                    <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                            den <date when="1635-07-09">9. julii 1635</date>.</dateline>
+                        <persName ref="../lists/personen.xml#p_hvB"><unclear resp="#VD"><gap
+                                    unit="char" quantity="4"/></unclear>had v<ex>on</ex>
+                            Bellmond</persName></closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

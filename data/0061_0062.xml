@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Vorschrift zur Feier des Festes der hl. Anna am 26.7., 6. Juni
+                    1639</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1639-06-06"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christoph Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1639-06-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d61" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 6. VI. 1639</ab>
+                    <ab resp="#VI1">publicatu<ex>m</ex> die <date>3 julii</date> die <unclear resp="#VD" reason="illegible"><gap unit="char" quantity="3"/> <gap unit="char" quantity="3"/></unclear>
+                            festu<ex>m</ex> S<ex>anctae</ex> Annae zufeyrn 1639</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edl
+                                und hochgelehrten unserm besonders lieben rathsfreundt Alber- to
+                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    d<ex>octo</ex>ri und pfarherrn zue
+                        Hauß</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
+                                consistorii zue denen geist<ex>lichen</ex> sachen verord- nete
+                                praesident und räthe etc.</orgName></byline></opener>
+                    <p>Unsern grueß und fr<ex>eund</ex>l<ex>ichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehr- würdiger edl und hochgelehrter be-
+                            sonders lieber rathsfreundt etc.</rs></p>
+                    <p>Demnach <persName ref="../lists/personen.xml#p_GXV">die in got ruehende
+                                päpst<ex>liche</ex> hey<ex>ligkeit</ex> Gregorius dits namens der
+                            fünfzech- ende</persName> hochseeliger gedechtnus ver- mäg ihro
+                        außgangenen päpst<ex>lichen</ex> con- stitution den <date when="1639-07-26"
+                            >tag der heilligen Anna</date> alß gebererin und mueter der
+                        unbefleckhten himelkhönigin junckh- frau Maria zuegleich anderen fest- und
+                        feyertagen fürohin in der ganzen christenhait feyerlich anzuestellen und
+                        zuehalten g<ex>nädig</ex>li<ex>ch</ex>st bevolchen, ihre
+                            hochfürst<ex>liche</ex> gn<ex>aden</ex> auch unser
+                            g<ex>nädig</ex>li<ex>ch</ex>ster fürst und herr zue Salzburg solch
+                            päpst<ex>liche</ex> verordnung (davon unlengst sie beglaubte copias
+                        empfangen) in sein gebürende volziechung zue- bringen g<ex>nädig</ex>ist
+                        entschlossen. Alß wür- det euch in gnaden hiemit aufge- tragen, daß ihr
+                        fürdershin jahrlichen und yedes jahr besonder solches fest S<ex>anc</ex>tae
+                        Annae, welches yederzeit <add place="below">ainfält</add> uf den <pb
+                            xml:id="d62" n="3"/> 26. julii, in denen euch anverthraut<ex>e</ex>n
+                            khirch<ex>e</ex>n feyerlich haltet, dan auch d<ex>aß</ex> ihr den sontag
+                        zuvor solchen festag, wie an- dere sonst in der wochen fallende von der
+                        canzl verkhündet und d<ex>as</ex> volckh zum feyr<ex>e</ex>n, und
+                            fleissig<ex>e</ex>n khirch- gang verbündet, damit aber dem
+                            gemain<ex>e</ex>n burger, handtwerch- und paursman durch einstellung
+                            dergleich<ex>e</ex>n neuerlich<ex>e</ex>n festagen ihr zeitliche nahr-
+                        ung umb sovill minder geschmelert werde, hab<ex>e</ex>n mehrhöchstgedacht
+                        ihre hochfürst<ex>liche</ex> gn<ex>aden</ex> dahin
+                            g<ex>nädig</ex>li<ex>ch</ex>st sich resolvirt daß beede tag conversionis
+                            S<ex>anc</ex>ti Pauli wie auch der heilligen martyrer Vin- centii und
+                        Anastasii (zum fall dieselbn bißhero bey euch feyerlich gehalten worden)
+                        fürohin zwar in d<ex>er</ex> kirch<ex>e</ex>n vor- wie auch nachmitag yedoch
+                        allain per modum devotionis, nit aber sub peccato feyerlich celebrirt, und
+                        solches der ge- main yeder<ex>e</ex>n sontag zuvor nach- richt willen
+                        verkhündet werde in massen wür dan auch, damit yeder menigkhlich umb sovill
+                        mehr dessen wissenschafft trage, solche <pb n="4"/> beede täg in
+                            den<ex>e</ex>n calendariis mit ain<ex>e</ex>m schwarz<ex>e</ex>n crenzl
+                            verzaichn<ex>e</ex>n lassen.</p>
+                    <closer>Hieran beschicht ihrer hochf<ex>ü</ex>r<ex>stliche</ex> gn<ex>aden</ex>
+                            g<ex>nädig</ex>li<ex>ch</ex>ster will und mainung und wür sein euch mit
+                            fr<ex>eundlichstem</ex> guetem will<ex>e</ex>n beygethan.
+                                <dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                >Salzburg</placeName> den <date when="1639-06-06">6. junii
+                                1639</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_CS">Christophorus
+                                    Schrepf<unclear resp="#VD"><gap unit="char" quantity="3"
+                                    /></unclear></persName></signed></closer>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

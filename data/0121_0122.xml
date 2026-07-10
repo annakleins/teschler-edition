@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Verbot des Besuches von Badehäusern an Feiertagen, weil dadurch der Gottestdienst versäumt werde, 28. Mai 1638</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1638-05-28"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                    Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <persName ref="../lists/personen.xml#p_CS">Christopherus Schrepf</persName>
+                    <date when="1638-05-28"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                    <date when="1638-06-01"></date>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 28. V. 1638</ab>
+                    <ab resp="#VI1">ba<unclear resp="#VD" reason="damage"><gap unit="char" quantity="8"/></unclear> fe<supplied resp="#VD">y</supplied>rtag<ex>e</ex>n
+                        al<unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"/> <gap unit="char" quantity="2"/></unclear>öb<unclear resp="#VD" reason="damage"><gap unit="char" quantity="2"/></unclear> 16<supplied resp="#VD">3</supplied>8</ab>
+                    <ab resp="#VI1">
+                        ratione balneorum diebus
+                        <unclear resp="#VD"><gap unit="char" quantity="5"/></unclear> accepi die <date when="1638-06-01">1a
+                        junii 1638</date>
+                    </ab>
+                    <ab resp="#VI1">
+                        die <date when="1638-08-28">28 aug<ex>us</ex>ti</date> <unclear resp="#VD"><gap unit="char" quantity="2"/></unclear> <persName ref="../lists/personen.xml#p_LM">Ludowig
+                            Mosingl</persName> balneum <unclear resp="#VD"><gap unit="char" quantity="4"/></unclear>
+                        <unclear resp="#VD"><gap unit="char" quantity="5"/></unclear> in festo S<ex>ancti</ex> Bartholo-
+                        mai <unclear resp="#VD"><gap unit="char" quantity="2"/> <gap unit="char" quantity="4"/></unclear> qua die
+                        plo<unclear resp="#VD"><gap unit="char" quantity="2"/></unclear> in temporibus <unclear resp="#VD"><gap unit="char" quantity="8"/></unclear>
+                        <unclear resp="#VD"><gap unit="word" quantity="3"/></unclear> sebastian
+                        martyris <unclear resp="#VD"><gap unit="word" quantity="3"/></unclear>
+                            <unclear resp="#VD"><gap unit="char" quantity="2"/></unclear> cum iam dudu<ex>m</ex> <unclear resp="#VD"><gap unit="char" quantity="3"/></unclear>
+                                <unclear resp="#VD"><gap unit="word" quantity="2"/></unclear> debito
+                                    mo<ex>do</ex> <unclear resp="#VD"><gap unit="char" quantity="5"/></unclear> et sub
+                        gravissima poena
+                        vigore hui<ex>us</ex> <unclear resp="#VD"><gap unit="char" quantity="4"/></unclear>
+                            <unclear resp="#VD"><gap unit="word" quantity="2"/></unclear> posterum
+                                diem a <unclear resp="#VD"><gap unit="char" quantity="6"/></unclear>
+                        abstineat etc.
+                    </ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edel und hochgelerten
+                        unserm besonders lieben rathsfreundt
+                        Alberto Widman s<ex>ancti</ex>s<ex>simae</ex> t<ex>heologiae</ex> d<ex>octo</ex>ri und pfarr-
+                        herrn zu Hauß etc.</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg">hochf<ex>ü</ex>r<ex>stlichen</ex> salzb<ex>u</ex>r<ex>gischen</ex> consistorii
+                        zu den<ex>en</ex> geist<ex>lichen</ex> sachen verornete
+                        praesident und räthe etc.</orgName></byline></opener>
+                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs ref="../lists/personen.xml#p_AW">ehrwürdiger
+                    edl und hochgelerter besond<ex>er</ex>s lieber rathfreindt etc.</rs></p>
+                    <p>Wür haten auß <rs ref="">eur<ex>e</ex>m bericht</rs> vernom<ex>me</ex>n, waß biß-
+                    hero und<ex>er</ex> anver<ex>tr</ex>auten eur<ex>e</ex>n pfarrkhindern für
+                    ein müß gebrauch eingeschlichen in deme sie auch
+                    an denen von d<ex>er</ex> christlichen kirchen gebottenen
+                    fest- und feyrtägen, die offentliche päder
+                    zubesuechen gepflogen und dardurch die gotts-
+                    dienst verabse<ex>um</ex>bt worden, damit nun disem
+                    unwesen remedirt und abgeholffen werde, ist
+                    hiemit unser bevelch, daß ihr d<ex>er</ex>gleichen unpassier-
+                    liche müßgebreuch hinfüro weiters nit gedultet,
+                    sondern dieselbn mit assistenz und hilff weltlich<ex>er</ex>
+                    obrigkheit da es die nott erfordert genzlich<ex>e</ex>n
+                    abstellet.</p>
+                    <closer>Und wir sein euch beneb<ex>e</ex>n mit fr<ex>eundlichem</ex>
+                    guettem willen wolbeygethan. <dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date when="1638-05-26">26. May 1638</date></dateline>
+                        <signed>
+                            <persName ref="../lists/personen.xml#p_CS">Christophor<ex>us</ex>
+                                Schrepf<unclear resp="#VD"><gap unit="char" quantity="3"/></unclear></persName>
+                        </signed></closer>
+                </div>
+                <pb xml:id="d122" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>
+

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Nachlass des Dechanten von Werfen; Verbleib zweier Kelche und
+                    Bewandtnis mit Kirchenfahnen, 5. Oktober 1635</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1635-10-05"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1635-10-05"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d65" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 5. X. 1635</ab>
+                    <ab resp="#VI1">Dechands zu Werffen verlassenschafft</ab>
+                    <ab resp="#VI1">1635</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edel
+                                und hochgelerten unserm besonders lieben rathsfreundt Al- berto
+                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> doctori
+                                und pfarr- hern zue Hauß etc.</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochf<ex>ü</ex>r<ex>stlichen</ex>
+                                    salzb<ex>u</ex>r<ex>gischen</ex> consistorii zu den
+                                    geist<ex>lichen</ex> sachen verordnete praesident und räthe
+                                etc.</orgName></byline></opener>
+                    <p>Unsern grueß und fr<ex>undlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdig<ex>er</ex> edl und
+                            hochgelerter besonders lieber raths freundt etc.</rs> Auß
+                        hiebeygefüegten außziglen habt ihr zusehen, welche creditores vor der
+                        verlassenschafft deß verstorbnen <rs ref="../lists/personen.xml#p_RM">dech-
+                            anten zu Werffen <persName>Ruperti Molitoris</persName></rs>, sich unzt
+                        dato noch unbezalter befünden, werdet dem- nach auf mitel
+                        gedenckh<ex>e</ex>n, daß sy ihrer anfor- derung entrichtet, und daß gelt unß
+                        alhero über- schickht werde, und zuemal<ex>e</ex>n wir auch
+                        vernom<ex>m</ex>en waß es mit den bewusten 2 kelchen und dar- von
+                            bestelt<ex>e</ex>n kirchenfahnen für ein beschaffenheit habe yedoch
+                        darbey noch in etwas difficultier<ex>e</ex>n alß sein wir dessen, wie hoch
+                        die kelch dem goldt- schmidt verkhaufft worden, und waß zu bestel- lung deß
+                        kirchenfahnen uferlassen<ex>?</ex> einer ord- entlichen specification
+                        gewertig.</p>
+                    <closer>Sein euch beneben mit fr<ex>eundlichstem</ex> guettem willen wol
+                        beygethan. <dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                >Salzburg</placeName> den <date when="1635-12-05">5.
+                                <ex>decem</ex>bris 1635</date></dateline></closer>
+                </div>
+                <pb xml:id="d66" n="2"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

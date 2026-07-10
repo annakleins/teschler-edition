@@ -50,7 +50,7 @@
                     <date when="1642-11-17"/>
                 </correspAction>
                 <correspAction type="received">
-                    <persName ref="../lists/personen.xml#p_JCvL">Johann Christoph von Liechtenstein</persName>
+                    <persName ref="../lists/personen.xml#p_JCL">Johann Christoph Bischof zu Chiemsee</persName>
                     <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
                     <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                 </correspAction>
@@ -167,7 +167,7 @@
                 </closer>
                 <postscript>
                     <label>Überscherifft etc.</label>
-                    <p>Dem <persName ref="..lists/personen.xml#p_JCL">hochw<ex>ürdigen</ex>
+                    <p>Dem <persName ref="../lists/personen.xml#p_JCL">hochw<ex>ürdigen</ex>
                                 fürst<ex>e</ex>n und herrn herrn Joanni Christophero
                                 bischov<ex>e</ex>n zu Chiembse etc.</persName> auch <rs
                             ref="../lists/org.xml#org_KSbg">deme hochw<ex>ürdigen</ex> edlen, und

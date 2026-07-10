@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Weisung zur Anschaffung von Proprien und Calendarien, 10. Oktober 1636</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1636-10-10"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <persName ref="../lists/personen.xml#p_HS">Hieronymus Scherisch</persName>
+                    <date when="1636-10-10"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d123" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 10. X. 1636</ab>
+                    <ab resp="#VI1">1636</ab>
+                    <ab resp="#VI1">Propria et Calendaria betr<ex>effend</ex>
+                        anzuschaff<ex>e</ex>n</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdigen edl
+                                und hochgelehrten unserm besonders lieben rathsfreundt Alberto
+                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> doctori
+                                und pfarherrn zue Hauß etc.</persName></salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
+                                consistorii zue den geistlich<ex>e</ex>n sach<ex>e</ex>n verord-
+                                nete praesident und rathe etc.</orgName></byline></opener>
+                    <p>Unsern grueß und fr<ex>eundlichsten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwurdiger edl und hochgelehrter
+                            besonders lieber rathsfreundt etc.</rs></p>
+                    <p>Demnach unß vorkom<ex>m</ex>en, daß bey thails priest- erschafft diises
+                        erzstiffts sowol an lateinisch<ex>e</ex>n calendariis alß propriis sanctorum
+                        ain zeit hero, ain abgang vermerkht worden, diser nun zue
+                        remedir<ex>e</ex>n, ist unser an euch hiemit g<ex>nädigisti</ex>ger bevelch,
+                        fahls bey und<ex>er</ex>hab- ende, eur<ex>e</ex>m clero hierund<ex>er</ex>
+                        ain mangel unß ihr, waß dermall<ex>e</ex>n euch an propriis sanctorum abgehe
+                        und wievill ihr vor gedacht<ex>e</ex>m eur<ex>e</ex>m clerum lateinische
+                        calen- daria jahrlich<ex>e</ex>n vonneth<ex>e</ex>n habt, ain specifi- cirte
+                        designation zuekhom<ex>me</ex>n lasset und volgendt umb verhelffung
+                            derselb<ex>e</ex>n euch gleichwol bey unser<ex>e</ex>m officio
+                        anmeldet</p>
+                    <closer>volziecht hieran unser<ex>e</ex>n will und main- ung und wür sein euch
+                            beneb<ex>e</ex>n mit fr<ex>eundlichem</ex> guet<ex>e</ex>n
+                            will<ex>e</ex>n genaigt. <dateline><placeName
+                                ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date
+                                when="1636-10-10">10. octobris a<ex>nno</ex> 1636</date></dateline>
+                        <persName ref="../lists/personen.xml#p_HS">Hieronymus
+                        Scherisch</persName></closer>
+                </div>
+                <pb xml:id="d124" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

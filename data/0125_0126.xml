@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Ersuchen um geistliche Bittübungen wegen des Krieges, 16. April 1635</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1635-04-16"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <persName ref="../lists/personen.xml#p_JCL">Johann Christoph Bischof zu
+                        Chiemsee</persName>
+                    <date when="1635-04-16"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d125" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg 16. IV. 1635</ab>
+                    <ab resp="#VI1">accepi <date when="1638-05-10">10. maii 1638</date>
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="2"/></unclear>
+                        3. maii sublicat <unclear resp="#VD" reason="faded"><gap unit="word"
+                                quantity="2"/></unclear> cu<ex>m</ex> ha<unclear resp="#VD"><gap
+                                unit="char" quantity="2"/></unclear>
+                        <unclear resp="#VD" reason="damage"><gap unit="word" quantity="2"
+                            /></unclear></ab>
+                    <ab resp="#VI1">Andacht<ex>e</ex>n wegen des kriegs 1635</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edl und
+                                hochgelerthen unserm besonders lieben rathsfreundt Alberto Widman
+                                    s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex>
+                                    d<ex>octo</ex>ri und pfarrern zue
+                        Hauß</persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg"
+                                    >hochfürst<ex>lichen</ex> salzb<ex>u</ex>r<ex>gischen</ex>
+                                consistorii zue denen geistlichen sachen verordnete prasdident und
+                                räthe</orgName>.</byline></opener>
+                    <p>Unsern grueß und fr<ex>eundlichisten</ex> dienst zuvor <rs
+                            ref="../lists/personen.xml#p_AW">ehrwürdig edl und hochgelerter
+                            besonders lieber rathsfreundt</rs>. Es haben die <rs ref="p_KF2"
+                            >jeztregierende röm<ex>ische</ex> khay<ex>serliche</ex>
+                                m<ex>ayestät</ex> unsre aller- gnedigister herr</rs>, von dem <rs
+                            ref="../lists/personen.xml#p_PL">hochwürdigisten unserm
+                                g<ex>nädig</ex>ist<ex>e</ex>n fürst<ex>e</ex>n und herrn zu
+                            Salzburg</rs> unlangst allerg<ex>nädig</ex>ist begehrt ob höchstgedachte
+                        ihre <rs ref="#">hochfürst<ex>liche</ex> g<ex>naden</ex></rs> zu abwendung
+                        des gerecht<ex>e</ex>n zorn und verhengten straffen gottes mit denen <rs
+                            ref="../lists/orte.xml#HRR">das heilige römische reich unseres geliebten
+                            vaterlandt teütscher nation</rs> auch dero zuegethan ständt und
+                            underthan<ex>e</ex>n durch die nunmehr in die <rs ref="#">sibenzächen
+                            jährig landtsverderbliche krieg</rs> und bluetsvergiessung<ex>e</ex>n
+                        ganz väterlich haimbgesuecht worden, zuegleich andern in allerhöchstermelten
+                            khay<ex>serlichen</ex> m<ex>ayestät</ex> khonigreich und land<ex>e</ex>n
+                        begriffenen erz- und bischov<ex>e</ex>n <ex>.</ex>nt wenig<ex>er</ex> in
+                        dero anverthrauten <rs ref="../lists/orte.xml#o_ESSbg">erzstiffte
+                            Salzburg</rs> gewisse bettäge und betstundn auch andere catholisch
+                        hailsambe christliche übungen den som<ex>m</ex>er uber anzustellen verordnen
+                        wolten. So dann obhöchstgedachte ihre hochfürst<ex>liche</ex>
+                            g<ex>naden</ex> hierzue ohne das vorderist genaigt sein, und hierauf in
+                        dero <placeName ref="../lists/orte.xml#o_Sbg">haubt- statt
+                            Salzburg</placeName> alberaith die verfuegung gethan zu obbesagtem zill
+                        und ende gwisse absonderliche gemaine <ex>g</ex>ebet, processiones und
+                        gottesdienst anzustellen und zuhalten alß ist in deroselb<ex>e</ex>n namen
+                        unser hiemit an euch g<ex>nädiglich</ex>er bevelch, d<ex>aß</ex> ihr nicht
+                        minder in ewrer pfar und seelsorg <pb xml:id="d126" n="3"/> gleichmessige
+                        procession gemaine gebet und sond<ex>er</ex>bare gottsdienst fals will nach
+                        gelegenchait dises orths füeglich geschehen khan, nit allain unverzogentlich
+                        vor- nembet sonder auch damit disen angehennd<ex>en</ex> som<ex>m</ex>er
+                        continuirt ewer undergebene pfarkhinder und schäf- lein zu vleissiger
+                        beywohnug derselb<ex>e</ex>n, und andern geistlichen übungen
+                            insond<ex>er</ex>hait aber, damit d<ex>em</ex> allerhöchst<ex>e</ex>n
+                        obgemelten unserm geliebten vaterlandt vermitlst ihrer
+                            khay<ex>serlichen</ex> m<ex>ayestät</ex> obhabenden fridens tractatn
+                            od<ex>er</ex> durch andere seinem göttlichen willen beliebigr mitl den
+                        lieben werthen friden widerumben bescheren weiters bluetvergiess<ex>e</ex>n
+                        abwenden, und das heillige römische reich vor endtlichem undergang und ruin
+                        gnedigkhlichen erhallten wölle, seine göttliche allmacht innigkhlich anzu-
+                        rueffen und zubitten von den canzlen ganz eyferig ermahnet, und also an
+                        allen deme so zu würkhlicher volziechung vorangedeüter ihrer
+                            kay<ex>serlichen</ex> m<ex>ayestät</ex> aller- genedigisten willen und
+                        begehrn, im<ex>m</ex>er ersprießlich sein khan, an euch nichts erwinden
+                        lasset.</p>
+                    <closer>Und wür verbleiben euch mit fr<ex>eundlichsten</ex> guetem willen
+                        wolbeygethan. <dateline><placeName ref="../lists/orte.xml#o_Sbg"
+                                >Salzburg</placeName> den <date when="1635-04-16">16 aprilis
+                                    a<ex>nno</ex> 1635</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu
+                                    <unclear resp="#VD" reason="faded"
+                            >Khimsee</unclear></persName></signed></closer>
+                    
+                    <closer>
+                        <dateline>
+                            <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den 
+                            <date when="1635-04-16">16 aprilis a<ex>nno</ex> 1635</date>
+                        </dateline>
+                        <signed>
+                            <persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu <unclear resp="#VD" reason="faded">Khimsee</unclear></persName>
+                        </signed>
+                    </closer>
+                    
+                </div>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

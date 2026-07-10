@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Flucht Walthers aus dem Amt, 26. November 1629</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1629-11-26"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                    Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_CS">Christopherus Schrepf</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1629-11-26"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_JR" cert="high">Johann Riept</persName>
+                    <orgName ref="../lists/org.xml#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d136" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 26. XI. 1629</ab>
+                    <ab resp="#VI1">
+                        <persName ref="../lists/personen.xml#p_SW">h<ex>err</ex> Sebastian
+                        Waltherr</persName> coop<ex>erator</ex>
+                        geht flüchtig
+                        1629
+                    </ab>
+                    <ab resp="#VI1">D<ex>as</ex> ich herren ungehlten mit
+                        moglchist nachfrag halt und ihme
+                        <unclear resp="#VD"><gap unit="char" quantity="2"/></unclear>d ein zeich<ex>en</ex>
+                        d<ex>e</ex>n 23. <unclear resp="#VD"><gap unit="char" quantity="1"/></unclear>br</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem würdig und gelerthen unserm beson-
+                        ders lieben m<ex>agistro</ex> <persName ref="../lists/personen.xml#p_JR">Johann Riept pfarrern zu Hauß</persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Des <orgName ref="../lists/org.xml#org_KSbg">hochfürst<ex>lichen</ex> salzb<ex>urgischen</ex> consistorii
+                    zu den geistlichen sachen ver<unclear resp="#VD">ord-</unclear>
+                    nete praesident und räthe</orgName>.</byline></opener>
+                    <p>Unsern grueß zuvor, würdig <unclear resp="#VD">gele</unclear>rther be-
+                    <supplied resp="#VD">sond</supplied>ers lieber.</p>
+                    <p><supplied resp="#VD">Wir</supplied> haben aus <rs ref="">ewrem eingelangt<ex>e</ex>n und<ex>er</ex>thenig<ex>en</ex>
+                    <supplied resp="#VD">bericht mi</supplied>t</rs> sonderem misfallen ve<supplied resp="#VD">rnommb</supplied>en, das
+                    <persName ref="../lists/personen.xml#p_SW"><supplied resp="#VD">Seba</supplied>stian Walther</persName> ewer vor d<ex>i</ex>sem gewesten coopera-
+                    <supplied resp="#VD">tor</supplied> dene ihr bewusster ursachen willen vermög<ex>en</ex>
+                    unserer decrete ufs beste hettet verwehren soll<ex>e</ex>n
+                    flüchtig bey euch außgetretten ist. Wan dan sein
+                    verbrechen nicht gering, sonder von grösster erhöblicheit
+                    und dises sein entweichen bey der gmain allerhand
+                    nachdenkhliche gedankhen geberen, wohl nit geringe
+                    ergernuß verursachen mag. Also hetten wür
+                    zwar genuegsambe ursach dise ewre unachtsambkheit
+                    und bezaigten unfleiß der behör nach abzustraffen
+                    wür wollen es aber nach der zeit eingestellt haben,
+                    ernstlich bevelchend, das ihr ihme mit angelegenem
+                    eüsserstem vleisse nachfraget, und uf erkhundigung
+                    auch durch hülff und assistenz saecularis brachii
+                    widerumben in den verhafft und bessere gefenkhnus
+                    bringet, und darin<ex>n</ex>en biß uf weiters wohlverwahrlich
+                    ufbehallten, ihme nit weniger alle seine mobilia und
+                    fahrnuß, so er an ainem oder anderem orth hab<ex>e</ex>n
+                    mechte, alsobald<ex>e</ex>n in arrest und verbott, biß uf
+                    ervolgende ewre relation nem<ex>m</ex>en lasset.
+                    Wie wür dan hierüber <rs ref="">ewres ferners berichts</rs> mit
+                    nechtsem erwartt<ex>e</ex>n.</p> <closer><dateline><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName> den <date when="1629-11-26">26.
+                    novembris anno 1629</date>.</dateline>
+                    <persName ref="../lists/personen.xml#p_CS">Chr<ex>ist</ex>ophor<ex>us</ex> Schrepf<unclear resp="#VD"><gap unit="char" quantity="3"/></unclear></persName></closer>
+                </div>
+                <pb xml:id="d135" n="1"/>
+                <pb n="2"/>
+            </div>
+        </body>
+    </text>
+</TEI>
+
+

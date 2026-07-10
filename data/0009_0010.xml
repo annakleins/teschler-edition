@@ -56,7 +56,7 @@
         <profileDesc>
             <correspDesc>
                 <correspAction type="received">
-                    <persName>Fürstbischöflicher Kanzler zu Salzburg</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
                     <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                 </correspAction>
             </correspDesc>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../schema/teschler.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schematron/data.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:lang="de">Anschaffung neuer Ritualia (Tridentiner Ritus!) auf Kosten der
+                    jeweiligen Kirchen, 16. April 1640</title>
+                <respStmt>
+                    <resp>Transkription und Identifizierung der beteiligten Hände</resp>
+                    <persName xml:id="VD">Veronika Drescher</persName>
+                </respStmt>
+                <respStmt>
+                    <resp>TEI-Kodierung</resp>
+                    <persName xml:id="AK">Anna Kleinsasser</persName>
+                </respStmt>
+                <respStmt xml:id="VI1">
+                    <resp>nachträglicher Vermerk zum Betreff des Dokuments</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand zeitnah zur Entstehung des Dokuments
+                        und diente vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+                <respStmt xml:id="VI2">
+                    <resp>nachträglicher Datumsvermerk</resp>
+                    <persName>unbekannt</persName>
+                    <note>Verfasser unbekannt; Vermerk entstand wesentlich später und diente
+                        vermutlich einer lokalen Archivierung</note>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Publication Information</p>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>Katholisch-Theologische Fakultät der Universität
+                            Graz</repository>
+                        <collection>Teschler-Konvolut</collection>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <docDate when="1640-04-06"/>
+                        </msItem>
+                    </msContents>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <editorialDecl>
+                <p>Die Richtlinien für die Transkription von <persName ref="#VD">Veronika
+                        Drescher</persName> wurden übernommen und entsprechend der TEI umgesetzt.
+                    Die Editionsentscheidungen werden in der <ref target="../odd/teschler.odd"
+                        >zugehörigen ODD</ref> dokumentiert und argumentiert.</p>
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <correspDesc>
+                <correspAction type="sent">
+                    <persName ref="../lists/personen.xml#p_JCL">Johann Christoph Bischof zu
+                        Chiemsee</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
+                    <date when="1640-04-06"/>
+                </correspAction>
+                <correspAction type="received">
+                    <persName ref="../lists/personen.xml#p_AW">Albert Widman</persName>
+                    <orgName ref="../lists/org.xml/#org_PfH">Pfarre Haus im Ennstal</orgName>
+                    <placeName ref="../lists/orte.xml#o_Haus">Haus im Ennstal</placeName>
+                </correspAction>
+            </correspDesc>
+            <textClass>
+                <catRef scheme="../lists/texttypes-tax.xml#textTypes" target="#Weisung"/>
+            </textClass>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div>
+                <pb xml:id="d115" n="1"/>
+                <div>
+                    <ab resp="#VI2">Salzburg, 6. IV. 1640</ab>
+                    <ab resp="#VI1">1640 die 5. junii primo <unclear resp="#VD" reason="illegible"
+                                ><gap unit="char" quantity="6"/></unclear> hic ubi agen dis
+                            p<supplied resp="#VD">rae</supplied>sciptis qui a etia<ex>m</ex>
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"/></unclear>
+                        ad <unclear resp="#VD" reason="faded"><gap unit="char" quantity="7"
+                            /></unclear>
+                        <unclear resp="#VD" reason="faded"><gap unit="char" quantity="8"/></unclear>
+                        Salisburgo. Neüe ritualia 1640</ab>
+                </div>
+                <div>
+                    <opener><salute>Dem <persName ref="../lists/personen.xml#p_AW">ehrwürdig edel
+                                und hochge- lerten unserm besonders lieben rathsfreundt Alberto
+                                Widman s<ex>ancti</ex>s<ex>simae</ex> theo<ex>logiae</ex> doctori
+                                und pfarrherrn zu Hauß</persName>.</salute></opener>
+                    <pb n="2"/>
+                    <opener><byline>Deß <orgName ref="../lists/org.xml#org_KSbg">hochfürstlichen
+                                saltzburgi- schen consistorii zu denen geistlichen sachen verordnete
+                                praesident unnd räth</orgName></byline></opener>
+                    <p>Unsern gruß, und fr<ex>eundlichsten</ex> dienst zuvor <persName
+                            ref="../lists/personen.xml#p_AW">ehr- würdig edl und hochgelerter
+                            besonders lieber rathsfreundt</persName>.</p>
+                    <p>Demnach der <rs ref="../lists/personen.xml#p_CK">hochwürdigiste unser gnädigister fürst und herr</rs>,
+                        gnädigist wahr ge- nommen und erwogen, daß bey dem clero ihres an-
+                        vertrawten ertzstiffts an denen agendis oder rituali nit allein ain grosser
+                        abgang und mangel sich befünde, sondern da gleich ain und andern orths die
+                        vorige noch verhanden, jedoch diesel- ben alters und nothwendigen
+                        reformation, vermehr und enderungen willen, in vil weeg vast nit mehr
+                        zugebrauchen, dahero dan<ex>n</ex>
+                        <rs ref="../lists/personen.xml#p_PL">höchstgedachte hochfürstli- che gnaden</rs> auß tragender fürsorg
+                        solch berührten abgang und mangel widerum zuersetzen andere newe agenda oder
+                        ritualia juxta modernum ecclesie ro- manae usum, deren jedes exemplar
+                        uneingebunden auff 2fl belaufft, durch dero <persName
+                            ref="../lists/personen.xml#p_CK">hoffbuchtruckhern alhie Christophen
+                            Katzenbergern</persName> alberait in truck verfertigen und außgehn
+                        lassen, euch hierauff in höchstgedacht deroselben na- men g<ex>naden</ex>
+                        jedoch gemessen bevelchende, daß ihr von ihem burchtruckher die vor- hero
+                        uberschriebene notturfft an exemplarn ernannten ritualien auß einkom- men
+                        jedern orths gottsheusern mit erstem erhandlet, und von alhie abholen las-
+                        set, und ins künfftig euch deren haltet und conformiret zu solchen ende die
+                        vori- ge alte exemplaria von ermeltem clero zueruck erfordert und bey ewrem
+                        offi- cio auffbehaltet, da ihr auch bey ainem oder andern ain ungehorsam
+                        verspü- ren wurdet, hierinnen gebürende abstellung vornembet.</p>
+                    <closer>Geschicht hieran mehr höchstgedachter hochfürst<ex>licher</ex> gnaden
+                        gnädigister will und mainung, und wir seynd euch beneben mit
+                            freundt<ex>lichem</ex> guetem willen wolbeygethan. <dateline><placeName
+                                ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>, den <date
+                                when="1640-04-16">16. aprilis anno M.DC.XL.</date></dateline>
+                        <signed><persName ref="../lists/personen.xml#p_JCL">Christoff bischoff zu
+                                Chimbsee</persName></signed></closer>
+
+                </div>
+                <pb xml:id="d116" n="3"/>
+                <pb n="4"/>
+            </div>
+        </body>
+    </text>
+</TEI>

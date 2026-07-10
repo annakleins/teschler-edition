@@ -58,6 +58,8 @@
                 <correspAction type="sent">
                     <persName ref="../lists/personen.xml#p_JCL">Christoff, Bischof von
                         Chiemsee</persName>
+                    <orgName ref="../lists/org.xml#org_KSbg">Konsistorium Salzburg</orgName>
+                    <placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                     <date when="1642-09-02"/>
                 </correspAction>
                 <correspAction type="received">

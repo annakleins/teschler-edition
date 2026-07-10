@@ -112,8 +112,7 @@
                         willen wolbeygethan.</p>
                     <closer><signed><placeName ref="../lists/orte.xml#o_Sbg">Salzburg</placeName>
                             den <date when="1645-10-17">17. <ex>octo</ex>bris 1645</date>
-                            <persName ref="../lists/personen.xml#p_CS">Christophorus <unclear
-                                    resp="#VD">Schrepf</unclear></persName></signed></closer>
+                        <persName ref="../lists/personen.xml#p_CS">Christophorus Schrepf<unclear resp="#VD"><gap unit="char" quantity="3"/></unclear></persName></signed></closer>
                     </div>
                 </div>
                 <pb n="3"/>

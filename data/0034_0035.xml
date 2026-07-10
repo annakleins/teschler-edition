@@ -84,11 +84,10 @@
                 </div>
                 <div>
                     <div>
-                        <opener><salute>Dem <roleName ref="../lists/personen.xml#p_FbKSbg"
-                                    >hochwürdig wollgebornn edl gestreng, hochgelerth und bessten
+                        <opener><salute>Dem <rs>hochwürdig wollgebornn edl gestreng, hochgelerth und bessten
                                         hochfürst<ex>lichen</ex> salzburg<ex>ischen</ex>
                                         hochleb<ex>lichen</ex> herrn statthalter
-                                    hofcannzler</roleName> unnd anndern hofräthen daselbsten unnzern
+                                    hofcannzler</rs> unnd anndern hofräthen daselbsten unnzern
                                 genedig unnd hochgebiettundten herrn</salute></opener>
                     </div>
                     <pb n="2"/>
@@ -99,7 +98,7 @@
                                 statthalter, hof cannzler</persName> und andere hofräthe daselbsten,
                             genedig hochgebiettundte herren.</salute></opener>
                         <p>Zu schuldigister volziehung deroselben abganngnen genadigen bevelch,
-                            haben wur endts undterschriben <persName>Ludwigen Tesch- ler
+                            haben wur endts undterschriben <persName ref="../lists/personen.xml#p_LW">Ludwigen Tesch- ler
                                     <roleName>burgern unnd riem<ex>m</ex>er</roleName> alhir zu
                                     <placeName ref="../lists/orte.xml#o_Haus"
                                 >Hauß</placeName></persName>, neben demen in sachen mit verwenthen,
@@ -128,10 +127,10 @@
                             vndterstanndten, nach verrichtung däs godtsdiennst, habe <persName
                                 ref="../lists/personen.xml#p_MPfH">der mäsner</persName> alda als er
                             die liechter außgeläscht, und den altar zuegedäckht, solchen beischls
-                                wargenom<ex>m</ex>en, selbiges erhäbt, und <persName>herrn
+                            wargenom<ex>m</ex>en, selbiges erhäbt, und <persName ref="../lists/personen.xml#p_HM">herrn
                                 Martin</persName>, so den godtsdiennst verricht gehabt, gäben in der
-                            sacristey. Wie merbesagter Teschler selbiges von ime widerumben begerth,
-                            hab er ime, wie verstandten, an- gedeit, daß selbiges durch den mäsner
+                            sacristey. Wie merbesagter <persName ref="../lists/personen.xml#p_LW">Teschler</persName> selbiges von ime widerumben begerth,
+                            hab er ime, wie verstandten, an- gedeit, daß selbiges durch den <persName ref="../lists/personen.xml#p_MPfH">mäsner</persName>
                             seye gemelten <persName ref="../lists/personen.xml#p_HM">herrn
                                 Martin</persName> zuegestält worden, solte sich daselbsten darumben
                             anmelden, wälches den beschechen, haben sonnsten däst- wägen von ime

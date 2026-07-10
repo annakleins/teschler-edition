@@ -126,7 +126,7 @@
                            when="1643-03-20">20. martii 1643</date></dateline>
                      <signed>
                         <persName ref="../lists/personen.xml#p_CS">Christophor<ex>us</ex>
-                           <unclear resp="#VD" reason="illegible">Schrepf</unclear></persName>
+                           Schrepf<unclear resp="#VD"><gap unit="char" quantity="3"/></unclear></persName>
                      </signed></closer>
                </div>
             </div>
