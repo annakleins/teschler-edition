@@ -77,9 +77,6 @@
                <persName>
                   <forename>Barbara</forename>
                   <surname type="main">Schlemmerin</surname>
-               </persName>
-               <persName>
-                  <forename>Barbara</forename>
                   <surname type="variant">Khrahaimerin</surname>
                </persName>
                <occupation>Hebamme</occupation>
@@ -97,6 +94,12 @@
                   <surname>Täxer</surname>
                </persName>
                <occupation>Pulvermacher</occupation>
+            </person>
+            <person xml:id="p_CSt">
+               <persName>
+                  <forename>Christian</forename>
+                  <surname>Stärchl</surname>
+               </persName>
             </person>
             <person xml:id="p_CW">
                <persName>
@@ -124,11 +127,13 @@
                      Salzburg</orgName></occupation>
                <idno type="GND">129828882</idno>
             </person>
-            <person xml:id="p_CSt">
+            <person xml:id="p_CK">
                <persName>
-                  <forename>Christian</forename>
-                  <surname>Stärchl</surname>
+                  <forename>Christoph</forename>
+                  <surname>Katzenberger</surname>
                </persName>
+               <occupation>Buchdrucker zu <placeName ref="orte.xml#o_Sbg">Salzburg</placeName></occupation>
+               <idno type="GND">1037180798</idno>
             </person>
             <person xml:id="p_DS">
                <persName>
@@ -138,7 +143,7 @@
             </person>
             <person xml:id="p_dE">
                <persName>
-                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/></unclear>drumer</forename>
+                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="3"/>drumer</unclear></forename>
                   <surname>Endl</surname>
                </persName>
             </person>
@@ -160,6 +165,14 @@
                   <forename>Erhardt</forename>
                   <surname>Zefferer</surname>
                </persName>
+            </person>
+            <person xml:id="p_KF2">
+               <persName>
+                  <forename>Ferdinand</forename>
+                  <genName>II</genName>
+               </persName>
+               <occupation>Kaiser Heiliges Römisches Reich</occupation>
+               <idno type="GND">118532510</idno>
             </person>
             <person xml:id="p_FD">
                <persName>
@@ -226,9 +239,17 @@
                </persName>
                <occupation>Komissär für das Enns- und Paltental</occupation>
             </person>
+            <person xml:id="p_GXV">
+               <persName>
+                  <forename>Gregor</forename>
+                  <genName>XV</genName>
+                  <roleName>Papst</roleName>
+               </persName>
+               <idno type="GND">118697404</idno>
+            </person>
             <person xml:id="p_hvB">
                <persName>
-                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"/></unclear>had</forename>
+                  <forename><unclear resp="#VD" reason="damage"><gap unit="char" quantity="4"/>had</unclear></forename>
                   <nameLink>von</nameLink>
                   <surname>Bellmond</surname>
                </persName>
@@ -266,6 +287,12 @@
                   <addName>Herr</addName>
                   <forename>Zach<unclear resp="#VD"><gap unit="char" quantity="4"
                      /></unclear></forename>
+               </persName>
+            </person>
+            <person xml:id="p_HS">
+               <persName>
+                  <forename>Hieronymus</forename>
+                  <surname>Scherisch</surname>
                </persName>
             </person>
             <person xml:id="p_JT">
@@ -335,6 +362,7 @@
                   <surname>Liechtenstein</surname>
                </persName>
                <occupation>Bischof von Chiemsee</occupation>
+               <note>Konsitorialpräsident Salzburg</note>
                <idno type="GND">118042475</idno>
             </person>
             <person xml:id="p_JG">
@@ -350,6 +378,7 @@
                   <forename>Heinrich</forename>
                   <surname>Pascha</surname>
                </persName>
+               <idno type="GND">129954144</idno>
             </person>
             <person xml:id="p_JHS">
                <persName>
@@ -376,6 +405,17 @@
                </persName>
                <occupation>Bischof von <orgName ref="../lists/org.xml#org_Seck">Seckau</orgName></occupation>
                <idno type="GND">118713175</idno>
+            </person>
+            <person xml:id="p_KzR">
+               <persName>
+                  <roleName>Kapuziner zu Radstadt</roleName>
+               </persName>
+            </person>
+            <person xml:id="p_LM">
+               <persName>
+                  <forename>Ludwig</forename>
+                  <surname>Monsigl</surname>
+               </persName>
             </person>
             <person xml:id="p_LT">
                <persName>
@@ -499,6 +539,7 @@
                   <forename>Rupert</forename>
                   <surname>Molitoris</surname>
                </persName>
+               <occupation>Dechant zu Werfen</occupation>
             </person>
             <person xml:id="p_RS">
                <persName>
@@ -542,6 +583,14 @@
                   </roleName>
                </persName>
             </person>
+            <person xml:id="p_TS">
+               <persName>
+                  <forename>Thobias</forename>
+                  <surname>Schirmer</surname>
+               </persName>
+               <occupation>Kooperator</occupation>
+               <note>Nachfolger von <persName ref="#p_WS">Schubhardt</persName></note>
+            </person>
             <person xml:id="p_UVIII">
                <persName>
                   <forename>Urban</forename>
@@ -584,12 +633,26 @@
                   <surname>Schrottenberg</surname>
                </persName>
             </person>
+            <person xml:id="p_Wi">
+               <persName>
+                  <forename>Wolfgang</forename>
+                  <surname><unclear><gap unit="char" quantity="2"/>icher</unclear></surname>
+               </persName>
+               <occupation>Kooperator</occupation>
+            </person>
             <person xml:id="p_WK">
                <persName>
                   <forename>Wolfgang</forename>
                   <surname>Kerschpaumer</surname>
                </persName>
                <idno type="GND">1140661833</idno>
+            </person>
+            <person xml:id="p_WS">
+               <persName>
+                  <forename>Wolfgang</forename>
+                  <surname>Schubhardt</surname>
+               </persName>
+               <occupation>Kooperator</occupation>
             </person>
          </listPerson>
       </body>

@@ -29,7 +29,7 @@
                <location>
                   <country key="AT"/>
                   <region>Liezen</region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4000516-1</idno>
             </place>
@@ -37,7 +37,7 @@
                <placeName>Chiemsee</placeName>
                <location>
                   <country key="DE"/>
-                  <region>Bayern</region>
+                  <region key="DE-BY">Bayern</region>
                </location>
                <idno type="GND">5164720-5</idno>
             </place>
@@ -48,6 +48,17 @@
                </location>
                <idno type="GND">4014825-7</idno>
             </place>
+            <place xml:id="o_ESSbg">
+               <placeName>Erzstift Salzburg</placeName>
+               <location>
+                  <country key="AT"/>
+                  <country key="DE"/>
+                  <region key="AT-6">Steiermark</region>
+                  <region key="AT-5">Salzburg</region>
+                  <region key="DE-BY">Bayern</region>
+               </location>
+               <idno type="GND">4359711-7</idno>
+            </place>
             <place xml:id="o_FSt">
                <placeName>Friedstein</placeName>
             </place>
@@ -55,7 +66,7 @@
                <placeName>Graz</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4021912-4</idno>
             </place>
@@ -63,7 +74,7 @@
                <placeName>Grimming (Berg)</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4799186-0</idno>
             </place>
@@ -71,15 +82,18 @@
                <placeName>Haus im Ennstal</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4096019-5</idno>
+            </place>
+            <place xml:id="o_HRR">
+               <placeName>Heiliges Römisches Reich</placeName>
             </place>
             <place xml:id="o_Ird">
                <placeName>Irdning</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4210151-7</idno>
             </place>
@@ -87,7 +101,7 @@
                <placeName>Linz</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Oberösterreich</region>
+                  <region key="AT-6">Oberösterreich</region>
                </location>
                <idno type="GND">4074255-6</idno>
             </place>
@@ -96,14 +110,14 @@
                <location>
                   <country key="AT"/>
                   <region><placeName ref="#o_Schl">Schladming</placeName></region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
             </place>
             <place xml:id="o_Oh">
                <placeName>Oberhaus</placeName>
                <location>
                   <country key="AT"/>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
             </place>
             <place xml:id="o_PT">
@@ -117,7 +131,7 @@
                <placeName>Radstadt</placeName>
                <location>
                   <country key="AT"/>
-                  <region ref="#o_Sbg">Salzburg</region>
+                  <region key="AT-5">Salzburg</region>
                </location>
                <idno type="GND">4116893-8</idno>
             </place>
@@ -126,7 +140,7 @@
                <location>
                   <country key="AT"/>
                   <region>Liezen</region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4325434-2</idno>
             </place>
@@ -134,6 +148,7 @@
                <placeName>Salzburg</placeName>
                <location>
                   <country key="AT"/>
+                  <region key="AT-5">Salzburg</region>
                </location>
                <idno type="GND">4076982-3</idno>
             </place>
@@ -142,7 +157,7 @@
                <location>
                   <country key="AT"/>
                   <region>Liezen</region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4052575-2</idno>
             </place>
@@ -151,7 +166,7 @@
                <location>
                   <country key="AT"/>
                   <region>Murtal</region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4054068-6</idno>
             </place>
@@ -167,7 +182,7 @@
                <location>
                   <country key="AT"/>
                   <region>Liezen</region>
-                  <region>Steiermark</region>
+                  <region key="AT-6">Steiermark</region>
                </location>
                <idno type="GND">4120073-1</idno>
             </place>
@@ -175,8 +190,8 @@
                <placeName>Werfen</placeName>
                <location>
                   <country key="AT"/>
-                  <region ref="#o_Sbg">Salzburg</region>
-               </location>
+                  <region key="AT-5">Salzburg</region>
+               </location> 
                <idno type="GND">4272999-3</idno>
             </place>
          </listPlace>
