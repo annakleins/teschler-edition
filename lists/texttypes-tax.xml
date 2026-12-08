@@ -20,26 +20,58 @@
             <classDecl>
                 <taxonomy xml:id="textTypes">
                     <category xml:id="Weisung">
-                        <catDesc>Anordnungen einer höhergestellten Instanz an eine
-                            untergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="Begleitschreiben">
-                        <catDesc>Schreiben, das ein oder mehrere Dokumente als Beilage
-                            übermittelt.</catDesc>
-                    </category>
-                    <category xml:id="Bericht">
-                        <catDesc>Berichte, Protokolle, Fahndungslisten, Ausgabenlisten.</catDesc>
-                    </category>
-                    <category xml:id="Bittschrift">
-                        <catDesc>Gesuche oder Verteidigungsschreiben einer untergeordneten Instanz
-                            an eine übergeordnete.</catDesc>
-                    </category>
-                    <category xml:id="Vertrag">
-                        <catDesc>Vertragliche Vereinbarung zwischen zwei Parteien.</catDesc>
+                        <catDesc>Schriftstücke, die der Übermittlung von Anordnungen, Befehlen oder
+                            Erlaubnissen von einer übergeordneten an eine untergeordnete Instanz
+                            dienen. Typische äußere Merkmale sind: Gefalteter Bogen im Kanzleiformat
+                            mit vier beschreibbaren Seiten. Die Außenadresse befindet sich auf der
+                            durch die Faltung außenliegenden letzten Seite, während das eigentliche
+                            Schreiben auf der ersten Seite beginnt. Teilweise ist ein
+                            Verschlusssiegel vorhanden. Typische innere Merkmale sind: Abfassung im
+                            Wir-Stil; vorangestellte Intitulatio und anschließende Inscriptio, der
+                            häufig eine Grußformel vorausgeht; Haupttext mit der jeweiligen
+                            Anordnung, dem Befehl oder der Erlaubnis; teilweise abschließende
+                            Gnadenversicherung; Orts- und Datumsangabe sowie Signatur des
+                            Ausstellers.</catDesc>
                     </category>
                     <category xml:id="Patent">
-                        <catDesc>Ein „offener“ herrscherlicher Erlass oder eine Bekanntmachung; an
-                            die Öffentlichkeit adressiert.</catDesc>
+                        <catDesc>Ein „offener“ herrscherlicher Erlass oder eine Bekanntmachung.
+                            Patente richten sich von einer übergeordneten Instanz an eine
+                            Öffentlichkeit oder einen näher bestimmten Personenkreis. Im
+                            Haus-Konvolut ist keine einheitliche äußere Form feststellbar. Teilweise
+                            liegen die Patente im Querformat vor und weisen ein Prägesiegel auf.
+                            Einige sind lediglich als Abschriften überliefert. Typische innere
+                            Merkmale: Anrede an „alle“ oder einen näher bestimmten Personenkreis;
+                            Identifizierung des Ausstellers entweder durch eine vorangestellte
+                            Intitulatio oder durch die abschließende Signatur.</catDesc>
+                    </category>
+                    <category xml:id="Bericht">
+                        <catDesc>Schriftstücke, die der Berichterstattung einer untergeordneten
+                            gegenüber einer übergeordneten Instanz dienen. Häufig beziehen sie sich
+                            auf die Ausführung eines vorangegangenen Befehls oder einer Anordnung.
+                            Zu dieser Kategorie zählen Berichte, Protokolle, Fahndungslisten,
+                            Ausgabenlisten. Im Haus-Konvolut ist keine einheitliche äußere Form
+                            feststellbar. Keine vorangestellte Intitulatio; die Identität des
+                            Ausstellers geht aus der abschließenden Signatur hervor. Die
+                            Schlusscourtoisie bringt das Verhältnis der Unterordnung und den
+                            Ausdruck von Gehorsam zum Ausdruck. Orts- und Datumsangabe sowie
+                            Signatur schließen das Schreiben ab.</catDesc>
+                    </category>
+
+                    <category xml:id="Bittschrift">
+                        <catDesc>Gesuche, Anfragen, persönliche Anliegen, Verteidigungsschreiben
+                            einer untergeordneten Instanz an eine übergeordnete. Im Haus-Konvolut
+                            ist keine einheitliche äußere Form feststellbar. Keine vorangestellte
+                            Intitulatio; die Identität des Ausstellers geht aus der abschließenden
+                            Signatur hervor. Eröffnende Inscriptio mit direkter Anrede des
+                            Adressaten; Formulierung des Anliegens bzw. der Bitte im
+                            Ich-Stil.</catDesc>
+                    </category>
+                    <category xml:id="Vertrag">
+                        <catDesc>Eine vertragliche Vereinbarung, ein Abkommen zwischen zwei
+                            Parteien. Keine Sender-Empfänger-Struktur. Im Haus-Konvolut ist keine
+                            einheitliche äußere Form feststellbar. Teilweise notizartige oder
+                            möglicherweise abgeschriebene Ausfertigungen, ein Vertragsauszug
+                            (Extract).</catDesc>
                     </category>
                 </taxonomy>
             </classDecl>
